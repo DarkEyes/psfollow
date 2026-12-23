@@ -6,6 +6,7 @@ Usage, from this folder. No path needs editing. Needs numpy only (the version in
 
 Output: one file per case, csv.gz with the columns pair, role, x, y. x is the leader U, and y is the follower W.
 The rows of one pair are in time order. role is test, gate, or calibration. manifest.csv lists the files.
+The files with several dimensions have the columns pair, role, x1 .. xD, y1 .. yD.
 The check compares the SHA-256 value of the content of every file with simulation_checksums.csv in this folder.
 
 All series have 4,000 time steps and one dimension. U is white noise smoothed over 15 steps, with mean 0 and size 1.
@@ -21,7 +22,14 @@ Cases of Tables 1 and 2 (maximum delay 20, true delay 10)
     both_constant, both_fast_change (delay 10 + 8 sin(2 pi t / 400)), scale_offset (W = 2 U(t - 10) + 3 + noise),
     drift_level (a random walk of size 3 is added), mirrored (W = -U(t - 10) + noise),
     position_only (a common path with slowly varying speed, W is 10 steps later), unrelated, zero_delay
-Cases of the level k (maximum delay 30, noise 1.0): delay 2, 5, 10, 30, a fast-changing delay, and unrelated."""
+Cases of the level k (maximum delay 30, noise 1.0): delay 2, 5, 10, 30, a fast-changing delay, and unrelated.
+Cases with D = 2 and D = 3 dimensions (maximum delay 20, true delay 10, noise 0.5, 30 pairs per case)
+  position and shape   W = U(t - 10) + noise, in every dimension
+  shape, one mirror    W = a U(t - 10) + c + noise, with its own scale a and level c per dimension, and a = -1.5 in the
+                       first dimension (a mirror in one dimension only). a = (-1.5, 2, 0.5), c = (3, -2, 5).
+  position only        a trajectory: both series move on the same straight path in D dimensions at speed 1 per step, W is
+                       10 steps later, and each series has its own small movements
+  unrelated            independent series"""
 import csv
 import gzip
 import hashlib
@@ -38,6 +46,12 @@ CLEAR = ["both", "shape_only", "shape_mirrored", "position_only", "neither", "eq
 MIXED = ["both_constant", "both_fast_change", "scale_offset", "drift_level", "mirrored", "position_only", "unrelated", "zero_delay"]
 ROUGH = ["delay 2", "delay 5", "delay 10", "delay 30", "fast-changing delay", "unrelated"]
 NO_DIRECTION = {"neither", "equivalent", "unrelated", "zero_delay"}
+DIMS = [2, 3]
+DIM_CASES = ["position and shape", "shape, one mirror", "position only", "unrelated"]
+DIM_NOISE, DIM_PAIRS = 0.5, 30
+DIM_SCALE, DIM_LEVEL = np.array([-1.5, 2.0, 0.5]), np.array([3.0, -2.0, 5.0])
+DIM_DESC = {"position and shape": "W = U(t - 10) + noise in every dimension", "shape, one mirror": "W = a U(t - 10) + c + noise, a = (-1.5, 2, 0.5), c = (3, -2, 5)",
+            "position only": "same straight path at speed 1, W is 10 steps later, own small movements", "unrelated": "independent series"}
 DESC = {("clear", "both"): "W = U(t - 10) + noise", ("clear", "shape_only"): "W = 2 U(t - 10) + 10 + noise", ("clear", "shape_mirrored"): "W = -U(t - 10) + 10 + noise",
         ("clear", "position_only"): "same straight path at speed 1, W is 10 steps later, own small movements", ("clear", "neither"): "independent series at offset 10",
         ("clear", "equivalent"): "W = U(t) + noise", ("mixed", "both_constant"): "W = U(t - 10) + noise", ("mixed", "both_fast_change"): "W = U(t - d(t)) + noise, d(t) = 10 + 8 sin(2 pi t / 400)",
@@ -119,6 +133,45 @@ def make_rough(case, rng):
     return U, shifted(Uext, d) + e
 
 
+def make_dims(case, D, rng):
+    """One pair with D dimensions. U and W have the shape (T, D)."""
+    Uext = np.column_stack([smooth_noise(T + 2 * PAD, 15, rng) for _ in range(D)])
+    U = Uext[PAD:PAD + T].copy()
+    lag = Uext[PAD - 10:PAD - 10 + T]                         # U(t - 10)
+    e = DIM_NOISE * rng.standard_normal((T, D))
+    if case == "position and shape":
+        W = lag + e
+    elif case == "shape, one mirror":
+        W = DIM_SCALE[:D] * lag + DIM_LEVEL[:D] + e
+    elif case == "position only":
+        path = np.arange(-10, T)[:, None] * np.ones(D) / np.sqrt(D)          # speed 1 per step along the diagonal
+        U = path[10:] + np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)])
+        W = path[:T] + np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)]) + e
+    elif case == "unrelated":
+        W = np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)]) + e
+    else:
+        raise ValueError(case)
+    return np.ascontiguousarray(U), np.ascontiguousarray(W)
+
+
+def dims_file(D, case):
+    return f"dims_{D}d_" + case.replace(",", "").replace(" ", "_") + ".csv.gz"
+
+
+def text_dims(pairs, D):
+    out = ["pair,role," + ",".join(f"x{j + 1}" for j in range(D)) + "," + ",".join(f"y{j + 1}" for j in range(D)) + "\n"]
+    for k, (U, W) in enumerate(pairs):
+        name = f"test_{k:02d}"
+        out.append("".join(f"{name},test," + ",".join(repr(float(v)) for v in u) + "," + ",".join(repr(float(v)) for v in w) + "\n" for u, w in zip(U, W)))
+    return "".join(out)
+
+
+def load_dims(folder, D, case):
+    """The pairs of one case with D dimensions, in the order of the file: [(U, W), ...] with arrays of the shape (T, D)."""
+    A = np.loadtxt(os.path.join(folder, dims_file(D, case)), delimiter=",", skiprows=1, usecols=range(2, 2 + 2 * D), dtype=float, ndmin=2)
+    return [(np.ascontiguousarray(A[k * T:(k + 1) * T, :D]), np.ascontiguousarray(A[k * T:(k + 1) * T, D:])) for k in range(len(A) // T)]
+
+
 def make(family, case, k, rng):
     """k chooses the noise level of the mixed cases."""
     return make_clear(case, rng) if family == "clear" else make_mixed(case, NOISES[k % 3], rng)
@@ -158,6 +211,13 @@ def build():
         files[name] = text([("test", test), ("gate", gate), ("calibration", cal)])
         man.append(dict(file=name, set="Figure 1, level k", case=case, generator="independent series" if case == "unrelated" else "W = U(t - d) + noise", length=T, delta=30,
                         noise="1.0", pairs_test=60, pairs_gate=20, pairs_calibration=6, true_direction="none" if case == "unrelated" else "y follows x"))
+    for D in DIMS:
+        for i, case in enumerate(DIM_CASES):
+            rng = np.random.default_rng(41000 + 100 * D + i)
+            name = dims_file(D, case)
+            files[name] = text_dims([make_dims(case, D, rng) for _ in range(DIM_PAIRS)], D)
+            man.append(dict(file=name, set="Several dimensions", case=f"{D} dimensions, {case}", generator=DIM_DESC[case], length=T, delta=20,
+                            noise=str(DIM_NOISE), pairs_test=DIM_PAIRS, pairs_gate=0, pairs_calibration=0, true_direction="none" if case == "unrelated" else "y follows x"))
     return files, man
 
 

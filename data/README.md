@@ -40,7 +40,7 @@ The scripts in `experiments/` read this folder. No path needs editing. If you us
 - Cite: Addor, N., Newman, A. J., Mizukami, N., and Clark, M. P. (2017). The CAMELS data set: catchment attributes and meteorology for large-sample studies. Hydrology and Earth System Sciences 21, 5293-5313. doi:10.5194/hess-21-5293-2017.
 
 ## Simulated pairs (not in the repository)
-- `simulation/` About 120 MB. Make the files with `python3 experiments/generate_simulation.py`. The script uses fixed seeds and checks the files against `experiments/simulation_checksums.csv`.
+- `simulation/` About 165 MB, with the pairs of one, two, and three dimensions. Make the files with `python3 experiments/generate_simulation.py`. The script uses fixed seeds and checks the files against `experiments/simulation_checksums.csv`.
 
 ## Note on the references
 - The CAMELS entries are taken from the Zenodo page and the NCAR page of the dataset. The other references in this file are not yet checked against the publishers' pages.

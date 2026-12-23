@@ -1,6 +1,7 @@
 """Simulation with two and three dimensions. PS-Follow against the baselines that take several dimensions.
 Usage: python3 run_simulation_dims.py          (about ten minutes on two cores; writes ../results/results_simulation_dims.csv)
        python3 run_simulation_dims.py summary
+Data: the files dims_*.csv.gz of ../data/simulation. Run generate_simulation.py first.
 
 Each pair has 4,000 time steps and D = 2 or 3 dimensions. Maximum delay 20, true delay 10, noise 0.5, 30 pairs per case.
 Every dimension of U is white noise smoothed over 15 steps, with mean 0 and size 1.
@@ -13,8 +14,7 @@ Cases
   unrelated            independent series
 Methods: PS-Follow (each pair judged alone; h = delta and lambda = 1), the DTW following
 relation, windowed cross correlation with the window 10 delta, and PCMCI+ with vector-valued variables.
-TOPS and VLTE are for one dimension and are not run.
-The pairs are generated here with fixed seeds. They are not part of generate_simulation.py yet."""
+TOPS and VLTE are for one dimension and are not run."""
 import csv
 import os
 import sys
@@ -26,32 +26,14 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))          # the top folder of the repository
 warnings.filterwarnings("ignore")
 import numpy as np
-from generate_simulation import smooth_noise, T, PAD
+from generate_simulation import T, DIM_CASES, DIM_PAIRS, load_dims
 
 OUT = os.path.join(HERE, "..", "results", "results_simulation_dims.csv")
-DELTA, NOISE, PAIRS = 20, 0.5, 30
-CASES = ["position and shape", "shape, one mirror", "position only", "unrelated"]
-SCALE, LEVEL = np.array([-1.5, 2.0, 0.5]), np.array([3.0, -2.0, 5.0])
+DATA = os.path.join(HERE, "..", "data", "simulation")
+DELTA, PAIRS = 20, DIM_PAIRS
+CASES = DIM_CASES
 STEP = ["psfollow", "dtw", "cross_corr"]
 NAMES = {"psfollow": "PS-Follow", "dtw": "DTW relation", "cross_corr": "cross correlation", "pcmciplus": "PCMCI+"}
-
-
-def make(case, D, rng):
-    Uext = np.column_stack([smooth_noise(T + 2 * PAD, 15, rng) for _ in range(D)])
-    U = Uext[PAD:PAD + T].copy()
-    lag = Uext[PAD - 10:PAD - 10 + T]                         # U(t - 10)
-    e = NOISE * rng.standard_normal((T, D))
-    if case == "position and shape":
-        W = lag + e
-    elif case == "shape, one mirror":
-        W = SCALE[:D] * lag + LEVEL[:D] + e
-    elif case == "position only":
-        path = np.arange(-10, T)[:, None] * np.ones(D) / np.sqrt(D)          # speed 1 per step along the diagonal
-        U = path[10:] + np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)])
-        W = path[:T] + np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)]) + e
-    elif case == "unrelated":
-        W = np.column_stack([smooth_noise(T, 15, rng) for _ in range(D)]) + e
-    return np.ascontiguousarray(U), np.ascontiguousarray(W)
 
 
 def call(d):
@@ -64,11 +46,10 @@ def run_case(args):
     from baselines import pcmci_base
     D, case = args
     i = CASES.index(case)
-    rng, rs = np.random.default_rng(41000 + 100 * D + i), np.random.default_rng(42000 + 100 * D + i)
+    rs = np.random.default_rng(42000 + 100 * D + i)
     seg = slice(150, T - 150)
     rows = []
-    for k in range(PAIRS):
-        U, W = make(case, D, rng)
+    for k, (U, W) in enumerate(load_dims(DATA, D, case)):
         a = TR.analyze(U, W, DELTA, rs, distance_test=True)
         dirs = {"psfollow": a["windows"]["direction"], "dtw": ffr.mflica_following(U, W, 10 * DELTA, DELTA)["direction"],
                 "cross_corr": np.sign(ffr.windowed_cross_correlation(U, W, DELTA, 10 * DELTA, DELTA)["delay"])}
