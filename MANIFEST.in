@@ -1,5 +1,6 @@
 include LICENSE README.md
 include psfollow/ffr.c
+include psfollow/data/*.npz
 prune baselines
 prune experiments
 prune examples

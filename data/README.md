@@ -5,6 +5,7 @@ The scripts in `experiments/` read this folder. No path needs editing. If you us
 ## Trajectories (following in position)
 - `fish/` 24 trials of golden shiners, `TrajectoryXY1.mat` to `TrajectoryXY24.mat`, with the `Readme.txt` of the data. Each trial has the positions of all tracked fish in two dimensions and the list of the trained fish.
 - `baboon/BaboonAug2LeadXY.mat` One event of group movement of 16 wild baboons on Aug 2, with one position per second.
+- `../psfollow/data/baboons_aug2.npz` The same event as the example dataset of the package (`psfollow.load_baboons()`), written by `experiments/export_baboons.py`.
 - The original lab allows the use of both datasets for research and their distribution.
 - Cite for the fish: Strandburg-Peshkin, A., et al. (2013). Visual sensory networks and effective information transfer in animal groups. Current Biology 23(17), R709-R711.
 - Cite for the baboons: Strandburg-Peshkin, A., Farine, D. R., Couzin, I. D., and Crofoot, M. C. (2015). Shared decision-making drives collective movement in wild baboons. Science 348(6241), 1358-1361.

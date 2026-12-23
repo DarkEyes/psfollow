@@ -29,5 +29,8 @@ Homepage = "https://github.com/DarkEyes/psfollow"
 [tool.setuptools]
 packages = ["psfollow"]
 
+[tool.setuptools.package-data]
+psfollow = ["data/*.npz"]
+
 [tool.setuptools.dynamic]
 version = { attr = "psfollow.__version__" }
