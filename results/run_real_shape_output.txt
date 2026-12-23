@@ -1,0 +1,36 @@
+== yellowstone: 20544 steps, delta 96
+   PS-Follow                   precision 0.87  recall 0.87  F1 0.87
+   DTW following relation      precision 0.83  recall 0.44  F1 0.58
+   windowed cross correlation  precision 0.99  recall 0.99  F1 0.99
+   part: distance search alone precision 0.83  recall 0.66  F1 0.74
+   part: correlation search alone precision 1.00  recall 1.00  F1 1.00
+   PS-Follow report, share of time steps: position 0.79, shape 0.21, equivalent 0.00, none 0.00
+   sign +1 (not mirrored) | test p-value: distance 0.05, correlation 0.05 | median delay where a direction is reported: 96.0 steps | fitted scale 1.23, level 26.74
+   filled readings: Corwin Springs 246, Livingston 0
+   extra check, median delay in hours by month (mean discharge at Corwin Springs in cubic feet per second):
+      month  4: discharge   2006 | reported as position 0.83 (delay -13.8 h), as shape 0.17 (delay  10.2 h) | direction right 0.37, wrong 0.63
+      month  5: discharge   6213 | reported as position 0.45 (delay -16.2 h), as shape 0.55 (delay   9.5 h) | direction right 0.71, wrong 0.29
+      month  6: discharge  12490 | reported as position 0.23 (delay  -3.9 h), as shape 0.77 (delay   6.8 h) | direction right 1.00, wrong 0.00
+      month  7: discharge   6728 | reported as position 1.00 (delay  24.0 h), as shape 0.00 (delay    none) | direction right 1.00, wrong 0.00
+      month  8: discharge   2910 | reported as position 1.00 (delay  24.0 h), as shape 0.00 (delay    none) | direction right 1.00, wrong 0.00
+      month  9: discharge   1885 | reported as position 1.00 (delay  24.0 h), as shape 0.00 (delay    none) | direction right 1.00, wrong 0.00
+      month 10: discharge   1630 | reported as position 1.00 (delay  24.0 h), as shape 0.00 (delay    none) | direction right 1.00, wrong 0.00
+      discharge low third   : median delay  24.0 h
+      discharge middle third: median delay  24.0 h
+      discharge high third  : median delay   7.2 h
+== potomac: 8759 steps, delta 48
+   PS-Follow                   precision 0.99  recall 0.96  F1 0.97
+   DTW following relation      precision 0.98  recall 0.59  F1 0.74
+   windowed cross correlation  precision 0.72  recall 0.70  F1 0.71
+   part: distance search alone precision 0.99  recall 0.87  F1 0.93
+   part: correlation search alone precision 0.99  recall 0.92  F1 0.95
+   PS-Follow report, share of time steps: position 0.87, shape 0.10, equivalent 0.00, none 0.03
+   sign +1 (not mirrored) | test p-value: distance 0.05, correlation 0.05 | median delay where a direction is reported: 9.0 steps | fitted scale 0.75, level -0.00
+== furnace: 296 steps, delta 6
+   PS-Follow                   precision 1.00  recall 1.00  F1 1.00
+   DTW following relation      precision 0.00  recall 0.00  F1 0.00
+   windowed cross correlation  precision 0.00  recall 0.00  F1 0.00
+   part: distance search alone precision nan  recall 0.00  F1 0.00
+   part: correlation search alone precision 1.00  recall 1.00  F1 1.00
+   PS-Follow report, share of time steps: position 0.00, shape 1.00, equivalent 0.00, none 0.00
+   sign -1 (mirrored) | test p-value: distance 1.00, correlation 0.05 | median delay where a direction is reported: 5.0 steps | fitted scale -0.94, level -0.04

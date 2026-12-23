@@ -1,0 +1,271 @@
+case,true_direction,pair,tops_right,tops_wrong,tops_cells,tops_call,tops_mixed_right,tops_mixed_wrong,tops_mixed_cells,tops_mixed_call
+camels observed,y follows x,camels30_observed_01644000,630,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels30_observed_01664000,1080,0,6575,0,45,0,6575,0
+camels observed,y follows x,camels30_observed_02065500,675,0,6575,0,405,0,6575,0
+camels observed,y follows x,camels30_observed_02092500,2475,0,6575,0,1890,0,6575,0
+camels observed,y follows x,camels30_observed_02111180,765,0,6575,0,225,90,6575,0
+camels observed,y follows x,camels30_observed_02465493,90,0,6575,0,495,0,6575,0
+camels observed,y follows x,camels30_observed_02481000,3195,0,6575,0,1395,0,6575,0
+camels observed,y follows x,camels30_observed_03173000,450,0,6575,0,180,585,6575,0
+camels observed,y follows x,camels30_observed_03237280,135,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels30_observed_03285000,765,0,6575,0,0,180,6575,0
+camels observed,y follows x,camels30_observed_03455500,1350,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels30_observed_04196800,900,0,6575,0,630,180,6575,0
+camels observed,y follows x,camels30_observed_05508805,90,0,6575,0,0,45,6575,0
+camels observed,y follows x,camels30_observed_05525500,1035,0,6575,0,180,180,6575,0
+camels observed,y follows x,camels30_observed_06888500,225,90,6575,0,180,630,6575,0
+camels observed,y follows x,camels30_observed_06889500,405,0,6575,0,45,270,6575,0
+camels observed,y follows x,camels30_observed_07060710,180,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels30_observed_07066000,720,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels30_observed_07261000,45,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels30_observed_07291000,90,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels30_observed_07362100,360,0,6575,0,1040,0,6575,0
+camels observed,y follows x,camels30_observed_08066200,1125,0,6575,0,540,0,6575,0
+camels observed,y follows x,camels30_observed_08066300,1935,0,6575,0,1485,0,6575,0
+camels observed,y follows x,camels30_observed_08195000,1265,0,6575,0,1125,0,6575,0
+camels observed,y follows x,camels30_observed_09510200,1800,0,6575,0,1890,0,6575,0
+camels observed,y follows x,camels30_observed_10259000,2025,0,6575,0,3600,0,6575,1
+camels observed,y follows x,camels30_observed_11148900,2160,0,6575,0,3420,0,6575,1
+camels observed,y follows x,camels30_observed_11476600,4320,0,6575,1,2250,0,6575,0
+camels observed,y follows x,camels30_observed_12073500,4730,0,6575,1,2970,0,6575,0
+camels observed,y follows x,camels30_observed_14400000,5810,0,6575,1,2160,270,6575,0
+camels shift5,none,camels30_shift5_01644000,0,135,6575,0,135,180,6575,0
+camels shift5,none,camels30_shift5_01664000,45,0,6575,0,45,315,6575,0
+camels shift5,none,camels30_shift5_02065500,0,0,6575,0,90,0,6575,0
+camels shift5,none,camels30_shift5_02092500,0,450,6575,0,270,0,6575,0
+camels shift5,none,camels30_shift5_02111180,90,0,6575,0,45,45,6575,0
+camels shift5,none,camels30_shift5_02465493,0,0,6575,0,45,0,6575,0
+camels shift5,none,camels30_shift5_02481000,0,225,6575,0,0,180,6575,0
+camels shift5,none,camels30_shift5_03173000,0,0,6575,0,0,0,6575,0
+camels shift5,none,camels30_shift5_03237280,0,0,6575,0,0,225,6575,0
+camels shift5,none,camels30_shift5_03285000,450,0,6575,0,90,90,6575,0
+camels shift5,none,camels30_shift5_03455500,0,0,6575,0,135,0,6575,0
+camels shift5,none,camels30_shift5_04196800,0,500,6575,0,0,360,6575,0
+camels shift5,none,camels30_shift5_05508805,135,0,6575,0,0,0,6575,0
+camels shift5,none,camels30_shift5_05525500,0,270,6575,0,90,135,6575,0
+camels shift5,none,camels30_shift5_06888500,180,450,6575,0,0,180,6575,0
+camels shift5,none,camels30_shift5_06889500,0,315,6575,0,0,0,6575,0
+camels shift5,none,camels30_shift5_07060710,180,635,6575,0,90,0,6575,0
+camels shift5,none,camels30_shift5_07066000,45,0,6575,0,90,135,6575,0
+camels shift5,none,camels30_shift5_07261000,0,0,6575,0,45,0,6575,0
+camels shift5,none,camels30_shift5_07291000,225,0,6575,0,0,135,6575,0
+camels shift5,none,camels30_shift5_07362100,0,0,6575,0,405,0,6575,0
+camels shift5,none,camels30_shift5_08066200,0,0,6575,0,0,0,6575,0
+camels shift5,none,camels30_shift5_08066300,0,90,6575,0,90,90,6575,0
+camels shift5,none,camels30_shift5_08195000,0,0,6575,0,450,0,6575,0
+camels shift5,none,camels30_shift5_09510200,765,0,6575,0,2115,0,6575,0
+camels shift5,none,camels30_shift5_10259000,1350,0,6575,0,2970,270,6575,0
+camels shift5,none,camels30_shift5_11148900,90,0,6575,0,900,0,6575,0
+camels shift5,none,camels30_shift5_11476600,270,0,6575,0,1170,0,6575,0
+camels shift5,none,camels30_shift5_12073500,585,90,6575,0,1440,635,6575,0
+camels shift5,none,camels30_shift5_14400000,270,360,6575,0,450,770,6575,0
+camels shift9,none,camels30_shift9_01644000,45,45,6575,0,135,180,6575,0
+camels shift9,none,camels30_shift9_01664000,90,0,6575,0,180,405,6575,0
+camels shift9,none,camels30_shift9_02065500,0,0,6575,0,180,0,6575,0
+camels shift9,none,camels30_shift9_02092500,135,0,6575,0,225,45,6575,0
+camels shift9,none,camels30_shift9_02111180,0,0,6575,0,45,0,6575,0
+camels shift9,none,camels30_shift9_02465493,0,0,6575,0,180,0,6575,0
+camels shift9,none,camels30_shift9_02481000,0,180,6575,0,905,0,6575,0
+camels shift9,none,camels30_shift9_03173000,0,45,6575,0,45,180,6575,0
+camels shift9,none,camels30_shift9_03237280,0,90,6575,0,0,315,6575,0
+camels shift9,none,camels30_shift9_03285000,0,0,6575,0,0,90,6575,0
+camels shift9,none,camels30_shift9_03455500,0,180,6575,0,0,270,6575,0
+camels shift9,none,camels30_shift9_04196800,45,0,6575,0,0,225,6575,0
+camels shift9,none,camels30_shift9_05508805,0,0,6575,0,0,180,6575,0
+camels shift9,none,camels30_shift9_05525500,0,180,6575,0,0,270,6575,0
+camels shift9,none,camels30_shift9_06888500,90,45,6575,0,180,495,6575,0
+camels shift9,none,camels30_shift9_06889500,0,45,6575,0,0,90,6575,0
+camels shift9,none,camels30_shift9_07060710,0,0,6575,0,0,0,6575,0
+camels shift9,none,camels30_shift9_07066000,90,45,6575,0,90,0,6575,0
+camels shift9,none,camels30_shift9_07261000,0,180,6575,0,0,90,6575,0
+camels shift9,none,camels30_shift9_07291000,360,0,6575,0,585,0,6575,0
+camels shift9,none,camels30_shift9_07362100,45,0,6575,0,180,0,6575,0
+camels shift9,none,camels30_shift9_08066200,180,0,6575,0,180,0,6575,0
+camels shift9,none,camels30_shift9_08066300,0,0,6575,0,180,0,6575,0
+camels shift9,none,camels30_shift9_08195000,0,0,6575,0,855,0,6575,0
+camels shift9,none,camels30_shift9_09510200,0,0,6575,0,585,0,6575,0
+camels shift9,none,camels30_shift9_10259000,0,270,6575,0,2835,135,6575,0
+camels shift9,none,camels30_shift9_11148900,450,0,6575,0,1485,0,6575,0
+camels shift9,none,camels30_shift9_11476600,855,0,6575,0,2385,0,6575,0
+camels shift9,none,camels30_shift9_12073500,90,0,6575,0,540,225,6575,0
+camels shift9,none,camels30_shift9_14400000,810,0,6575,0,900,635,6575,0
+camels observed,y follows x,camels60_observed_01580000,675,0,6575,0,315,90,6575,0
+camels observed,y follows x,camels60_observed_01583500,585,0,6575,0,135,225,6575,0
+camels observed,y follows x,camels60_observed_01632900,405,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels60_observed_01666500,450,0,6575,0,180,0,6575,0
+camels observed,y follows x,camels60_observed_01667500,810,0,6575,0,360,0,6575,0
+camels observed,y follows x,camels60_observed_01669520,1665,0,6575,0,855,360,6575,0
+camels observed,y follows x,camels60_observed_02028500,1170,0,6575,0,315,180,6575,0
+camels observed,y follows x,camels60_observed_02046000,540,0,6575,0,990,0,6575,0
+camels observed,y follows x,camels60_observed_02056900,1215,0,6575,0,675,135,6575,0
+camels observed,y follows x,camels60_observed_02111500,1305,0,6575,0,0,90,6575,0
+camels observed,y follows x,camels60_observed_02118500,450,0,6575,0,45,45,6575,0
+camels observed,y follows x,camels60_observed_02140991,1215,0,6575,0,45,270,6575,0
+camels observed,y follows x,camels60_observed_02143040,1125,0,6575,0,585,0,6575,0
+camels observed,y follows x,camels60_observed_02221525,1350,0,6575,0,1125,0,6575,0
+camels observed,y follows x,camels60_observed_02361000,225,0,6575,0,990,0,6575,0
+camels observed,y follows x,camels60_observed_02372250,1125,0,6575,0,2115,0,6575,0
+camels observed,y follows x,camels60_observed_02384540,945,0,6575,0,450,0,6575,0
+camels observed,y follows x,camels60_observed_02464000,720,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels60_observed_02469800,1710,0,6575,0,1620,0,6575,0
+camels observed,y follows x,camels60_observed_02479300,2430,0,6575,0,990,0,6575,0
+camels observed,y follows x,camels60_observed_02481510,3195,0,6575,0,1305,0,6575,0
+camels observed,y follows x,camels60_observed_03238500,45,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels60_observed_03338780,810,0,6575,0,495,360,6575,0
+camels observed,y follows x,camels60_observed_03346000,1215,0,6575,0,495,0,6575,0
+camels observed,y follows x,camels60_observed_03366500,540,0,6575,0,0,0,6575,0
+camels observed,y follows x,camels60_observed_03456500,1395,0,6575,0,540,0,6575,0
+camels observed,y follows x,camels60_observed_03504000,1575,0,6575,0,225,90,6575,0
+camels observed,y follows x,camels60_observed_03604000,1305,0,6575,0,270,0,6575,0
+camels observed,y follows x,camels60_observed_05487980,180,45,6575,0,90,1260,6575,0
+camels observed,y follows x,camels60_observed_05495000,405,0,6575,0,90,1035,6575,0
+camels observed,y follows x,camels60_observed_06803530,0,0,6575,0,0,90,6575,0
+camels observed,y follows x,camels60_observed_06814000,0,0,6575,0,0,405,6575,0
+camels observed,y follows x,camels60_observed_06889200,225,0,6575,0,0,360,6575,0
+camels observed,y follows x,camels60_observed_06892000,1215,0,6575,0,360,90,6575,0
+camels observed,y follows x,camels60_observed_06903400,0,180,6575,0,0,1530,6575,0
+camels observed,y follows x,camels60_observed_06906800,495,45,6575,0,225,90,6575,0
+camels observed,y follows x,camels60_observed_06911900,0,45,6575,0,0,450,6575,0
+camels observed,y follows x,camels60_observed_06921070,225,0,6575,0,0,135,6575,0
+camels observed,y follows x,camels60_observed_06921200,405,45,6575,0,0,135,6575,0
+camels observed,y follows x,camels60_observed_07057500,585,0,6575,0,45,585,6575,0
+camels observed,y follows x,camels60_observed_07145700,315,0,6575,0,495,0,6575,0
+camels observed,y follows x,camels60_observed_07167500,360,0,6575,0,180,0,6575,0
+camels observed,y follows x,camels60_observed_07299670,315,0,6575,0,225,45,6575,0
+camels observed,y follows x,camels60_observed_07315200,0,0,6575,0,0,270,6575,0
+camels observed,y follows x,camels60_observed_07315700,405,0,6575,0,315,0,6575,0
+camels observed,y follows x,camels60_observed_07340300,90,0,6575,0,0,45,6575,0
+camels observed,y follows x,camels60_observed_07359610,135,0,6575,0,135,0,6575,0
+camels observed,y follows x,camels60_observed_07375000,1890,0,6575,0,990,0,6575,0
+camels observed,y follows x,camels60_observed_08082700,180,45,6575,0,585,0,6575,0
+camels observed,y follows x,camels60_observed_08104900,1220,0,6575,0,180,0,6575,0
+camels observed,y follows x,camels60_observed_08194200,1400,0,6575,0,765,0,6575,0
+camels observed,y follows x,camels60_observed_08196000,635,0,6575,0,1085,0,6575,0
+camels observed,y follows x,camels60_observed_11141280,4505,0,6575,1,3240,0,6575,0
+camels observed,y follows x,camels60_observed_11468500,4460,0,6575,1,3735,0,6575,1
+camels observed,y follows x,camels60_observed_11532500,5715,0,6575,1,2565,0,6575,0
+camels observed,y follows x,camels60_observed_12013500,5405,0,6575,1,1665,0,6575,0
+camels observed,y follows x,camels60_observed_12020000,1890,0,6575,0,360,0,6575,0
+camels observed,y follows x,camels60_observed_14187000,5985,0,6575,1,4590,0,6575,1
+camels observed,y follows x,camels60_observed_14303200,4730,0,6575,1,1935,0,6575,0
+camels observed,y follows x,camels60_observed_14306340,6530,0,6575,1,4050,0,6575,1
+camels shift5,none,camels60_shift5_01580000,0,90,6575,0,90,180,6575,0
+camels shift5,none,camels60_shift5_01583500,0,0,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_01632900,0,0,6575,0,135,180,6575,0
+camels shift5,none,camels60_shift5_01666500,0,0,6575,0,135,45,6575,0
+camels shift5,none,camels60_shift5_01667500,360,0,6575,0,225,0,6575,0
+camels shift5,none,camels60_shift5_01669520,90,45,6575,0,270,0,6575,0
+camels shift5,none,camels60_shift5_02028500,0,0,6575,0,315,0,6575,0
+camels shift5,none,camels60_shift5_02046000,0,0,6575,0,180,135,6575,0
+camels shift5,none,camels60_shift5_02056900,0,0,6575,0,225,0,6575,0
+camels shift5,none,camels60_shift5_02111500,0,0,6575,0,360,0,6575,0
+camels shift5,none,camels60_shift5_02118500,270,0,6575,0,450,0,6575,0
+camels shift5,none,camels60_shift5_02140991,0,45,6575,0,0,90,6575,0
+camels shift5,none,camels60_shift5_02143040,0,0,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_02221525,90,180,6575,0,405,0,6575,0
+camels shift5,none,camels60_shift5_02361000,45,90,6575,0,450,0,6575,0
+camels shift5,none,camels60_shift5_02372250,0,90,6575,0,450,45,6575,0
+camels shift5,none,camels60_shift5_02384540,135,0,6575,0,225,90,6575,0
+camels shift5,none,camels60_shift5_02464000,0,315,6575,0,360,360,6575,0
+camels shift5,none,camels60_shift5_02469800,0,0,6575,0,270,225,6575,0
+camels shift5,none,camels60_shift5_02479300,270,0,6575,0,0,90,6575,0
+camels shift5,none,camels60_shift5_02481510,135,405,6575,0,180,450,6575,0
+camels shift5,none,camels60_shift5_03238500,0,0,6575,0,0,360,6575,0
+camels shift5,none,camels60_shift5_03338780,0,0,6575,0,0,90,6575,0
+camels shift5,none,camels60_shift5_03346000,135,315,6575,0,0,540,6575,0
+camels shift5,none,camels60_shift5_03366500,0,0,6575,0,135,45,6575,0
+camels shift5,none,camels60_shift5_03456500,0,45,6575,0,450,90,6575,0
+camels shift5,none,camels60_shift5_03504000,0,0,6575,0,135,0,6575,0
+camels shift5,none,camels60_shift5_03604000,0,45,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_05487980,135,45,6575,0,0,90,6575,0
+camels shift5,none,camels60_shift5_05495000,180,0,6575,0,135,135,6575,0
+camels shift5,none,camels60_shift5_06803530,180,135,6575,0,0,585,6575,0
+camels shift5,none,camels60_shift5_06814000,0,270,6575,0,0,450,6575,0
+camels shift5,none,camels60_shift5_06889200,0,270,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_06892000,0,450,6575,0,0,900,6575,0
+camels shift5,none,camels60_shift5_06903400,0,0,6575,0,0,360,6575,0
+camels shift5,none,camels60_shift5_06906800,45,450,6575,0,0,900,6575,0
+camels shift5,none,camels60_shift5_06911900,0,450,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_06921070,180,45,6575,0,90,0,6575,0
+camels shift5,none,camels60_shift5_06921200,45,0,6575,0,135,0,6575,0
+camels shift5,none,camels60_shift5_07057500,0,0,6575,0,90,0,6575,0
+camels shift5,none,camels60_shift5_07145700,225,0,6575,0,135,0,6575,0
+camels shift5,none,camels60_shift5_07167500,45,0,6575,0,0,90,6575,0
+camels shift5,none,camels60_shift5_07299670,0,90,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_07315200,225,180,6575,0,90,135,6575,0
+camels shift5,none,camels60_shift5_07315700,45,45,6575,0,90,45,6575,0
+camels shift5,none,camels60_shift5_07340300,225,45,6575,0,0,180,6575,0
+camels shift5,none,camels60_shift5_07359610,45,0,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_07375000,90,45,6575,0,225,0,6575,0
+camels shift5,none,camels60_shift5_08082700,0,0,6575,0,0,0,6575,0
+camels shift5,none,camels60_shift5_08104900,0,0,6575,0,180,0,6575,0
+camels shift5,none,camels60_shift5_08194200,0,0,6575,0,225,0,6575,0
+camels shift5,none,camels60_shift5_08196000,1040,0,6575,0,1125,0,6575,0
+camels shift5,none,camels60_shift5_11141280,1035,0,6575,0,2210,0,6575,0
+camels shift5,none,camels60_shift5_11468500,360,0,6575,0,1940,360,6575,0
+camels shift5,none,camels60_shift5_11532500,90,90,6575,0,540,680,6575,0
+camels shift5,none,camels60_shift5_12013500,0,0,6575,0,675,315,6575,0
+camels shift5,none,camels60_shift5_12020000,0,135,6575,0,720,360,6575,0
+camels shift5,none,camels60_shift5_14187000,585,180,6575,0,1935,90,6575,0
+camels shift5,none,camels60_shift5_14303200,180,0,6575,0,1170,315,6575,0
+camels shift5,none,camels60_shift5_14306340,450,0,6575,0,1530,0,6575,0
+camels shift9,none,camels60_shift9_01580000,0,0,6575,0,405,45,6575,0
+camels shift9,none,camels60_shift9_01583500,45,0,6575,0,225,45,6575,0
+camels shift9,none,camels60_shift9_01632900,45,0,6575,0,635,900,6575,0
+camels shift9,none,camels60_shift9_01666500,0,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_01667500,90,0,6575,0,180,0,6575,0
+camels shift9,none,camels60_shift9_01669520,90,45,6575,0,45,45,6575,0
+camels shift9,none,camels60_shift9_02028500,135,0,6575,0,45,0,6575,0
+camels shift9,none,camels60_shift9_02046000,0,0,6575,0,315,270,6575,0
+camels shift9,none,camels60_shift9_02056900,0,0,6575,0,500,270,6575,0
+camels shift9,none,camels60_shift9_02111500,135,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_02118500,0,225,6575,0,45,225,6575,0
+camels shift9,none,camels60_shift9_02140991,0,180,6575,0,45,225,6575,0
+camels shift9,none,camels60_shift9_02143040,0,90,6575,0,0,45,6575,0
+camels shift9,none,camels60_shift9_02221525,45,0,6575,0,225,0,6575,0
+camels shift9,none,camels60_shift9_02361000,360,0,6575,0,90,0,6575,0
+camels shift9,none,camels60_shift9_02372250,360,0,6575,0,855,0,6575,0
+camels shift9,none,camels60_shift9_02384540,90,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_02464000,0,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_02469800,180,0,6575,0,765,0,6575,0
+camels shift9,none,camels60_shift9_02479300,315,0,6575,0,450,0,6575,0
+camels shift9,none,camels60_shift9_02481510,0,0,6575,0,0,180,6575,0
+camels shift9,none,camels60_shift9_03238500,0,0,6575,0,0,45,6575,0
+camels shift9,none,camels60_shift9_03338780,0,90,6575,0,0,90,6575,0
+camels shift9,none,camels60_shift9_03346000,135,135,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_03366500,0,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_03456500,45,0,6575,0,0,90,6575,0
+camels shift9,none,camels60_shift9_03504000,45,0,6575,0,180,0,6575,0
+camels shift9,none,camels60_shift9_03604000,0,0,6575,0,135,45,6575,0
+camels shift9,none,camels60_shift9_05487980,0,585,6575,0,0,1620,6575,0
+camels shift9,none,camels60_shift9_05495000,45,360,6575,0,0,450,6575,0
+camels shift9,none,camels60_shift9_06803530,180,0,6575,0,0,590,6575,0
+camels shift9,none,camels60_shift9_06814000,0,0,6575,0,0,315,6575,0
+camels shift9,none,camels60_shift9_06889200,0,0,6575,0,0,45,6575,0
+camels shift9,none,camels60_shift9_06892000,90,0,6575,0,45,45,6575,0
+camels shift9,none,camels60_shift9_06903400,0,360,6575,0,0,630,6575,0
+camels shift9,none,camels60_shift9_06906800,0,0,6575,0,90,90,6575,0
+camels shift9,none,camels60_shift9_06911900,0,45,6575,0,0,45,6575,0
+camels shift9,none,camels60_shift9_06921070,0,135,6575,0,90,0,6575,0
+camels shift9,none,camels60_shift9_06921200,0,225,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_07057500,180,90,6575,0,180,45,6575,0
+camels shift9,none,camels60_shift9_07145700,0,45,6575,0,135,585,6575,0
+camels shift9,none,camels60_shift9_07167500,0,0,6575,0,0,270,6575,0
+camels shift9,none,camels60_shift9_07299670,0,0,6575,0,0,90,6575,0
+camels shift9,none,camels60_shift9_07315200,0,0,6575,0,225,315,6575,0
+camels shift9,none,camels60_shift9_07315700,270,315,6575,0,45,315,6575,0
+camels shift9,none,camels60_shift9_07340300,0,0,6575,0,315,90,6575,0
+camels shift9,none,camels60_shift9_07359610,0,0,6575,0,225,0,6575,0
+camels shift9,none,camels60_shift9_07375000,180,45,6575,0,225,0,6575,0
+camels shift9,none,camels60_shift9_08082700,0,0,6575,0,0,0,6575,0
+camels shift9,none,camels60_shift9_08104900,0,0,6575,0,135,0,6575,0
+camels shift9,none,camels60_shift9_08194200,45,0,6575,0,360,270,6575,0
+camels shift9,none,camels60_shift9_08196000,0,450,6575,0,450,0,6575,0
+camels shift9,none,camels60_shift9_11141280,315,0,6575,0,2025,45,6575,0
+camels shift9,none,camels60_shift9_11468500,450,0,6575,0,2385,0,6575,0
+camels shift9,none,camels60_shift9_11532500,945,0,6575,0,1980,135,6575,0
+camels shift9,none,camels60_shift9_12013500,135,225,6575,0,720,0,6575,0
+camels shift9,none,camels60_shift9_12020000,270,0,6575,0,225,0,6575,0
+camels shift9,none,camels60_shift9_14187000,585,270,6575,0,1530,0,6575,0
+camels shift9,none,camels60_shift9_14303200,45,90,6575,0,180,450,6575,0
+camels shift9,none,camels60_shift9_14306340,360,0,6575,0,1035,45,6575,0

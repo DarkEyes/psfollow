@@ -1,0 +1,24 @@
+== yellowstone: 20544 steps, delta 96
+   PS-Follow                   precision 0.87  recall 0.87  F1 0.87 | call: W follows U (right)
+   DTW following relation      precision 0.83  recall 0.44  F1 0.58 | call: none
+   windowed cross correlation  precision 0.99  recall 0.99  F1 0.99 | call: W follows U (right)
+   TOPS                        precision 0.81  recall 0.78  F1 0.79 | call: W follows U (right) | median delay 10.4 steps, 0.41 s
+   TOPS, scale rms             precision 0.85  recall 0.81  F1 0.83 | call: W follows U (right)
+   PCMCI                       call: U follows W (wrong) | lag 7 steps | links U to W: (True, 0.049420520483706334, 41), W to U: (True, 0.05901693936473485, 7) | 38.4 s
+   PCMCI+                      call: W follows U (right) | lag 41 steps | links U to W: (True, 0.06766437848597356, 41), W to U: (False, 0.0, 1), lag 0: '<--' | 16.9 s
+== potomac: 8759 steps, delta 48
+   PS-Follow                   precision 0.99  recall 0.96  F1 0.97 | call: W follows U (right)
+   DTW following relation      precision 0.98  recall 0.59  F1 0.74 | call: W follows U (right)
+   windowed cross correlation  precision 0.72  recall 0.70  F1 0.71 | call: W follows U (right)
+   TOPS                        precision 1.00  recall 0.62  F1 0.77 | call: W follows U (right) | median delay 5.2 steps, 0.07 s
+   TOPS, scale rms             precision 1.00  recall 0.62  F1 0.77 | call: W follows U (right)
+   PCMCI                       call: W follows U (right) | lag 3 steps | links U to W: (True, 0.07557244500794744, 3), W to U: (True, 0.05718504008683497, 1) | 1.9 s
+   PCMCI+                      call: W follows U (right) | lag 3 steps | links U to W: (True, 0.057241710074899074, 3), W to U: (False, 0.0, 1), lag 0: '<--' | 1.1 s
+== furnace: 296 steps, delta 6
+   PS-Follow                   precision 1.00  recall 1.00  F1 1.00 | call: W follows U (right)
+   DTW following relation      precision 0.00  recall 0.00  F1 0.00 | call: U follows W (wrong)
+   windowed cross correlation  precision 0.00  recall 0.00  F1 0.00 | call: U follows W (wrong)
+   TOPS                        precision 0.00  recall 0.00  F1 0.00 | call: none | median delay -2.0 steps, 0.00 s
+   TOPS, scale rms             precision 0.00  recall 0.00  F1 0.00 | call: none
+   PCMCI                       call: W follows U (right) | lag 5 steps | links U to W: (True, 0.18026704052580544, 5), W to U: (False, 0.0, 1) | 0.1 s
+   PCMCI+                      call: none | lag 0 steps | links U to W: (False, 0.0, 1), W to U: (False, 0.0, 1), lag 0: '' | 0.1 s

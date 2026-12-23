@@ -1,0 +1,46 @@
+== simulated pairs: 840 pairs. Precision / recall / F1 over time steps, pairs with no direction as the negative class
+   full               0.98 / 1.00 / 0.99 | share of time steps with a direction on pairs with none: 0.05 | over pairs: 600 right of 601 calls, 600 pairs with a direction
+   distance_alone     0.98 / 0.69 / 0.81 | share of time steps with a direction on pairs with none: 0.02 | over pairs: 412 right of 413 calls, 600 pairs with a direction
+   correlation_alone  0.96 / 0.86 / 0.91 | share of time steps with a direction on pairs with none: 0.04 | over pairs: 511 right of 512 calls, 600 pairs with a direction
+   no_test            0.76 / 0.87 / 0.81 | share of time steps with a direction on pairs with none: 0.38 | over pairs: 539 right of 629 calls, 600 pairs with a direction
+   shape_first        0.96 / 0.98 / 0.97 | share of time steps with a direction on pairs with none: 0.06 | over pairs: 599 right of 601 calls, 600 pairs with a direction
+   F1 over time steps per case (pairs with a direction), or share with any direction:
+      clear, both              full 1.00 | distance_alone 1.00 | correlation_alone 1.00 | no_test 1.00 | shape_first 1.00
+      clear, shape_only        full 0.98 | distance_alone 0.55 | correlation_alone 1.00 | no_test 0.98 | shape_first 1.00
+      clear, shape_mirrored    full 1.00 | distance_alone 0.00 | correlation_alone 1.00 | no_test 0.73 | shape_first 1.00
+      clear, position_only     full 1.00 | distance_alone 1.00 | correlation_alone 0.03 | no_test 1.00 | shape_first 0.99
+      clear, neither           full 0.05 | distance_alone 0.00 | correlation_alone 0.05 | no_test 0.66 | shape_first 0.05
+      clear, equivalent        full 0.00 | distance_alone 0.00 | correlation_alone 0.00 | no_test 0.00 | shape_first 0.00
+      mixed, both_constant     full 1.00 | distance_alone 1.00 | correlation_alone 1.00 | no_test 1.00 | shape_first 1.00
+      mixed, both_fast_change  full 1.00 | distance_alone 1.00 | correlation_alone 0.99 | no_test 1.00 | shape_first 1.00
+      mixed, scale_offset      full 1.00 | distance_alone 0.97 | correlation_alone 1.00 | no_test 1.00 | shape_first 1.00
+      mixed, drift_level       full 0.99 | distance_alone 0.74 | correlation_alone 1.00 | no_test 0.99 | shape_first 1.00
+      mixed, mirrored          full 1.00 | distance_alone 0.00 | correlation_alone 1.00 | no_test 0.01 | shape_first 1.00
+      mixed, position_only     full 1.00 | distance_alone 1.00 | correlation_alone 0.66 | no_test 1.00 | shape_first 0.84
+      mixed, unrelated         full 0.08 | distance_alone 0.03 | correlation_alone 0.06 | no_test 0.79 | shape_first 0.08
+      mixed, zero_delay        full 0.08 | distance_alone 0.07 | correlation_alone 0.06 | no_test 0.08 | shape_first 0.09
+== three real pairs: 3 pairs. Precision / recall / F1 over time steps, pairs with no direction as the negative class
+   full               0.91 / 0.90 / 0.90 | over pairs: 3 right of 3 calls, 3 pairs with a direction
+   distance_alone     0.89 / 0.71 / 0.79 | over pairs: 2 right of 2 calls, 3 pairs with a direction
+   correlation_alone  1.00 / 0.98 / 0.99 | over pairs: 3 right of 3 calls, 3 pairs with a direction
+   no_test            0.90 / 0.89 / 0.89 | over pairs: 2 right of 3 calls, 3 pairs with a direction
+   shape_first        1.00 / 0.99 / 0.99 | over pairs: 3 right of 3 calls, 3 pairs with a direction
+   F1 over time steps per case (pairs with a direction), or share with any direction:
+      yellowstone              full 0.87 | distance_alone 0.74 | correlation_alone 1.00 | no_test 0.87 | shape_first 1.00
+      potomac                  full 0.97 | distance_alone 0.93 | correlation_alone 0.95 | no_test 0.97 | shape_first 0.97
+      furnace                  full 1.00 | distance_alone 0.00 | correlation_alone 1.00 | no_test 0.00 | shape_first 1.00
+== CAMELS: 270 pairs. Precision / recall / F1 over time steps, pairs with no direction as the negative class
+   full               0.79 / 0.46 / 0.58 | share of time steps with a direction on pairs with none: 0.06 | over pairs: 41 right of 45 calls, 90 pairs with a direction
+   distance_alone     0.66 / 0.04 / 0.08 | share of time steps with a direction on pairs with none: 0.01 | over pairs: 4 right of 4 calls, 90 pairs with a direction
+   correlation_alone  0.81 / 0.45 / 0.58 | share of time steps with a direction on pairs with none: 0.05 | over pairs: 39 right of 43 calls, 90 pairs with a direction
+   no_test            0.23 / 0.49 / 0.32 | share of time steps with a direction on pairs with none: 0.82 | over pairs: 44 right of 140 calls, 90 pairs with a direction
+   shape_first        0.79 / 0.46 / 0.58 | share of time steps with a direction on pairs with none: 0.06 | over pairs: 41 right of 45 calls, 90 pairs with a direction
+== fish: median over 24 trials (precision / recall / F1)
+   full               0.76 / 0.64 / 0.70
+   distance_alone     0.76 / 0.64 / 0.70
+   correlation_alone  0.56 / 0.36 / 0.42
+   both_on            0.73 / 0.70 / 0.72
+   shape_first        0.63 / 0.57 / 0.60
+   each_pair_alone    0.72 / 0.53 / 0.60
+== baboons, others follow ID 3, steps 1-100: full 1.00 / 1.00 / 1.00 | distance_alone 1.00 / 0.98 / 0.99 | correlation_alone 0.75 / 0.55 / 0.64 | both_on 1.00 / 1.00 / 1.00 | shape_first 0.81 / 0.81 / 0.81 | each_pair_alone 1.00 / 1.00 / 1.00
+== baboons, others follow ID 1, steps 200-300: full 1.00 / 1.00 / 1.00 | distance_alone 1.00 / 1.00 / 1.00 | correlation_alone 0.77 / 0.70 / 0.74 | both_on 1.00 / 1.00 / 1.00 | shape_first 0.78 / 0.76 / 0.77 | each_pair_alone 1.00 / 1.00 / 1.00

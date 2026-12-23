@@ -1,0 +1,8 @@
+include LICENSE README.md
+include psfollow/ffr.c
+prune baselines
+prune experiments
+prune examples
+prune notebooks
+prune data
+prune results
