@@ -9,7 +9,7 @@ The repository
 |---|---|
 | `psfollow/` | The package. `core.py` holds `analyze`, `population_gate`, `report_windows`, and `default_params`. `ffr.c` and `ffr.py` hold the score tables, the search, the DTW (Dynamic Time Warping) following relation of mFLICA as a C port, and windowed cross correlation. `datasets.py` holds `load_baboons` |
 | `examples/` | `baboons.py`, `mirrored.py`, and `quickstart.py`, the examples of the manual |
-| `baselines/` | The symmetric thermal optimal path, TOPS (`tops.c`, `tops.py`). The PC algorithm with the momentary conditional independence test, PCMCI and PCMCI+ (`pcmci_base.py`). The forecasting model Moirai (`moirai_base.py`). Variable-Lag Transfer Entropy, VLTE (`vlte_pairs.R`, `vlte_src/`). The following relationship of Li, Wu, and Crofoot (2013), FOL (`fol.py`) |
+| `baselines/` | The symmetric thermal optimal path, TOPS (`tops.c`, `tops.py`). The PC algorithm with the momentary conditional independence test, PCMCI and PCMCI+ (`pcmci_base.py`). The forecasting model Moirai (`moirai_base.py`). Variable-Lag Transfer Entropy, VLTE (`vlte_pairs.R`, `vlte_src/`). The following relationship of Li, Wu, and Crofoot (2013), FOL (`fol.py`). The aligned correlation of Gupta and Chatterjee (2026), AC (`ac.c`, `ac.py`) |
 | `experiments/` | The scripts behind every table and figure |
 | `notebooks/` | The Moirai baseline on Colab |
 | `data/` | All real data, with the sources to cite in `data/README.md`. The simulated pairs are generated |
@@ -41,6 +41,8 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | TOPS with the mixed distance | `python3 run_tops_mixed.py sim`, `real`, `camels`, then `summary` | all | 5 minutes |
 | TOPS, PCMCI, PCMCI+ on the real pairs and CAMELS | `python3 run_baselines_real.py`, `python3 run_camels_baselines.py` | single pairs, camels | 10 minutes |
 | FOL on the simulation, the fish, the baboons, the real pairs, and CAMELS | `python3 run_fol.py` | all | 1 minute on two cores |
+| AC on the simulation, the real pairs, and CAMELS | `python3 run_ac.py` | simulation, single pairs, camels | 5 minutes on two cores, 3.4 GB of memory for the Yellowstone pair |
+| Checks of our AC code against its paper | `python3 check_ac.py` | none | 30 seconds |
 | VLTE | in R: `source("experiments/run_vlte_all.R")` | simulation, single pairs, camels | hours |
 | Moirai | `python3 run_moirai.py`, `python3 run_moirai_real.py`, or the notebook | simulation, single pairs, camels | minutes per 100 pairs on a GPU |
 | The example dataset of the package | `python3 export_baboons.py` | baboon | seconds |
@@ -57,6 +59,7 @@ Baselines
 - **Windowed cross correlation.**
 - **TOPS.** The symmetric thermal optimal path (Meng, Xu, Zhou, and Sornette, 2017). Our own code. The choices that the paper leaves open are listed at the top of `baselines/tops.py`.
 - **FOL.** The following relationship of Li, Wu, and Crofoot (2013), "Mining Following Relationships in Movement Data", ICDM. Our own code, written from the paper, with both versions FOL-1 and FOL-2. The paper needs a distance threshold dmax. We set it as a quantile of the distances of the pair, and we report every level. The choices that the paper leaves open are listed at the top of `baselines/fol.py`.
+- **AC.** The aligned correlation of Gupta and Chatterjee (2026), "Novel Aligned Correlation Method to Estimate Lead-Lag Relationship Between Time Series", Journal of Forecasting 45, 1052-1068. Our own code, written from the paper. The method is for one dimension, so the fish and the baboons are not run. It gives a lag per time step and no decision. We read the direction from the sign of its lag with the window rule of the other methods. The choices that the paper leaves open are listed at the top of `baselines/ac.py`.
 - **PCMCI and PCMCI+.** Runge et al. (2019) and Runge (2020), through the package tigramite.
 - **VLTE.** Variable-Lag Transfer Entropy of the R package VLTimeCausality. It needs R with the packages dtw and RTransferEntropy.
 - **Moirai.** Woo et al. (2024), a pretrained forecasting model, used in the Granger way (our recipe). It needs torch and uni2ts.

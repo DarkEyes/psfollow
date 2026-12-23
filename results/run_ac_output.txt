@@ -1,0 +1,23 @@
+== Simulation per case: over time steps (precision / recall / F1) | right calls (wrong calls) of 60 pairs | median lag | windows chosen
+   clear, both              1.00 / 1.00 / 1.00 | 60 | 10 | 5:48 12:12
+   clear, shape_only        1.00 / 1.00 / 1.00 | 60 | 10 | 5:1 12:59
+   clear, shape_mirrored    0.32 / 0.31 / 0.32 | 15 (42 wrong) | -5 | 5:60
+   clear, position_only     0.55 / 0.51 / 0.53 | 30 (24 wrong) | 7 | 5:60
+   clear, neither           share with any direction 0.94 | pairs with a call 57 | -11 | 5:60
+   clear, equivalent        share with any direction 0.00 | pairs with a call 0 | 0 | 5:60
+   mixed, both_constant     0.94 / 0.90 / 0.92 | 57 (1 wrong) | 10 | 5:57 12:3
+   mixed, both_fast_change  0.85 / 0.81 / 0.83 | 52 (7 wrong) | 10 | 5:60
+   mixed, scale_offset      1.00 / 0.99 / 0.99 | 60 | 10 | 5:40 12:20
+   mixed, drift_level       0.90 / 0.86 / 0.88 | 53 (4 wrong) | 10 | 5:60
+   mixed, mirrored          0.39 / 0.36 / 0.38 | 19 (35 wrong) | -5 | 5:60
+   mixed, position_only     0.74 / 0.66 / 0.70 | 40 (12 wrong) | 10 | 5:53 12:6 25:1
+   mixed, unrelated         share with any direction 0.94 | pairs with a call 56 | 3 | 5:60
+   mixed, zero_delay        share with any direction 0.33 | pairs with a call 13 | 0 | 5:60
+   average of the cases with a direction: 0.77 / 0.74 / 0.75 | average share on the cases with no direction: 0.55
+   all cases as one score over time steps: 0.63 / 0.74 / 0.68 | calls over the 840 pairs: 0.64 / 0.74 / 0.69 (446 right of 697 calls)
+== Three real pairs (precision / recall / F1 over time steps, the call, and the median lag in steps)
+   potomac      0.87 / 0.68 / 0.76, right, 8, window 12:1
+   furnace      0.00 / 0.00 / 0.00, wrong, -4, window 5:1
+   yellowstone  1.00 / 0.95 / 0.97, right, 38, window 5:1
+== CAMELS, 90 related and 180 unrelated pairs. Over time steps with the unrelated pairs as the negative class | calls over pairs
+   0.17 / 0.38 / 0.24 | 0.17 / 0.36 / 0.23 (32 right, 0 wrong, 156 calls on unrelated pairs) | related pairs alone 0.99 / 0.38 / 0.55, median lag 0 days
