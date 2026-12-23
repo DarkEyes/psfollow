@@ -112,7 +112,29 @@ T, d = 2000, 10
 X = np.convolve(rng.standard_normal(T + d + 14), np.ones(15) / 15, mode="valid")   # a smooth random series
 U = X[d:]                                              # the leader
 W = -2 * X[:T] + 5 + 0.05 * rng.standard_normal(T)     # W(t) = -2 U(t - 10) + 5 + noise
+```
 
+We can plot both series in steps 280 to 380.
+
+```python
+import matplotlib.pyplot as plt
+
+t = np.arange(280, 380)
+fig, ax = plt.subplots(2, 1, sharex=True)
+ax[0].plot(t, U[280:380])
+ax[0].set_ylabel("U")
+ax[1].plot(t, W[280:380])
+ax[1].set_ylabel("W")
+plt.show()
+```
+
+A valley of U becomes a peak of W 10 time steps later. The values of W are also larger, around 5.
+
+<img src="https://raw.githubusercontent.com/DarkEyes/psfollow/main/docs/figures/mirrored_follower.png" width="650">
+
+We run PS-Follow with a maximum delay of 20 time steps.
+
+```python
 res = psfollow.analyze(U, W, delta=20, rng=rng, distance_test=True)
 ```
 
@@ -135,7 +157,7 @@ res["shape"]["scale"], res["shape"]["level"]
 (array([-1.99719254]), array([4.9995301]))
 ```
 
-The values of W are far from the values of U, so W does not follow U in position. W follows U in shape. PS-Follow finds the mirror, the delay of 10 time steps, the scale near -2, and the level near 5.
+The values of W are far from the values of U, so W does not follow U in position. W follows U in shape. PS-Follow finds the mirror, the delay of 10 time steps, the scale near -2, and the level near 5. The script `examples/mirrored.py` runs this example and draws the figure.
 
 Many pairs of one dataset
 ----------------------------------------------------------------------------------
@@ -198,13 +220,13 @@ This repository also holds everything behind the results of PS-Follow: the basel
 | Folder | Content |
 |---|---|
 | `psfollow/` | The package. `core.py` holds `analyze`, `population_gate`, `report_windows`, and `default_params`. `ffr.c` and `ffr.py` hold the score tables, the search, the DTW (Dynamic Time Warping) following relation of mFLICA as a C port, and windowed cross correlation. `datasets.py` holds `load_baboons` |
-| `examples/` | `baboons.py` and `quickstart.py` |
+| `examples/` | `baboons.py`, `mirrored.py`, and `quickstart.py` |
 | `baselines/` | The symmetric thermal optimal path, TOPS (`tops.c`, `tops.py`). The PC algorithm with the momentary conditional independence test, PCMCI and PCMCI+ (`pcmci_base.py`). The forecasting model Moirai (`moirai_base.py`). Variable-Lag Transfer Entropy, VLTE (`vlte_pairs.R`, `vlte_src/`) |
 | `experiments/` | The scripts behind every table and figure |
 | `notebooks/` | The Moirai baseline on Colab |
 | `data/` | All real data, with the sources to cite in `data/README.md`. The simulated pairs are generated |
 | `results/` | The result files and the printed tables |
-| `docs/figures/` | The figure of this page |
+| `docs/figures/` | The figures of this page |
 
 ### Reproduce the results
 
