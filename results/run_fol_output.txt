@@ -1,0 +1,122 @@
+
+################ FOL-2 (the version that the authors use)
+== Simulation. Over time steps with the cases with no direction as the negative class | calls over the 840 pairs (precision / recall / F1)
+   dmax 5%       0.54 / 0.34 / 0.42 | 1.00 / 0.20 / 0.33 (120 right of 120 calls) | share with any direction on the cases with no direction 0.35
+   dmax 10%      0.53 / 0.38 / 0.44 | 1.00 / 0.37 / 0.54 (220 right of 220 calls) | share with any direction on the cases with no direction 0.40
+   dmax 25%      0.54 / 0.43 / 0.48 | 0.95 / 0.37 / 0.53 (220 right of 232 calls) | share with any direction on the cases with no direction 0.44
+   dmax 50%      0.54 / 0.46 / 0.50 | 0.81 / 0.37 / 0.51 (220 right of 270 calls) | share with any direction on the cases with no direction 0.47
+   dmax 75%      0.55 / 0.48 / 0.52 | 0.79 / 0.38 / 0.51 (227 right of 289 calls) | share with any direction on the cases with no direction 0.49
+   dmax infinity 0.57 / 0.51 / 0.54 | 0.79 / 0.43 / 0.56 (261 right of 330 calls) | share with any direction on the cases with no direction 0.50
+== Simulation per case at the best level, dmax infinity: over time steps (precision / recall / F1) and right calls (wrong calls) of the pairs
+   clear, both              1.00 / 0.79 / 0.88 | 60
+   clear, shape_only        0.19 / 0.13 / 0.15 | 0 (36 wrong)
+   clear, shape_mirrored    0.92 / 0.42 / 0.58 | 4
+   clear, position_only     1.00 / 1.00 / 1.00 | 60
+   clear, neither           share with any direction 0.54 | pairs with a call 0
+   clear, equivalent        share with any direction 0.41 | pairs with a call 0
+   mixed, both_constant     0.91 / 0.61 / 0.73 | 40
+   mixed, both_fast_change  0.87 / 0.56 / 0.68 | 37
+   mixed, scale_offset      0.40 / 0.23 / 0.29 | 0 (1 wrong)
+   mixed, drift_level       0.51 / 0.30 / 0.38 | 0
+   mixed, mirrored          0.13 / 0.08 / 0.10 | 0 (32 wrong)
+   mixed, position_only     1.00 / 1.00 / 1.00 | 60
+   mixed, unrelated         share with any direction 0.55 | pairs with a call 0
+   mixed, zero_delay        share with any direction 0.49 | pairs with a call 0
+== Simulation with two and three dimensions (precision / recall / F1 over time steps | right calls (wrong calls) of 30 pairs)
+   dmax 5%       2 dimensions, position and shape: 0.85 / 0.43 / 0.57 | 0 || 2 dimensions, shape, one mirror: 0.36 / 0.08 / 0.12 | 0 || 2 dimensions, position only: 1.00 / 0.76 / 0.86 | 30 || 2 dimensions, unrelated: any direction 0.39 | 0 calls || 3 dimensions, position and shape: 0.93 / 0.50 / 0.65 | 16 || 3 dimensions, shape, one mirror: 0.28 / 0.06 / 0.10 | 0 || 3 dimensions, position only: 1.00 / 0.68 / 0.81 | 30 || 3 dimensions, unrelated: any direction 0.37 | 0 calls
+   dmax 10%      2 dimensions, position and shape: 0.89 / 0.53 / 0.67 | 30 || 2 dimensions, shape, one mirror: 0.40 / 0.11 / 0.17 | 0 || 2 dimensions, position only: 1.00 / 0.93 / 0.96 | 30 || 2 dimensions, unrelated: any direction 0.46 | 0 calls || 3 dimensions, position and shape: 0.96 / 0.65 / 0.78 | 30 || 3 dimensions, shape, one mirror: 0.32 / 0.10 / 0.15 | 0 || 3 dimensions, position only: 1.00 / 0.89 / 0.94 | 30 || 3 dimensions, unrelated: any direction 0.43 | 0 calls
+   dmax 25%      2 dimensions, position and shape: 0.96 / 0.71 / 0.82 | 30 || 2 dimensions, shape, one mirror: 0.48 / 0.18 / 0.26 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.52 | 0 calls || 3 dimensions, position and shape: 0.99 / 0.85 / 0.91 | 30 || 3 dimensions, shape, one mirror: 0.38 / 0.16 / 0.23 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.51 | 0 calls
+   dmax 50%      2 dimensions, position and shape: 1.00 / 0.82 / 0.90 | 30 || 2 dimensions, shape, one mirror: 0.55 / 0.25 / 0.34 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.56 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.91 / 0.95 | 30 || 3 dimensions, shape, one mirror: 0.43 / 0.22 / 0.29 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.56 | 0 calls
+   dmax 75%      2 dimensions, position and shape: 1.00 / 0.83 / 0.91 | 30 || 2 dimensions, shape, one mirror: 0.60 / 0.30 / 0.40 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.58 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.91 / 0.95 | 30 || 3 dimensions, shape, one mirror: 0.46 / 0.25 / 0.32 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.59 | 0 calls
+   dmax infinity 2 dimensions, position and shape: 1.00 / 0.83 / 0.91 | 30 || 2 dimensions, shape, one mirror: 0.65 / 0.36 / 0.46 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.59 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.91 / 0.95 | 30 || 3 dimensions, shape, one mirror: 0.48 / 0.27 / 0.35 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.59 | 0 calls
+== Fish, 24 trials. Median over the trials (precision / recall / F1) | calls over all pairs
+   dmax 5%       0.63 / 0.09 / 0.15 | no report / 0.00 / 0.00
+   dmax 10%      0.63 / 0.12 / 0.20 | 0.71 / 0.00 / 0.01
+   dmax 25%      0.65 / 0.21 / 0.32 | 0.71 / 0.06 / 0.11
+   dmax 50%      0.68 / 0.35 / 0.46 | 0.75 / 0.32 / 0.45
+   dmax 75%      0.68 / 0.50 / 0.57 | 0.75 / 0.53 / 0.62
+   dmax infinity 0.69 / 0.57 / 0.64 | 0.74 / 0.61 / 0.67
+== Baboons (precision / recall / F1 over time steps | calls over the 15 pairs)
+   dmax 5%       others follow ID 3, steps 1-100: 0.64 / 0.05 / 0.09 | no report / 0.00 / 0.00 || others follow ID 1, steps 200-300: 1.00 / 0.01 / 0.03 | no report / 0.00 / 0.00
+   dmax 10%      others follow ID 3, steps 1-100: 0.59 / 0.07 / 0.12 | no report / 0.00 / 0.00 || others follow ID 1, steps 200-300: 1.00 / 0.02 / 0.04 | no report / 0.00 / 0.00
+   dmax 25%      others follow ID 3, steps 1-100: 0.78 / 0.18 / 0.29 | 1.00 / 0.07 / 0.12 || others follow ID 1, steps 200-300: 1.00 / 0.06 / 0.12 | 1.00 / 0.07 / 0.12
+   dmax 50%      others follow ID 3, steps 1-100: 0.81 / 0.35 / 0.49 | 1.00 / 0.33 / 0.50 || others follow ID 1, steps 200-300: 1.00 / 0.24 / 0.39 | 1.00 / 0.27 / 0.42
+   dmax 75%      others follow ID 3, steps 1-100: 0.91 / 0.77 / 0.83 | 1.00 / 0.93 / 0.97 || others follow ID 1, steps 200-300: 1.00 / 0.59 / 0.74 | 1.00 / 0.60 / 0.75
+   dmax infinity others follow ID 3, steps 1-100: 0.91 / 0.78 / 0.84 | 1.00 / 0.93 / 0.97 || others follow ID 1, steps 200-300: 1.00 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00
+== Three real pairs (precision / recall / F1 over time steps, and the call)
+   dmax 5%       yellowstone: 0.47 / 0.08 / 0.14, none || potomac: 0.62 / 0.27 / 0.38, none || furnace: 0.39 / 0.06 / 0.11, none
+   dmax 10%      yellowstone: 0.49 / 0.10 / 0.16, none || potomac: 0.63 / 0.31 / 0.42, none || furnace: 0.48 / 0.10 / 0.17, none
+   dmax 25%      yellowstone: 0.50 / 0.18 / 0.26, none || potomac: 0.68 / 0.38 / 0.49, none || furnace: 0.46 / 0.11 / 0.18, none
+   dmax 50%      yellowstone: 0.53 / 0.26 / 0.35, none || potomac: 0.72 / 0.41 / 0.53, none || furnace: 0.51 / 0.17 / 0.25, none
+   dmax 75%      yellowstone: 0.61 / 0.42 / 0.50, none || potomac: 0.74 / 0.43 / 0.54, none || furnace: 0.57 / 0.22 / 0.32, none
+   dmax infinity yellowstone: 0.66 / 0.53 / 0.59, right || potomac: 0.78 / 0.46 / 0.58, none || furnace: 0.55 / 0.23 / 0.32, none
+== CAMELS, 90 related and 180 unrelated pairs. Over time steps with the unrelated pairs as the negative class | calls over pairs
+   dmax 5%       0.06 / 0.05 / 0.05 | no report / 0.00 / 0.00 (0 right, 0 wrong, 0 calls on unrelated pairs)
+   dmax 10%      0.07 / 0.07 / 0.07 | no report / 0.00 / 0.00 (0 right, 0 wrong, 0 calls on unrelated pairs)
+   dmax 25%      0.09 / 0.11 / 0.10 | no report / 0.00 / 0.00 (0 right, 0 wrong, 0 calls on unrelated pairs)
+   dmax 50%      0.12 / 0.17 / 0.15 | no report / 0.00 / 0.00 (0 right, 0 wrong, 0 calls on unrelated pairs)
+   dmax 75%      0.15 / 0.24 / 0.19 | 0.17 / 0.01 / 0.02 (1 right, 1 wrong, 4 calls on unrelated pairs)
+   dmax infinity 0.20 / 0.35 / 0.25 | 0.39 / 0.10 / 0.16 (9 right, 1 wrong, 13 calls on unrelated pairs)
+
+################ FOL-1
+== Simulation. Over time steps with the cases with no direction as the negative class | calls over the 840 pairs (precision / recall / F1)
+   dmax 5%       0.51 / 0.35 / 0.41 | 1.00 / 0.20 / 0.33 (120 right of 120 calls) | share with any direction on the cases with no direction 0.37
+   dmax 10%      0.50 / 0.37 / 0.43 | 0.92 / 0.37 / 0.52 (220 right of 240 calls) | share with any direction on the cases with no direction 0.43
+   dmax 25%      0.49 / 0.41 / 0.45 | 0.76 / 0.37 / 0.49 (220 right of 290 calls) | share with any direction on the cases with no direction 0.47
+   dmax 50%      0.51 / 0.43 / 0.47 | 0.74 / 0.37 / 0.49 (220 right of 296 calls) | share with any direction on the cases with no direction 0.48
+   dmax 75%      0.55 / 0.45 / 0.49 | 0.81 / 0.37 / 0.51 (221 right of 272 calls) | share with any direction on the cases with no direction 0.46
+   dmax infinity 0.65 / 0.48 / 0.55 | 0.86 / 0.41 / 0.56 (248 right of 288 calls) | share with any direction on the cases with no direction 0.41
+== Simulation per case at the best level, dmax infinity: over time steps (precision / recall / F1) and right calls (wrong calls) of the pairs
+   clear, both              1.00 / 0.71 / 0.83 | 60
+   clear, shape_only        0.50 / 0.23 / 0.31 | 0
+   clear, shape_mirrored    0.52 / 0.12 / 0.20 | 0
+   clear, position_only     1.00 / 1.00 / 1.00 | 60
+   clear, neither           share with any direction 0.40 | pairs with a call 0
+   clear, equivalent        share with any direction 0.40 | pairs with a call 0
+   mixed, both_constant     1.00 / 0.54 / 0.70 | 38
+   mixed, both_fast_change  1.00 / 0.51 / 0.68 | 30
+   mixed, scale_offset      0.90 / 0.35 / 0.50 | 0
+   mixed, drift_level       0.85 / 0.37 / 0.52 | 0
+   mixed, mirrored          0.02 / 0.01 / 0.02 | 0 (40 wrong)
+   mixed, position_only     1.00 / 1.00 / 1.00 | 60
+   mixed, unrelated         share with any direction 0.42 | pairs with a call 0
+   mixed, zero_delay        share with any direction 0.42 | pairs with a call 0
+== Simulation with two and three dimensions (precision / recall / F1 over time steps | right calls (wrong calls) of 30 pairs)
+   dmax 5%       2 dimensions, position and shape: 0.83 / 0.44 / 0.57 | 0 || 2 dimensions, shape, one mirror: 0.31 / 0.08 / 0.12 | 0 || 2 dimensions, position only: 1.00 / 0.76 / 0.86 | 30 || 2 dimensions, unrelated: any direction 0.42 | 0 calls || 3 dimensions, position and shape: 0.92 / 0.51 / 0.66 | 23 || 3 dimensions, shape, one mirror: 0.33 / 0.09 / 0.14 | 0 || 3 dimensions, position only: 1.00 / 0.68 / 0.81 | 30 || 3 dimensions, unrelated: any direction 0.39 | 0 calls
+   dmax 10%      2 dimensions, position and shape: 0.88 / 0.54 / 0.67 | 30 || 2 dimensions, shape, one mirror: 0.33 / 0.11 / 0.16 | 0 || 2 dimensions, position only: 1.00 / 0.93 / 0.96 | 30 || 2 dimensions, unrelated: any direction 0.48 | 0 calls || 3 dimensions, position and shape: 0.95 / 0.65 / 0.77 | 30 || 3 dimensions, shape, one mirror: 0.37 / 0.14 / 0.20 | 0 || 3 dimensions, position only: 1.00 / 0.89 / 0.94 | 30 || 3 dimensions, unrelated: any direction 0.46 | 0 calls
+   dmax 25%      2 dimensions, position and shape: 0.96 / 0.69 / 0.80 | 30 || 2 dimensions, shape, one mirror: 0.37 / 0.16 / 0.22 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.52 | 0 calls || 3 dimensions, position and shape: 0.99 / 0.82 / 0.90 | 30 || 3 dimensions, shape, one mirror: 0.42 / 0.20 / 0.27 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.51 | 0 calls
+   dmax 50%      2 dimensions, position and shape: 1.00 / 0.77 / 0.87 | 30 || 2 dimensions, shape, one mirror: 0.42 / 0.20 / 0.27 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.53 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.87 / 0.93 | 30 || 3 dimensions, shape, one mirror: 0.45 / 0.23 / 0.30 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.52 | 0 calls
+   dmax 75%      2 dimensions, position and shape: 1.00 / 0.78 / 0.88 | 30 || 2 dimensions, shape, one mirror: 0.48 / 0.22 / 0.30 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.51 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.87 / 0.93 | 30 || 3 dimensions, shape, one mirror: 0.48 / 0.23 / 0.31 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.50 | 0 calls
+   dmax infinity 2 dimensions, position and shape: 1.00 / 0.78 / 0.88 | 30 || 2 dimensions, shape, one mirror: 0.90 / 0.34 / 0.49 | 0 || 2 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 2 dimensions, unrelated: any direction 0.45 | 0 calls || 3 dimensions, position and shape: 1.00 / 0.87 / 0.93 | 30 || 3 dimensions, shape, one mirror: 0.82 / 0.33 / 0.47 | 0 || 3 dimensions, position only: 1.00 / 1.00 / 1.00 | 30 || 3 dimensions, unrelated: any direction 0.44 | 0 calls
+== Fish, 24 trials. Median over the trials (precision / recall / F1) | calls over all pairs
+   dmax 5%       0.66 / 0.09 / 0.15 | no report / 0.00 / 0.00
+   dmax 10%      0.66 / 0.13 / 0.21 | 0.71 / 0.00 / 0.01
+   dmax 25%      0.67 / 0.22 / 0.32 | 0.71 / 0.06 / 0.11
+   dmax 50%      0.68 / 0.35 / 0.46 | 0.75 / 0.29 / 0.42
+   dmax 75%      0.69 / 0.49 / 0.55 | 0.76 / 0.49 / 0.60
+   dmax infinity 0.70 / 0.54 / 0.62 | 0.75 / 0.58 / 0.65
+== Baboons (precision / recall / F1 over time steps | calls over the 15 pairs)
+   dmax 5%       others follow ID 3, steps 1-100: 0.73 / 0.07 / 0.12 | no report / 0.00 / 0.00 || others follow ID 1, steps 200-300: 1.00 / 0.01 / 0.02 | no report / 0.00 / 0.00
+   dmax 10%      others follow ID 3, steps 1-100: 0.66 / 0.09 / 0.16 | no report / 0.00 / 0.00 || others follow ID 1, steps 200-300: 1.00 / 0.02 / 0.04 | no report / 0.00 / 0.00
+   dmax 25%      others follow ID 3, steps 1-100: 0.77 / 0.15 / 0.25 | 1.00 / 0.07 / 0.12 || others follow ID 1, steps 200-300: 1.00 / 0.06 / 0.11 | 1.00 / 0.07 / 0.12
+   dmax 50%      others follow ID 3, steps 1-100: 0.79 / 0.28 / 0.41 | 1.00 / 0.13 / 0.24 || others follow ID 1, steps 200-300: 1.00 / 0.23 / 0.37 | 1.00 / 0.27 / 0.42
+   dmax 75%      others follow ID 3, steps 1-100: 0.88 / 0.47 / 0.61 | 1.00 / 0.40 / 0.57 || others follow ID 1, steps 200-300: 1.00 / 0.58 / 0.73 | 1.00 / 0.60 / 0.75
+   dmax infinity others follow ID 3, steps 1-100: 0.88 / 0.46 / 0.60 | 1.00 / 0.47 / 0.64 || others follow ID 1, steps 200-300: 1.00 / 0.98 / 0.99 | 1.00 / 1.00 / 1.00
+== Three real pairs (precision / recall / F1 over time steps, and the call)
+   dmax 5%       yellowstone: 0.44 / 0.08 / 0.13, none || potomac: 0.61 / 0.28 / 0.38, none || furnace: 0.42 / 0.08 / 0.14, none
+   dmax 10%      yellowstone: 0.47 / 0.10 / 0.16, none || potomac: 0.62 / 0.31 / 0.41, none || furnace: 0.47 / 0.12 / 0.20, none
+   dmax 25%      yellowstone: 0.58 / 0.21 / 0.31, none || potomac: 0.67 / 0.36 / 0.47, none || furnace: 0.37 / 0.13 / 0.19, none
+   dmax 50%      yellowstone: 0.70 / 0.34 / 0.46, none || potomac: 0.70 / 0.38 / 0.49, none || furnace: 0.39 / 0.18 / 0.25, none
+   dmax 75%      yellowstone: 0.71 / 0.47 / 0.56, none || potomac: 0.73 / 0.39 / 0.51, none || furnace: 0.31 / 0.16 / 0.21, none
+   dmax infinity yellowstone: 0.80 / 0.58 / 0.67, right || potomac: 0.91 / 0.44 / 0.59, none || furnace: 0.09 / 0.05 / 0.07, none
+== CAMELS, 90 related and 180 unrelated pairs. Over time steps with the unrelated pairs as the negative class | calls over pairs
+   dmax 5%       0.04 / 0.05 / 0.04 | 0.00 / 0.00 / 0.00 (0 right, 9 wrong, 21 calls on unrelated pairs)
+   dmax 10%      0.04 / 0.06 / 0.05 | 0.00 / 0.00 / 0.00 (0 right, 29 wrong, 60 calls on unrelated pairs)
+   dmax 25%      0.05 / 0.08 / 0.06 | 0.00 / 0.00 / 0.00 (0 right, 42 wrong, 92 calls on unrelated pairs)
+   dmax 50%      0.07 / 0.12 / 0.09 | 0.00 / 0.00 / 0.00 (0 right, 34 wrong, 75 calls on unrelated pairs)
+   dmax 75%      0.09 / 0.15 / 0.11 | 0.00 / 0.00 / 0.00 (0 right, 12 wrong, 32 calls on unrelated pairs)
+   dmax infinity 0.20 / 0.21 / 0.21 | 0.15 / 0.02 / 0.04 (2 right, 2 wrong, 9 calls on unrelated pairs)
+
+real	1m11.163s
+user	2m12.148s
+sys	0m0.379s

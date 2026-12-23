@@ -9,7 +9,7 @@ The repository
 |---|---|
 | `psfollow/` | The package. `core.py` holds `analyze`, `population_gate`, `report_windows`, and `default_params`. `ffr.c` and `ffr.py` hold the score tables, the search, the DTW (Dynamic Time Warping) following relation of mFLICA as a C port, and windowed cross correlation. `datasets.py` holds `load_baboons` |
 | `examples/` | `baboons.py`, `mirrored.py`, and `quickstart.py`, the examples of the manual |
-| `baselines/` | The symmetric thermal optimal path, TOPS (`tops.c`, `tops.py`). The PC algorithm with the momentary conditional independence test, PCMCI and PCMCI+ (`pcmci_base.py`). The forecasting model Moirai (`moirai_base.py`). Variable-Lag Transfer Entropy, VLTE (`vlte_pairs.R`, `vlte_src/`) |
+| `baselines/` | The symmetric thermal optimal path, TOPS (`tops.c`, `tops.py`). The PC algorithm with the momentary conditional independence test, PCMCI and PCMCI+ (`pcmci_base.py`). The forecasting model Moirai (`moirai_base.py`). Variable-Lag Transfer Entropy, VLTE (`vlte_pairs.R`, `vlte_src/`). The following relationship of Li, Wu, and Crofoot (2013), FOL (`fol.py`) |
 | `experiments/` | The scripts behind every table and figure |
 | `notebooks/` | The Moirai baseline on Colab |
 | `data/` | All real data, with the sources to cite in `data/README.md`. The simulated pairs are generated |
@@ -40,6 +40,7 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | Other values of h and lambda | `python3 run_fixed_values.py sim`, `real`, `camels`, `fish`, then `summary` | all | 15 minutes |
 | TOPS with the mixed distance | `python3 run_tops_mixed.py sim`, `real`, `camels`, then `summary` | all | 5 minutes |
 | TOPS, PCMCI, PCMCI+ on the real pairs and CAMELS | `python3 run_baselines_real.py`, `python3 run_camels_baselines.py` | single pairs, camels | 10 minutes |
+| FOL on the simulation, the fish, the baboons, the real pairs, and CAMELS | `python3 run_fol.py` | all | 1 minute on two cores |
 | VLTE | in R: `source("experiments/run_vlte_all.R")` | simulation, single pairs, camels | hours |
 | Moirai | `python3 run_moirai.py`, `python3 run_moirai_real.py`, or the notebook | simulation, single pairs, camels | minutes per 100 pairs on a GPU |
 | The example dataset of the package | `python3 export_baboons.py` | baboon | seconds |
@@ -55,6 +56,7 @@ Baselines
 - **DTW following relation.** The rule of mFLICA, as a C port of the R package code.
 - **Windowed cross correlation.**
 - **TOPS.** The symmetric thermal optimal path (Meng, Xu, Zhou, and Sornette, 2017). Our own code. The choices that the paper leaves open are listed at the top of `baselines/tops.py`.
+- **FOL.** The following relationship of Li, Wu, and Crofoot (2013), "Mining Following Relationships in Movement Data", ICDM. Our own code, written from the paper, with both versions FOL-1 and FOL-2. The paper needs a distance threshold dmax. We set it as a quantile of the distances of the pair, and we report every level. The choices that the paper leaves open are listed at the top of `baselines/fol.py`.
 - **PCMCI and PCMCI+.** Runge et al. (2019) and Runge (2020), through the package tigramite.
 - **VLTE.** Variable-Lag Transfer Entropy of the R package VLTimeCausality. It needs R with the packages dtw and RTransferEntropy.
 - **Moirai.** Woo et al. (2024), a pretrained forecasting model, used in the Granger way (our recipe). It needs torch and uni2ts.
