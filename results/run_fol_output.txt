@@ -116,7 +116,3 @@
    dmax 50%      0.07 / 0.12 / 0.09 | 0.00 / 0.00 / 0.00 (0 right, 34 wrong, 75 calls on unrelated pairs)
    dmax 75%      0.09 / 0.15 / 0.11 | 0.00 / 0.00 / 0.00 (0 right, 12 wrong, 32 calls on unrelated pairs)
    dmax infinity 0.20 / 0.21 / 0.21 | 0.15 / 0.02 / 0.04 (2 right, 2 wrong, 9 calls on unrelated pairs)
-
-real	1m11.163s
-user	2m12.148s
-sys	0m0.379s
