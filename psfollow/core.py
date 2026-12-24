@@ -198,23 +198,73 @@ def report_windows(res, win, shift, sigma=SIGMA, distance_test=False, gate=None)
                 shape_direction=ds, shape_equivalent=es)
 
 
-def population_gate(pairs, delta, params, rng, signs_list=None, K=19):
+def coarsen(X, k):
+    """Average every k time steps of a series into one. A rest at the end that does not fill a group is dropped."""
+    X = np.asarray(X, dtype=float)
+    k = int(k)
+    if k == 1:
+        return np.ascontiguousarray(X)
+    n = len(X) // k
+    if X.ndim == 1:
+        return np.ascontiguousarray(X[:n * k].reshape(n, k).mean(axis=1))
+    return np.ascontiguousarray(X[:n * k].reshape(n, k, X.shape[1]).mean(axis=1))
+
+
+def _check_resolution(resolution, delta, params):
+    if int(resolution) != resolution or resolution < 1:
+        raise ValueError("resolution must be a whole number of at least 1")
+    if resolution > 1 and delta // int(resolution) < 1:
+        raise ValueError(f"resolution = {resolution} is larger than delta = {delta}: at this resolution, no delay within delta is left")
+    if resolution > 1 and params is not None:
+        raise ValueError("with resolution > 1, leave params as None: the fixed values are then set for the averaged series")
+    return int(resolution)
+
+
+def _to_time_steps(x, T, resolution, fill):
+    """An array per averaged time step, repeated back to the T original time steps. The rest at the end gets `fill`."""
+    out = np.full(T, fill, dtype=np.result_type(x.dtype, type(fill)))
+    y = np.repeat(x, resolution)
+    out[:len(y)] = y
+    return out
+
+
+def population_gate(pairs, delta, params=None, rng=None, signs_list=None, K=19, resolution=1):
     """The test of each search on a sample of pairs of one dataset (chosen without labels).
-    Returns, per relation, the share of pairs that pass (p <= 0.05) and on = True if the majority passes."""
+    Returns, per relation, the share of pairs that pass (p <= 0.05) and on = True if the majority passes.
+    resolution: the resolution level, as in analyze. Use the same value for the gate and for the pairs."""
+    resolution = _check_resolution(resolution, delta, params)
     passed = {r: 0 for r in RELATIONS}
     for n, (U, W) in enumerate(pairs):
-        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n])
+        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n], resolution=resolution)
         for r in RELATIONS:
             passed[r] += a[r]["p_value"] <= 0.05
     return {r: dict(pass_rate=passed[r] / len(pairs), on=bool(passed[r] / len(pairs) > 0.5)) for r in RELATIONS}
 
 
-def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None):
+def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None, resolution=1):
     """Both searches, their tests, and the nested report per window (see the top of this file).
     With a gate (see population_gate), no surrogate runs for this pair, so the cost is the two searches only.
     The keys "relation", "outcome", and "detail" summarize the windows of one pair for tables. They are not part of
     the method: the relation is the label of most time steps; the outcome is equivalent if most of its time steps
-    are equivalent, else the majority direction, or "changes" if the other direction has more than 20% of them."""
+    are equivalent, else the majority direction, or "changes" if the other direction has more than 20% of them.
+    resolution: the resolution level k. With resolution = k > 1, every k time steps are averaged into one, the method runs with
+    the maximum delay delta // k, and the result comes back on the original time steps, with delays in original time
+    steps. This is faster. A delay below about k / 2 time steps then looks like zero. win and shift stay in original
+    time steps."""
+    resolution = _check_resolution(resolution, delta, params)
+    if resolution > 1:
+        T = len(U)
+        low = analyze(coarsen(U, resolution), coarsen(W, resolution), delta // resolution, rng, K, None, signs, sigma,
+                      None if win is None else max(1, int(win) // resolution), None if shift is None else max(1, int(shift) // resolution),
+                      distance_test, gate, 1)
+        low["delay"] = _to_time_steps(low["delay"] * resolution, T, resolution, np.nan)
+        for r in RELATIONS:
+            low[r]["delay"] = _to_time_steps(low[r]["delay"] * resolution, T, resolution, np.nan)
+        w = low["windows"]
+        for key, fill in (("relation", 0), ("direction", 0.0), ("equivalent", False), ("shape_direction", 0.0), ("shape_equivalent", False)):
+            w[key] = _to_time_steps(np.asarray(w[key]), T, resolution, fill)
+        low["resolution"] = resolution
+        return low
     U, W = np.ascontiguousarray(U), np.ascontiguousarray(W)
     T = len(U)
     win = 10 * delta if win is None else win
@@ -272,4 +322,5 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
             res["detail"] = "shape agrees" if agree >= 0.5 else ("shape does not identify the delay" if silent >= 0.5 else "shape disagrees")
         elif np.any(np.asarray(signs) < 0):
             res["detail"] = "mirrored"
+    res["resolution"] = 1
     return res

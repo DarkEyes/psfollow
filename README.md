@@ -240,6 +240,35 @@ followers
 
 All 15 other baboons follow ID 1 in steps 200 to 300. With a gate, `analyze` runs no test for the pair, so it is faster.
 
+Long series at a rough resolution
+----------------------------------------------------------------------------------
+For a long series, the argument `resolution` makes PS-Follow faster. With `resolution=k`, PS-Follow averages every k time steps into one, runs with the maximum delay `delta // k`, and gives the result back on the original time steps. The delays stay in original time steps.
+
+```python
+rng = np.random.default_rng(11)
+T, d = 100000, 40
+X = np.convolve(rng.standard_normal(T + d + 49), np.ones(50) / 50, mode="valid")   # a smooth random series
+U = X[d:]                                      # the leader
+W = X[:T] + 0.02 * rng.standard_normal(T)      # W(t) = U(t - 40) + noise
+
+res = psfollow.analyze(U, W, delta=100, rng=np.random.default_rng(3), distance_test=True, resolution=10)
+
+res["outcome"], res["relation"], float(np.nanmedian(res["delay"]))
+('W_follows_U', 'position', 40.0)
+
+res["delay"].shape, res["resolution"]
+((100000,), 10)
+```
+
+In our run, this call took 0.3 seconds. The same call with `resolution=1` took 44 seconds, with the same outcome and the same delay.
+
+Notes on the resolution:
+
+- **How to choose it.** A delay below about k / 2 time steps looks like zero. Hence, choose `resolution` below twice the shortest delay that matters.
+- **Limits.** `resolution` is a whole number from 1 to `delta`. The reported delays are multiples of `resolution`.
+- **With a gate.** Give the same `resolution` to `population_gate` and to `analyze`, and leave `params` out: `psfollow.population_gate(pairs, delta, rng=rng, resolution=3)`. With `resolution=3`, the baboon example above again finds 15 followers.
+- **The averaged series.** `psfollow.coarsen(X, k)` returns the series that PS-Follow uses at the resolution k.
+
 How to read the output
 ----------------------------------------------------------------------------------
 `psfollow.analyze(U, W, delta, rng)` takes two arrays of the same length T. The shape is `(T,)` for one dimension or `(T, D)` for D dimensions. It returns a dictionary.
@@ -256,12 +285,13 @@ How to read the output
 | `res["position"]`, `res["shape"]` | The details of the two searches: `"delay"` per time step and `"p_value"` of the test (see "The p-value of a pair") |
 | `res["shape"]["scale"]`, `res["shape"]["level"]` | The fitted a and c of W(t) = a U(t - d) + c, per dimension |
 | `res["signs"]` | One sign per dimension. A negative sign is a mirrored dimension |
+| `res["resolution"]` | The resolution of the run. `1` is the exact resolution |
 
 How to choose delta, and other notes
 ----------------------------------------------------------------------------------
 - **The maximum delay.** `delta` is the largest delay that you consider possible, in time steps. If the reported delay sits at `delta` or at `-delta`, then the true delay may be larger. The direction is still reported. For example, with `delta=9`, the baboon pair above has the same direction, with a delay of 9.
 - **Length of the series.** The series should be much longer than `delta`. The report uses windows of 10 times `delta`. For a short interval, we run the whole series and read the interval from the output, as in the baboon example.
-- **Rough resolution.** For long series, you can average every k time steps into one and use `delta / k`. This is faster. A delay below about k / 2 time steps then looks like zero.
+- **Rough resolution.** For long series, use the argument `resolution` (see "Long series at a rough resolution").
 - **Units.** Following in position compares raw values. Hence, the two series and their dimensions need the same units.
 - **Missing values.** Fill them before the call.
 - **Random numbers.** The test shifts W in time at random, so `analyze` takes a random number generator `rng`.
