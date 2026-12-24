@@ -44,6 +44,7 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | AC on the simulation, the real pairs, and CAMELS | `python3 run_ac.py` | simulation, single pairs, camels | 5 minutes on two cores, 3.4 GB of memory for the Yellowstone pair |
 | Checks of our AC code against its paper | `python3 check_ac.py` | none | 30 seconds |
 | Offset sweep on a straight path: the position search against the boundary of the theorem on offset and noise | `python3 run_offset_sweep.py` | simulation | a few minutes on two cores |
+| Shares of the evidence about the lag on the reference series (level, scale, and shape) | `python3 evidence_shares.py` | reference series of all datasets, simulation | 10 seconds |
 | Intervals against the strongest baselines (FOL-2 on the fish, PCMCI+ on CAMELS) | `python3 bootstrap_intervals_strongest.py` | none, it reads the result files | seconds |
 | Competing-path gap of the window votes (the corollary on the stability of a vote) | `python3 run_vote_gap.py real`, `sim`, then `summary` | single pairs, simulation | 2 minutes and 15 minutes on two cores |
 | Checks of the gap code and of the stability theorem on small tables | `python3 check_vote_gap.py` | none | one minute |

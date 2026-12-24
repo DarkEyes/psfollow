@@ -1,0 +1,10 @@
+Reference series                              n    h   k   level  scale  shape  median |r|
+Simulation, smoothed noise (copy cases)      20   20  10    0.47   0.38   0.15        0.42
+Simulation, straight motion                  20   20  10    1.00   0.00   0.00        1.00
+Fish, trained fish of 24 trials             187   30  15    0.98   0.02   0.00        0.98
+Baboons, ID 3, steps 1-100                    1    9   5    0.91   0.07   0.01        0.86
+Baboons, ID 1, steps 200-300                  1    9   5    0.98   0.02   0.00        0.98
+Yellowstone River, upstream gauge             1   96  48    0.83   0.12   0.05        0.80
+Potomac River, upstream gauge                 1   48  24    0.36   0.42   0.23        0.33
+Gas furnace, gas rate                         1    6   3    0.62   0.34   0.04        0.85
+CAMELS, rainfall of 90 catchments            90   45  23    0.04   0.49   0.47        0.10
