@@ -3,4 +3,4 @@ The user sets one value, the maximum delay delta. See README.md and examples/qui
 from .core import analyze, population_gate, report_windows, default_params, coordinate_signs, RELATIONS, SIGMA
 from .datasets import load_baboons
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
