@@ -2,7 +2,7 @@ psfollow: Position and Shape Following (PS-Follow) for Time Series
 ===========================================================
 [![PyPI](https://img.shields.io/pypi/v/psfollow.svg)](https://pypi.org/project/psfollow/)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.9-6666ff.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)](https://spdx.org/licenses/MIT.html)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://spdx.org/licenses/MIT.html)
 
 A framework to infer who follows whom in a pair of time series, with what time delay, and in which sense.
 
