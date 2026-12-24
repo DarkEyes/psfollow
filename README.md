@@ -160,6 +160,52 @@ res["shape"]["scale"], res["shape"]["level"]
 
 The values of W are far from the values of U, so W does not follow U in position. W follows U in shape. PS-Follow finds the mirror, the delay of 10 time steps, the scale near -2, and the level near 5. The script `examples/mirrored.py` runs this example and draws the figure.
 
+The p-value of a pair
+----------------------------------------------------------------------------------
+Each search returns a p-value, as a correlation test does. The p-value answers one question: does the pair match better than a pair with a broken time alignment? We continue the mirrored example.
+
+```python
+res["shape"]["p_value"], res["position"]["p_value"]
+(0.05, 0.75)
+```
+
+The shape search passes at the level 0.05, and the position search does not. Hence, the report comes from the shape search.
+
+**How the p-value is computed.** PS-Follow shifts W in time by a random number of time steps, with wrap-around. A shifted copy of W keeps the values of W, but its time alignment with U is broken. PS-Follow runs the same search on K shifted copies. The scores of these copies are the null distribution. The p-value is
+
+    p = (1 + the number of shifted copies that match at least as well as the pair) / (K + 1)
+
+The default is K = 19. Hence, the smallest p-value is 0.05, and a search passes only if the pair matches better than all 19 copies. For a finer p-value, set a larger `K`.
+
+```python
+res = psfollow.analyze(U, W, delta=20, rng=np.random.default_rng(2), distance_test=True, K=999)
+
+res["shape"]["p_value"], res["position"]["p_value"]
+(0.001, 0.746)
+```
+
+For two unrelated series, both p-values are large, and the outcome is `'none'`.
+
+```python
+V = np.convolve(np.random.default_rng(3).standard_normal(T + 14), np.ones(15) / 15, mode="valid")   # an independent series
+res = psfollow.analyze(U, V, delta=20, rng=np.random.default_rng(4), distance_test=True, K=999)
+
+res["outcome"], res["shape"]["p_value"], res["position"]["p_value"]
+('none', 0.789, 0.562)
+```
+
+The figure below shows the four null distributions in gray. The line is the score of the pair. The p-value is the share of the scores at or above the line.
+
+<img src="https://raw.githubusercontent.com/DarkEyes/psfollow/main/docs/figures/pvalue_null.png" width="560">
+
+Notes on the p-value:
+
+- **Level.** A search is used if its p-value is at most 0.05. This level is fixed.
+- **Cost.** The test runs each search K more times. With K = 999, the mirrored example takes a few seconds.
+- **With a gate.** `analyze` runs no test for the pair. The p-value is then 0.0 for a search that the gate switched on and 1.0 for a search that the gate switched off.
+- **What the p-value is not.** It is the p-value of one search against shifted copies. It is not an error rate of the final report, which combines the two searches.
+- **How exact it is.** In our tests on unrelated pairs at the level 0.05, the position search passed on about 2% to 3% of the pairs, and the shape search passed on about 8% to 10%. Hence, read the p-value of the shape search with some caution.
+
 Many pairs of one dataset
 ----------------------------------------------------------------------------------
 In the examples above, `distance_test=True` runs a statistical test on the pair itself. The test asks whether the pair matches better than a pair with a broken time alignment. It runs each search 19 more times.
@@ -200,7 +246,7 @@ How to read the output
 | `res["windows"]["direction"]` | Per time step: `1` if W follows U, `-1` if U follows W, and `0` if none |
 | `res["windows"]["relation"]` | Per time step: `1` for position, `2` for shape, and `0` for none |
 | `res["windows"]["equivalent"]` | Per time step: `True` if the pair matches at zero delay |
-| `res["position"]`, `res["shape"]` | The details of the two searches: `"delay"` per time step and `"p_value"` of the test |
+| `res["position"]`, `res["shape"]` | The details of the two searches: `"delay"` per time step and `"p_value"` of the test (see "The p-value of a pair") |
 | `res["shape"]["scale"]`, `res["shape"]["level"]` | The fitted a and c of W(t) = a U(t - d) + c, per dimension |
 | `res["signs"]` | One sign per dimension. A negative sign is a mirrored dimension |
 

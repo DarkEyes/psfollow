@@ -5,7 +5,8 @@ Usage, from this folder. Needs numpy and matplotlib (the third figure also needs
   python3 plot_paper_figures.py sweep          figure_offset_sweep: the offset sweep (run run_offset_sweep.py first)
   python3 plot_paper_figures.py yellowstone    figure_yellowstone_gap: the two searches on the Yellowstone pair, with the gap of
                                                Corollary 4.2 (run "run_vote_gap.py real" first; about one minute)
-  python3 plot_paper_figures.py                all four"""
+  python3 plot_paper_figures.py pvalue         figure_pvalue: the null distribution of each search with 999 shifted copies
+  python3 plot_paper_figures.py                all five"""
 import csv
 import datetime as dt
 import os
@@ -291,7 +292,77 @@ def overview():
     save(fig, "figure_overview")
     print(f"   position: p = {res['position']['p_value']:.2f}; shape: p = {res['shape']['p_value']:.2f}; report: {rel}, {sign}, lag {lag:.0f}")
 
+
+def shift_scores(U, W, delta, rng, K):
+    """The p-value of each search with K shifted copies, and the scores behind it: the mean score of the observed pair
+    and of every shifted copy along the lag path. The shifts are the shifts that psfollow.analyze draws from rng."""
+    from psfollow import core as TR
+    state = rng.bit_generator.state
+    res = TR.analyze(U, W, delta, rng, K=K, distance_test=True)
+    rng.bit_generator.state = state
+    par, signs, T = res["params"], res["signs"], len(U)
+    obs = TR.fit(U, W, delta, par, signs)
+    lo = max(T // 4, delta + max(par[r]["h"] for r in TR.RELATIONS))
+    out = {r: dict(shifted=[], above=0) for r in TR.RELATIONS}
+    for _ in range(K):
+        sh = int(rng.integers(lo, T - lo))
+        sur = TR.fit(U, np.ascontiguousarray(np.roll(W, sh, axis=0)), delta, par, signs)
+        for r in TR.RELATIONS:
+            keep = np.abs(obs[r]["k"] - sh) > obs[r]["h"]
+            mu_b, mu = float(sur[r]["along"][keep].mean()), float(obs[r]["along"][keep].mean())
+            out[r]["shifted"].append(mu_b)
+            out[r]["above"] += mu_b >= mu
+    for r in TR.RELATIONS:
+        out[r]["observed"] = float(obs[r]["score"])
+        out[r]["p"] = (1 + out[r]["above"]) / (K + 1)
+        assert abs(out[r]["p"] - res[r]["p_value"]) < 1e-12, (r, out[r]["p"], res[r]["p_value"])
+    return out, res
+
+
+def pvalue():
+    """How the p-value of a search comes from its null distribution, with K = 999 shifted copies. Top row: the mirrored
+    follower of examples/mirrored.py. Bottom row: U with an independent series. Left: position search. Right: shape search."""
+    rng = np.random.default_rng(1)
+    T, d, delta, K = 2000, 10, 20, 999
+    X = np.convolve(rng.standard_normal(T + d + 14), np.ones(15) / 15, mode="valid")
+    U = np.ascontiguousarray(X[d:])
+    W = np.ascontiguousarray(-2 * X[:T] + 5 + 0.05 * rng.standard_normal(T))
+    V = np.ascontiguousarray(np.convolve(np.random.default_rng(3).standard_normal(T + 14), np.ones(15) / 15, mode="valid"))
+    pairs = [("Mirrored follower", shift_scores(U, W, delta, np.random.default_rng(2), K)[0]),
+             ("Independent pair", shift_scores(U, V, delta, np.random.default_rng(4), K)[0])]
+    names = {"position": "Position search", "shape": "Shape search"}
+    color = {"position": BLUE, "shape": ORANGE}
+    fig, axes = plt.subplots(2, 2, figsize=(3.35, 2.75))
+    for i, (label, out) in enumerate(pairs):
+        for j, r in enumerate(("position", "shape")):
+            ax = axes[i, j]
+            sv, ov = np.array(out[r]["shifted"]), out[r]["observed"]
+            lo, hi = min(sv.min(), ov), max(sv.max(), ov)
+            pad = 0.06 * (hi - lo)
+            ax.hist(sv, bins=np.linspace(lo - pad, hi + pad, 34), color="#c9c9c9", lw=0)
+            ax.axvline(ov, color=color[r], lw=1.4)
+            ax.set_xlim(lo - pad, hi + pad)
+            top = ax.get_ylim()[1]
+            ax.set_ylim(0, top * 1.38)
+            right = ov > (lo + hi) / 2
+            ax.text(0.96 if not right else 0.04, 0.93, f"p = {out[r]['p']:.3f}", transform=ax.transAxes, ha="right" if not right else "left", va="top", fontsize=6.6, color=INK)
+            ax.set_yticks([]); ax.set_xticks([])
+            ax.spines["left"].set_visible(False)
+            if i == 0:
+                ax.set_title(names[r], fontsize=7.2, fontweight="bold", color=color[r], pad=4)
+            if i == 1:
+                ax.set_xlabel("Mean score on the lag path", fontsize=6.6, labelpad=3)
+            if j == 0:
+                ax.set_ylabel(label, fontsize=6.8, labelpad=4)
+            ax.tick_params(length=0)
+            for side in ("top", "right"):
+                ax.spines[side].set_visible(False)
+            print(f"   {label}, {r}: p = {out[r]['p']:.3f} ({out[r]['above']} of {K} shifted copies at or above the observed score)")
+    fig.subplots_adjust(left=0.085, right=0.985, top=0.90, bottom=0.115, wspace=0.10, hspace=0.16)
+    save(fig, "figure_pvalue")
+
+
 if __name__ == "__main__":
-    which = sys.argv[1:] or ["overview", "examples", "sweep", "yellowstone"]
+    which = sys.argv[1:] or ["overview", "examples", "sweep", "yellowstone", "pvalue"]
     for name in which:
-        {"overview": overview, "examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone}[name]()
+        {"overview": overview, "examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone, "pvalue": pvalue}[name]()
