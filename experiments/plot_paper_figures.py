@@ -1,10 +1,11 @@
 """Figures of the paper, drawn from the data and the result files. Each figure is written as PDF and as PNG to ../results.
 Usage, from this folder. Needs numpy and matplotlib (the third figure also needs a C compiler).
+  python3 plot_paper_figures.py overview       figure_overview: the steps of PS-Follow on one simulated pair, one column wide
   python3 plot_paper_figures.py examples       figure_following_examples: following in position, in shape, and mirrored, on real data
   python3 plot_paper_figures.py sweep          figure_offset_sweep: the offset sweep (run run_offset_sweep.py first)
   python3 plot_paper_figures.py yellowstone    figure_yellowstone_gap: the two searches on the Yellowstone pair, with the gap of
                                                Corollary 4.2 (run "run_vote_gap.py real" first; about one minute)
-  python3 plot_paper_figures.py                all three"""
+  python3 plot_paper_figures.py                all four"""
 import csv
 import datetime as dt
 import os
@@ -169,7 +170,128 @@ def yellowstone():
     print(f"   share of time steps with the reversed direction in the final report (shaded): {wrong.mean():.3f}")
 
 
+def overview():
+    """The steps of PS-Follow on one simulated pair with a mirrored follower: W(t) = -2 U(t - 10) + 5 + noise (the pair of
+    examples/mirrored.py, delta = 20). Every panel shows numbers of this run. Two columns wide: the columns are the steps, the rows are the two searches."""
+    from matplotlib.patches import FancyBboxPatch
+    from psfollow import core as TR
+    rng = np.random.default_rng(1)
+    T, d, delta = 2000, 10, 20
+    X = np.convolve(rng.standard_normal(T + d + 14), np.ones(15) / 15, mode="valid")
+    U = np.ascontiguousarray(X[d:])
+    W = np.ascontiguousarray(-2 * X[:T] + 5 + 0.05 * rng.standard_normal(T))
+    state = rng.bit_generator.state
+    res = TR.analyze(U, W, delta, rng, distance_test=True)
+    # the same test again, with the same random shifts, to keep the statistic of every shifted copy
+    rng.bit_generator.state = state
+    par, signs = res["params"], res["signs"]
+    obs = TR.fit(U, W, delta, par, signs)
+    lo = max(T // 4, delta + max(par[r]["h"] for r in TR.RELATIONS))
+    shifted = {r: [] for r in TR.RELATIONS}
+    for _ in range(19):
+        sh = int(rng.integers(lo, T - lo))
+        sur = TR.fit(U, np.ascontiguousarray(np.roll(W, sh, axis=0)), delta, par, signs)
+        for r in TR.RELATIONS:
+            keep = np.abs(obs[r]["k"] - sh) > obs[r]["h"]
+            shifted[r].append((float(sur[r]["along"][keep].mean()), float(obs[r]["along"][keep].mean())))
+    for r in TR.RELATIONS:
+        pv = (1 + sum(a >= b for a, b in shifted[r])) / 20
+        assert abs(pv - res[r]["p_value"]) < 1e-12, (r, pv, res[r]["p_value"])
+    a, b = 200, 600
+    t = np.arange(a, b)
+    win, shift = 10 * delta, delta
+    names = {"position": "Position", "shape": "Shape"}
+    color = {"position": BLUE, "shape": ORANGE}
+    FW, FH = 7.0, 2.08
+    fig = plt.figure(figsize=(FW, FH))
+    # panel edges in inches: the columns are the steps, the rows are the two searches
+    COL = {"input": (0.52, 1.42), "table": (1.90, 3.36), "screen": (3.52, 4.36), "vote": (4.70, 5.70), "report": (5.86, 6.92)}
+    ROW = {"position": (1.14, 1.76), "shape": (0.36, 0.98)}
+    HEAD = 1.88
+
+    def axes(col, y0, y1):
+        x0, x1 = COL[col]
+        return fig.add_axes([x0 / FW, y0 / FH, (x1 - x0) / FW, (y1 - y0) / FH])
+
+    def head(col, text):
+        fig.text((0.06 if col == "input" else COL[col][0]) / FW, HEAD / FH, text, fontsize=7.4, fontweight="bold", va="bottom", ha="left", color=INK)
+
+    # ---- input: the two series with their own values, one above the other
+    from matplotlib.ticker import MaxNLocator
+    for series, label, (y0, y1), last in ((U, "U", ROW["position"], False), (W, "W", ROW["shape"], True)):
+        ax = axes("input", y0, y1)
+        ax.plot(t, series[a:b], color=INK, lw=1.0)
+        lo_y, hi_y = series[a:b].min(), series[a:b].max()
+        ax.set_ylim(lo_y - 0.06 * (hi_y - lo_y), hi_y + 0.06 * (hi_y - lo_y))
+        ax.yaxis.set_major_locator(MaxNLocator(3))
+        ax.set_xlim(a, b); ax.set_xticks([300, 500]); ax.tick_params(length=2, labelbottom=last)
+        fig.text(0.10 / FW, (y0 + y1) / 2 / FH, label, fontsize=7.4, fontweight="bold", ha="center", va="center")
+        if last:
+            ax.set_xlabel("Time step", labelpad=1)
+        style(ax, "x")
+    head("input", "Input: U, W, max lag $\\delta$")
+    head("table", "1  Score table, lag path")
+    head("screen", "2  Shift screen")
+    head("vote", "3  Window vote")
+    head("report", "4  Report")
+    for r in TR.RELATIONS:
+        y0, y1 = ROW[r]
+        last = r == "shape"
+        ok = res[r]["p_value"] <= 0.05
+        C, t0, t1 = TR.tables(U, W, delta, par[r]["h"], signs)
+        Q = TR.scale(C[r], t0, t1)
+        # ---- score table with the lag path
+        ax = axes("table", y0, y1)
+        ax.imshow(Q[a:b].T, origin="lower", aspect="auto", cmap="Greys", extent=(a, b, -delta - 0.5, delta + 0.5), vmin=np.percentile(Q[a:b], 2), vmax=np.percentile(Q[a:b], 98), interpolation="nearest")
+        ax.plot(t, obs[r]["delay"][a:b], color="white", lw=2.0, ls=(0, (2.2, 2.2)))
+        ax.plot(t, obs[r]["delay"][a:b], color=color[r], lw=1.3, ls=(0, (3.4, 3.4)))
+        ax.set_yticks([-delta, 0, delta]); ax.set_yticklabels(["$-\\delta$", "0", "$\\delta$"])
+        ax.set_xticks([300, 500]); ax.tick_params(length=2, labelbottom=last)
+        if last:
+            ax.set_xlabel("Time step", labelpad=1)
+        for sp in ax.spines.values():
+            sp.set_visible(True)
+        fig.text((COL["table"][0] - 0.36) / FW, (y0 + y1) / 2 / FH, names[r], rotation=90, fontsize=7.4, fontweight="bold", color=color[r], ha="center", va="center")
+        # ---- shift screen
+        ax = axes("screen", y0, y1)
+        sv = np.array([x for x, _ in shifted[r]]); ov = obs[r]["score"]
+        span = max(sv.max(), ov) - min(sv.min(), ov)
+        ax.vlines(sv, 0.08, 0.50, color=SOFT, lw=0.8)
+        ax.plot([ov], [0.29], marker="v", ms=5.5, color=color[r], mec="white", mew=0.5, clip_on=False)
+        ax.set_xlim(min(sv.min(), ov) - 0.12 * span, max(sv.max(), ov) + 0.12 * span); ax.set_ylim(0, 1)
+        ax.set_yticks([]); ax.set_xticks([]); ax.spines["left"].set_visible(False)
+        ax.text(0.5, 0.80, ("above all 19: on" if ok else "not above all 19: off"), transform=ax.transAxes, ha="center", va="center", fontsize=6.6, color=INK if ok else SOFT)
+        if last:
+            ax.set_xlabel("Mean score on path", labelpad=13.3)
+        # ---- window vote
+        ax = axes("vote", y0, y1)
+        sg = np.sign(obs[r]["delay"])
+        starts = np.arange(a, b, shift)
+        votes = np.array([np.nanmean(sg[s0:s0 + win]) for s0 in starts])
+        ax.bar(starts + shift / 2, votes, width=shift * 0.82, color=color[r] if ok else "#cfcfcf", lw=0)
+        ax.axhline(0, color=AXIS, lw=0.6)
+        for y in (-TR.SIGMA, TR.SIGMA):
+            ax.axhline(y, color=INK, lw=0.6, ls=(0, (2, 2)))
+        ax.set_xlim(a, b); ax.set_ylim(-1.12, 1.12)
+        ax.set_yticks([-1, -TR.SIGMA, TR.SIGMA, 1]); ax.set_yticklabels(["$-1$", "$-\\sigma$", "$\\sigma$", "1"])
+        ax.set_xticks([300, 500]); ax.tick_params(length=2, labelbottom=last)
+        if last:
+            ax.set_xlabel("Time step", labelpad=1)
+        ax.text(0.5, 0.385 if ok else 0.86, ("W follows U" if ok else "not used"), transform=ax.transAxes, ha="center", va="center", fontsize=6.6, color=INK if ok else SOFT)
+    # ---- report
+    ax = axes("report", ROW["shape"][0], ROW["position"][1]); ax.axis("off")
+    ax.add_patch(FancyBboxPatch((0.0, 0.0), 1.0, 1.0, boxstyle="round,pad=0.0,rounding_size=0.05", transform=ax.transAxes, fc="#f6f6f6", ec=AXIS, lw=0.7, clip_on=False))
+    w = TR.report_windows(res, win, shift, TR.SIGMA, True)
+    rel = {1: "position", 2: "shape", 0: "none"}[int(np.bincount(np.asarray(w["relation"])[a:b].astype(int), minlength=3).argmax())]
+    sign = "mirrored" if signs[0] < 0 else "same sign"
+    lag = float(np.nanmedian(res[rel]["delay"][a:b])) if rel != "none" else float("nan")
+    ax.text(0.5, 0.76, "Position first,\nthen shape,\nelse no relation.", transform=ax.transAxes, ha="center", va="center", fontsize=6.6, color=SOFT, linespacing=1.35)
+    ax.plot([0.12, 0.88], [0.545, 0.545], transform=ax.transAxes, color=AXIS, lw=0.6)
+    ax.text(0.5, 0.275, f"W follows U\nin {rel}\n({sign}),\nlag {lag:.0f}", transform=ax.transAxes, ha="center", va="center", fontsize=7.0, fontweight="bold", linespacing=1.35)
+    save(fig, "figure_overview")
+    print(f"   position: p = {res['position']['p_value']:.2f}; shape: p = {res['shape']['p_value']:.2f}; report: {rel}, {sign}, lag {lag:.0f}")
+
 if __name__ == "__main__":
-    which = sys.argv[1:] or ["examples", "sweep", "yellowstone"]
+    which = sys.argv[1:] or ["overview", "examples", "sweep", "yellowstone"]
     for name in which:
-        {"examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone}[name]()
+        {"overview": overview, "examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone}[name]()
