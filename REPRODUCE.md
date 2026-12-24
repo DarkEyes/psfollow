@@ -43,6 +43,11 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | FOL on the simulation, the fish, the baboons, the real pairs, and CAMELS | `python3 run_fol.py` | all | 1 minute on two cores |
 | AC on the simulation, the real pairs, and CAMELS | `python3 run_ac.py` | simulation, single pairs, camels | 5 minutes on two cores, 3.4 GB of memory for the Yellowstone pair |
 | Checks of our AC code against its paper | `python3 check_ac.py` | none | 30 seconds |
+| Offset sweep on a straight path: the position search against the boundary of the theorem on offset and noise | `python3 run_offset_sweep.py` | simulation | a few minutes on two cores |
+| Intervals against the strongest baselines (FOL-2 on the fish, PCMCI+ on CAMELS) | `python3 bootstrap_intervals_strongest.py` | none, it reads the result files | seconds |
+| Competing-path gap of the window votes (the corollary on the stability of a vote) | `python3 run_vote_gap.py real`, `sim`, then `summary` | single pairs, simulation | 2 minutes and 15 minutes on two cores |
+| Checks of the gap code and of the stability theorem on small tables | `python3 check_vote_gap.py` | none | one minute |
+| Figures of the paper | `python3 plot_paper_figures.py` | baboon, single pairs | one minute, after the two runs above |
 | VLTE | in R: `source("experiments/run_vlte_all.R")` | simulation, single pairs, camels | hours |
 | Moirai | `python3 run_moirai.py`, `python3 run_moirai_real.py`, or the notebook | simulation, single pairs, camels | minutes per 100 pairs on a GPU |
 | The example dataset of the package | `python3 export_baboons.py` | baboon | seconds |

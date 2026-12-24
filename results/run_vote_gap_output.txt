@@ -1,0 +1,41 @@
+== Real pairs. Gap per time step of the window, by search and by the vote against the reference direction
+   yellowstone, position (pass 1), right votes  windows    132 | gap per step: median 0.158, quartiles 0.145 to 0.222 | gap of zero in 0.00 | below 0.01 in 0.04
+   yellowstone, position, wrong votes           windows     28 | gap per step: median 0.039, quartiles 0.039 to 0.066 | gap of zero in 0.00 | below 0.01 in 0.00 | separation 0.73
+   yellowstone, shape (pass 1), right votes     windows    205 | gap per step: median 0.136, quartiles 0.103 to 0.180 | gap of zero in 0.00 | below 0.01 in 0.00
+   yellowstone, shape, wrong votes              no window
+   potomac, position (pass 1), right votes      windows    149 | gap per step: median 0.020, quartiles 0.007 to 0.037 | gap of zero in 0.00 | below 0.01 in 0.38
+   potomac, position, wrong votes               windows      1 | gap per step: median 0.001, quartiles 0.001 to 0.001 | gap of zero in 0.00 | below 0.01 in 1.00 | separation 0.88
+   potomac, shape (pass 1), right votes         windows    159 | gap per step: median 0.056, quartiles 0.042 to 0.114 | gap of zero in 0.00 | below 0.01 in 0.07
+   potomac, shape, wrong votes                  windows      2 | gap per step: median 0.003, quartiles 0.003 to 0.004 | gap of zero in 0.00 | below 0.01 in 1.00 | separation 0.96
+   furnace, position (pass 0), right votes      no window
+   furnace, position, wrong votes               windows     40 | gap per step: median 0.102, quartiles 0.044 to 0.208 | gap of zero in 0.00 | below 0.01 in 0.00
+   furnace, shape (pass 1), right votes         windows     40 | gap per step: median 0.571, quartiles 0.441 to 0.616 | gap of zero in 0.00 | below 0.01 in 0.00
+   furnace, shape, wrong votes                  no window
+== Yellowstone, position search, by the month of the start of the window: wrong votes of all votes, median gap per step of the right and of the wrong votes
+   month  4:  19 of  25 | right 0.023 | wrong 0.039
+   month  5:   9 of  14 | right 0.005 | wrong 0.377
+   month  6:   0 of   7 | right 0.239 | wrong none
+   month  7:   0 of  31 | right 0.306 | wrong none
+   month  8:   0 of  31 | right 0.185 | wrong none
+   month  9:   0 of  30 | right 0.147 | wrong none
+   month 10:   0 of  22 | right 0.138 | wrong none
+   windows with a gap per step of at least 0.01: 155 of 160, wrong among them 28 (of 28 wrong windows in all)
+   windows with a gap per step of at least 0.02: 151 of 160, wrong among them 26 (of 28 wrong windows in all)
+   windows with a gap per step of at least 0.05: 128 of 160, wrong among them 8 (of 28 wrong windows in all)
+== Simulation, 840 pairs. Votes of each search with no screen and no priority
+   position, right votes                        windows  81547 | gap per step: median 0.206, quartiles 0.120 to 0.281 | gap of zero in 0.00 | below 0.01 in 0.04
+   position, wrong votes                        windows  14736 | gap per step: median 0.106, quartiles 0.036 to 0.175 | gap of zero in 0.00 | below 0.01 in 0.13
+   position, false votes                        windows   9992 | gap per step: median 0.020, quartiles 0.005 to 0.064 | gap of zero in 0.00 | below 0.01 in 0.35
+   position: separation of right from wrong 0.72, of right from false 0.89, of right from wrong or false 0.79
+   position, pairs that pass the screen only: right 79326, wrong 286, false 1200 windows | separation of right from wrong or false 0.95
+   position, gap per step of at least 0.01: keeps 0.96 of the right votes and 0.78 of the wrong or false votes
+   position, gap per step of at least 0.05: keeps 0.89 of the right votes and 0.55 of the wrong or false votes
+   position, gap per step of at least 0.1: keeps 0.80 of the right votes and 0.37 of the wrong or false votes
+   shape, right votes                           windows 101874 | gap per step: median 0.504, quartiles 0.275 to 0.615 | gap of zero in 0.00 | below 0.01 in 0.01
+   shape, wrong votes                           windows   5459 | gap per step: median 0.033, quartiles 0.012 to 0.067 | gap of zero in 0.00 | below 0.01 in 0.21
+   shape, false votes                           windows  14004 | gap per step: median 0.045, quartiles 0.014 to 0.100 | gap of zero in 0.00 | below 0.01 in 0.20
+   shape: separation of right from wrong 0.95, of right from false 0.94, of right from wrong or false 0.94
+   shape, pairs that pass the screen only: right 98178, wrong 2081, false 2135 windows | separation of right from wrong or false 0.97
+   shape, gap per step of at least 0.01: keeps 0.99 of the right votes and 0.79 of the wrong or false votes
+   shape, gap per step of at least 0.05: keeps 0.95 of the right votes and 0.44 of the wrong or false votes
+   shape, gap per step of at least 0.1: keeps 0.91 of the right votes and 0.21 of the wrong or false votes
