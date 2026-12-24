@@ -171,6 +171,13 @@ res["shape"]["p_value"], res["position"]["p_value"]
 
 The shape search passes at the level 0.05, and the position search does not. Hence, the report comes from the shape search.
 
+**Null and alternative hypothesis.** Each search has its own test.
+
+- **Null hypothesis.** The time alignment between U and W adds nothing to the match. The pair matches no better than a pair where W is shifted in time.
+- **Alternative hypothesis.** The pair matches better than a pair where W is shifted in time. W then matches U at some delay within `delta`, in values for the position search and in pattern for the shape search.
+
+The test is one-sided, and a search rejects the null hypothesis if its p-value is at most 0.05. The alternative hypothesis does not say who follows whom. A pair that matches at zero delay also has a small p-value. The direction comes from `res["outcome"]`.
+
 **How the p-value is computed.** PS-Follow shifts W in time by a random number of time steps, with wrap-around. A shifted copy of W keeps the values of W, but its time alignment with U is broken. PS-Follow runs the same search on K shifted copies. The scores of these copies are the null distribution. The p-value is
 
     p = (1 + the number of shifted copies that match at least as well as the pair) / (K + 1)
