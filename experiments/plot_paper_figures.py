@@ -1,6 +1,6 @@
 """Figures of the paper, drawn from the data and the result files. Each figure is written as PDF and as PNG to ../results.
 Usage, from this folder. Needs numpy and matplotlib (the third figure also needs a C compiler).
-  python3 plot_paper_figures.py overview       figure_overview: the steps of PS-Follow on one simulated pair, one column wide
+  python3 plot_paper_figures.py overview       figure_overview: the steps of PS-Follow on one simulated pair, two columns wide
   python3 plot_paper_figures.py examples       figure_following_examples: following in position, in shape, and mirrored, on real data
   python3 plot_paper_figures.py sweep          figure_offset_sweep: the offset sweep (run run_offset_sweep.py first)
   python3 plot_paper_figures.py yellowstone    figure_yellowstone_gap: the two searches on the Yellowstone pair, with the gap of
