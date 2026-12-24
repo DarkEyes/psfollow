@@ -6,7 +6,9 @@ Usage, from this folder. Needs numpy and matplotlib (the third figure also needs
   python3 plot_paper_figures.py yellowstone    figure_yellowstone_gap: the two searches on the Yellowstone pair, with the gap of
                                                Corollary 4.2 (run "run_vote_gap.py real" first; about one minute)
   python3 plot_paper_figures.py pvalue         figure_pvalue: the null distribution of each search with 999 shifted copies
-  python3 plot_paper_figures.py                all five"""
+  python3 plot_paper_figures.py resolution     figure_resolution: F1 and time against the resolution level k (run
+                                               run_simulation_levels.py first)
+  python3 plot_paper_figures.py                all six"""
 import csv
 import datetime as dt
 import os
@@ -362,7 +364,55 @@ def pvalue():
     save(fig, "figure_pvalue")
 
 
+
+def resolution():
+    """The trade-off of the resolution level k in simulation: F1 of PS-Follow per true lag, and the time per pair.
+    Reads results_simulation_levels.csv (run run_simulation_levels.py first). One column wide."""
+    R = list(csv.DictReader(open(os.path.join(RES, "results_simulation_levels.csv"))))
+    ours, base = [r for r in R if r["method"] == "PS-Follow"], [r for r in R if r["method"] != "PS-Follow"]
+    levels = sorted({int(r["level"]) for r in ours})
+    x = np.arange(len(levels))
+    get = lambda case, q: [float(r[q]) for k in levels for r in ours if r["case"] == case and int(r["level"]) == k]
+    med = lambda q: [float(np.median([float(r[q]) for r in ours if int(r["level"]) == k])) for k in levels]
+    cases = [("delay 30", "Lag 30", "#8a8a8a"), ("delay 10", "Lag 10", AQUA), ("fast-changing delay", "Lag changes, 2 to 18", "#b089d6"),
+             ("delay 5", "Lag 5", ORANGE), ("delay 2", "Lag 2", BLUE)]
+    fig, axes = plt.subplots(2, 1, figsize=(3.35, 3.75))
+    ax = axes[0]
+    for case, name, color in cases:
+        y = get(case, "f1")
+        ax.plot(x, y, color=color, lw=1.4, marker="o", ms=3.4, mec="white", mew=0.6, label=name, zorder=3)
+    ax.set_ylim(-0.05, 1.08); ax.set_yticks([0, 0.5, 1])
+    ax.set_ylabel("$\\mathrm{F}_1$ of PS-Follow")
+    ax.legend(loc="lower left", frameon=False, fontsize=6.4, handlelength=1.5, labelspacing=0.25, borderaxespad=0.2)
+    ax.tick_params(labelbottom=False)
+    ax = axes[1]
+    full, alone = med("ms_with_test"), med("ms_searches_alone")
+    ax.plot(x, full, color=INK, lw=1.4, marker="o", ms=3.4, mec="white", mew=0.6, zorder=3)
+    ax.plot(x, alone, color=INK, lw=1.4, ls=(0, (2, 1.5)), marker="o", ms=3.4, mfc="white", mec=INK, mew=0.9, zorder=3)
+    ax.text(x[1] + 0.12, full[1] * 1.12, "with the shift screen\non each pair", fontsize=6.4, va="bottom", ha="left", color=INK)
+    ax.text(-0.22, 1.02, "the two searches alone (dotted)", fontsize=6.4, va="bottom", ha="left", color=INK)
+    ref = {}
+    for name, label in (("DTW following relation", "DTW at $k=1$"), ("windowed cross correlation", "XC at $k=1$")):
+        ref[name] = float(np.median([float(r["ms_with_test"]) for r in base if r["method"] == name]))
+        ax.axhline(ref[name], color=SOFT, lw=0.9, ls=(0, (5, 3)), zorder=2)
+        ax.text(x[-1] + 0.28, ref[name] * 1.1, label, fontsize=6.4, va="bottom", ha="right", color=SOFT)
+    ax.set_yscale("log"); ax.set_ylim(0.8, 420)
+    ax.set_yticks([1, 10, 100]); ax.set_yticklabels(["1", "10", "100"]); ax.minorticks_off()
+    ax.set_ylabel("Time per pair (ms)")
+    ax.set_xlabel("Resolution level $k$ (time steps averaged into one)")
+    for ax in axes:
+        ax.set_xticks(x); ax.set_xticklabels([str(k) for k in levels]); ax.set_xlim(-0.3, len(levels) - 0.7)
+        style(ax)
+    fig.subplots_adjust(left=0.15, right=0.975, top=0.985, bottom=0.115, hspace=0.10)
+    save(fig, "figure_resolution")
+    f2, f5 = get("delay 2", "f1"), get("delay 5", "f1")
+    print("   F1 at lag 2:", [round(v, 2) for v in f2], "| at lag 5:", [round(v, 2) for v in f5])
+    print("   ms with the shift screen:", [round(v, 1) for v in full], "| searches alone:", [round(v, 1) for v in alone])
+    print("   ms of DTW and XC at k = 1:", {k: round(v, 1) for k, v in ref.items()})
+    print("   unrelated pairs, share of time steps with a direction:", [round(v, 2) for v in get("unrelated", "any_direction")])
+
+
 if __name__ == "__main__":
-    which = sys.argv[1:] or ["overview", "examples", "sweep", "yellowstone", "pvalue"]
+    which = sys.argv[1:] or ["overview", "examples", "sweep", "yellowstone", "pvalue", "resolution"]
     for name in which:
-        {"overview": overview, "examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone, "pvalue": pvalue}[name]()
+        {"overview": overview, "examples": examples, "sweep": offset_sweep, "yellowstone": yellowstone, "pvalue": pvalue, "resolution": resolution}[name]()
