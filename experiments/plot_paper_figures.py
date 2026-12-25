@@ -45,11 +45,13 @@ def save(fig, name):
 
 
 def examples():
-    """Leader in blue with a solid line, follower in orange with a dashed line, in every panel."""
+    """Leader in blue with a solid line, follower in orange with a dashed line, in every panel. Each label has the color of its line."""
     import psfollow
     import run_real_shape as R
+    import run_camels as C
+    LEAD, FOLL = "#1b5cab", "#b0470f"      # darker blue and orange for the labels of the leader and of the follower
     fig, axes = plt.subplots(1, 3, figsize=(7.0, 1.95))
-    # (a) baboons, first coordinate, seconds 200 to 300
+    # (a) baboons, first coordinate, seconds 200 to 300. Both series are shifted by the start of baboon 1, and nothing is scaled.
     B = psfollow.load_baboons()
     ids = [int(i) for i in B["ids"]]
     t = np.arange(199, 300)
@@ -58,21 +60,23 @@ def examples():
     ax.plot(t + 1, u - u[0], color=BLUE, lw=1.6, label="Leader")
     ax.plot(t + 1, w - u[0], color=ORANGE, lw=1.6, ls=(0, (4, 1.5)), label="Follower")
     ax.set_title("(a) Position: two baboons", loc="left")
-    ax.set_xlabel("Time (seconds)"); ax.set_ylabel("Position, first coordinate")
-    ax.text(0.03, 0.93, "Baboon 1", color=INK, transform=ax.transAxes, va="top")
-    ax.text(0.97, 0.05, "Baboon 6:\nsame places, later", color=INK, transform=ax.transAxes, ha="right", va="bottom")
-    # (b) Yellowstone, five days of daily waves
-    U, W, _ = R.load_yellowstone()
-    a = int((dt.datetime(2019, 6, 17) - dt.datetime(2019, 4, 1)) / dt.timedelta(minutes=15))
-    k = np.arange(a, a + 5 * 96)
+    ax.set_xlabel("Time (seconds)"); ax.set_ylabel("Raw position, first coordinate")
+    ax.text(0.03, 0.93, "Baboon 1", color=LEAD, transform=ax.transAxes, va="top")
+    ax.text(0.97, 0.05, "Baboon 6:\nsame places, later", color=FOLL, transform=ax.transAxes, ha="right", va="bottom")
+    # (b) rainfall and streamflow of one catchment (USGS gauge 04196800), 70 days, each series standardized over the window
+    gauge, a, n = "camels30_observed_04196800", 4080, 70
+    rain, flow = C.load(gauge)
+    k = np.arange(a, a + n)
+    z = lambda v: (v - v.mean()) / v.std()
+    day0 = dt.date(1989, 10, 1) + dt.timedelta(days=a)
     ax = axes[1]
-    ax.plot((k - a) / 96.0, U[k] / 1000.0, color=BLUE, lw=1.6)
-    ax.plot((k - a) / 96.0, W[k] / 1000.0, color=ORANGE, lw=1.6, ls=(0, (4, 1.5)))
-    ax.set_title("(b) Shape: Yellowstone River", loc="left")
-    ax.set_xlabel("Days from 17 June 2019"); ax.set_ylabel("Discharge (1,000 ft$^3$/s)")
-    ax.text(0.03, 0.05, "Upstream gauge", color=INK, transform=ax.transAxes, ha="left", va="bottom")
-    ax.text(0.97, 0.93, "Downstream gauge:\nsame wave, later and larger", color=INK, transform=ax.transAxes, ha="right", va="top")
-    ax.set_ylim(top=W[k].max() / 1000.0 * 1.13)
+    ax.plot(k - a, z(rain[k]), color=BLUE, lw=1.6)
+    ax.plot(k - a, z(flow[k]), color=ORANGE, lw=1.6, ls=(0, (4, 1.5)))
+    ax.set_title("(b) Shape: rainfall and streamflow", loc="left")
+    ax.set_xlabel(f"Days from {day0.day} {day0.strftime('%B %Y')}"); ax.set_ylabel("Standardized value")
+    ax.set_ylim(-1.0, 5.6)
+    ax.text(0.03, 0.93, "Rainfall", color=LEAD, transform=ax.transAxes, ha="left", va="top")
+    ax.text(0.55, 0.93, "Streamflow:\nsame pulses, later,\nin other units", color=FOLL, transform=ax.transAxes, ha="center", va="top")
     # (c) gas furnace, standardized
     x, y = R.load_xy("furnace.csv.gz")[:2]
     k = np.arange(100, 200)
@@ -83,8 +87,8 @@ def examples():
     ax.set_xlabel("Time step"); ax.set_ylabel("Standardized value")
     lo, hi = min(x[k].min(), y[k].min()), max(x[k].max(), y[k].max())
     ax.set_ylim(lo - 0.30 * (hi - lo), hi + 0.30 * (hi - lo))
-    ax.text(0.03, 0.96, "Gas input", color=INK, transform=ax.transAxes, va="top")
-    ax.text(0.97, 0.04, "Carbon dioxide: later and reversed", color=INK, transform=ax.transAxes, ha="right", va="bottom")
+    ax.text(0.03, 0.96, "Gas input", color=LEAD, transform=ax.transAxes, va="top")
+    ax.text(0.97, 0.04, "Carbon dioxide: later and reversed", color=FOLL, transform=ax.transAxes, ha="right", va="bottom")
     for ax in axes:
         style(ax)
     h, l = axes[0].get_legend_handles_labels()
