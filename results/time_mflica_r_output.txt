@@ -1,0 +1,4 @@
+== 5 fish pairs, 10 windows of length 300 per pair (mFLICA R files, R version 4.3.3 (2024-02-29))
+   mFLICA R package: median 2,963 ms per pair (from 2,702 to 3,332)
+   C port          : median 0.60 ms per pair
+   largest difference of a following value between the two: 4.44e-16

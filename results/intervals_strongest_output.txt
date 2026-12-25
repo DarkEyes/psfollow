@@ -1,0 +1,23 @@
+== Fish, time steps, median F1 over 24 trials
+   PS-Follow      F1 0.70 [0.63, 0.75]
+   FOL-2          F1 0.64 [0.58, 0.67] | PS-Follow minus FOL-2: +0.06 [-0.00, +0.11], above 0 in 0.972 of the resamples
+   FOL-1          F1 0.62 [0.56, 0.65] | PS-Follow minus FOL-1: +0.08 [+0.01, +0.14], above 0 in 0.995 of the resamples
+   DTW            F1 0.49 [0.44, 0.57] | PS-Follow minus DTW: +0.20 [+0.13, +0.29], above 0 in 1.000 of the resamples
+   XC             F1 0.55 [0.50, 0.60] | PS-Follow minus XC: +0.15 [+0.05, +0.23], above 0 in 1.000 of the resamples
+   per trial, PS-Follow minus FOL-2: above 0 in 20 of 24 trials, median +0.05, from -0.09 to +0.21
+== Fish, whole pairs, F1 over the 9330 pairs
+   PS-Follow      F1 0.70 [0.66, 0.74]
+   FOL-2          F1 0.67 [0.63, 0.70] | PS-Follow minus FOL-2: +0.04 [+0.01, +0.07], above 0 in 0.991 of the resamples
+   FOL-1          F1 0.65 [0.61, 0.69] | PS-Follow minus FOL-1: +0.05 [+0.02, +0.09], above 0 in 0.999 of the resamples
+   DTW            F1 0.56 [0.50, 0.61] | PS-Follow minus DTW: +0.15 [+0.10, +0.20], above 0 in 1.000 of the resamples
+   XC             F1 0.55 [0.51, 0.59] | PS-Follow minus XC: +0.15 [+0.11, +0.20], above 0 in 1.000 of the resamples
+   PS-Follow: precision / recall / F1 = 0.76 / 0.65 / 0.70
+   FOL-2: precision / recall / F1 = 0.74 / 0.61 / 0.67
+   check, PS-Follow on CAMELS: 0.91 / 0.46 / 0.61 (41 right, 0 reversed, 4 calls on shifted pairs)
+   check, PCMCI+ on CAMELS: 0.35 / 0.66 / 0.46 (59 right, 27 reversed, 82 calls on shifted pairs)
+== CAMELS, whole pairs, pairs drawn again within each class
+   PS-Follow      F1 0.61 [0.50, 0.70]
+   PCMCI+         F1 0.46 [0.39, 0.53] | PS-Follow minus PCMCI+: +0.15 [+0.05, +0.24], above 0 in 0.998 of the resamples
+== CAMELS, whole pairs, the 90 basins drawn again
+   PS-Follow      F1 0.61 [0.51, 0.69]
+   PCMCI+         F1 0.46 [0.39, 0.53] | PS-Follow minus PCMCI+: +0.15 [+0.06, +0.23], above 0 in 0.999 of the resamples

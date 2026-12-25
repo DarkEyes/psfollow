@@ -1,0 +1,2521 @@
+case,true_direction,pair,h,lam,right,wrong,cells
+"clear, both",y follows x,test_00,half,0.3,3700,0,3700
+"clear, both",y follows x,test_00,half,1.0,3700,0,3700
+"clear, both",y follows x,test_00,half,3.0,3700,0,3700
+"clear, both",y follows x,test_00,one,0.3,3700,0,3700
+"clear, both",y follows x,test_00,one,1.0,3700,0,3700
+"clear, both",y follows x,test_00,one,3.0,3700,0,3700
+"clear, both",y follows x,test_00,two,0.3,3700,0,3700
+"clear, both",y follows x,test_00,two,1.0,3700,0,3700
+"clear, both",y follows x,test_00,two,3.0,3700,0,3700
+"clear, both",y follows x,test_20,half,0.3,3700,0,3700
+"clear, both",y follows x,test_20,half,1.0,3700,0,3700
+"clear, both",y follows x,test_20,half,3.0,3700,0,3700
+"clear, both",y follows x,test_20,one,0.3,3700,0,3700
+"clear, both",y follows x,test_20,one,1.0,3700,0,3700
+"clear, both",y follows x,test_20,one,3.0,3700,0,3700
+"clear, both",y follows x,test_20,two,0.3,3700,0,3700
+"clear, both",y follows x,test_20,two,1.0,3700,0,3700
+"clear, both",y follows x,test_20,two,3.0,3700,0,3700
+"clear, both",y follows x,test_40,half,0.3,3700,0,3700
+"clear, both",y follows x,test_40,half,1.0,3700,0,3700
+"clear, both",y follows x,test_40,half,3.0,3700,0,3700
+"clear, both",y follows x,test_40,one,0.3,3700,0,3700
+"clear, both",y follows x,test_40,one,1.0,3700,0,3700
+"clear, both",y follows x,test_40,one,3.0,3700,0,3700
+"clear, both",y follows x,test_40,two,0.3,3700,0,3700
+"clear, both",y follows x,test_40,two,1.0,3700,0,3700
+"clear, both",y follows x,test_40,two,3.0,3700,0,3700
+"clear, both",y follows x,test_01,half,0.3,3700,0,3700
+"clear, both",y follows x,test_01,half,1.0,3700,0,3700
+"clear, both",y follows x,test_01,half,3.0,3700,0,3700
+"clear, both",y follows x,test_01,one,0.3,3700,0,3700
+"clear, both",y follows x,test_01,one,1.0,3700,0,3700
+"clear, both",y follows x,test_01,one,3.0,3700,0,3700
+"clear, both",y follows x,test_01,two,0.3,3700,0,3700
+"clear, both",y follows x,test_01,two,1.0,3700,0,3700
+"clear, both",y follows x,test_01,two,3.0,3700,0,3700
+"clear, both",y follows x,test_21,half,0.3,3700,0,3700
+"clear, both",y follows x,test_21,half,1.0,3700,0,3700
+"clear, both",y follows x,test_21,half,3.0,3700,0,3700
+"clear, both",y follows x,test_21,one,0.3,3700,0,3700
+"clear, both",y follows x,test_21,one,1.0,3700,0,3700
+"clear, both",y follows x,test_21,one,3.0,3700,0,3700
+"clear, both",y follows x,test_21,two,0.3,3700,0,3700
+"clear, both",y follows x,test_21,two,1.0,3700,0,3700
+"clear, both",y follows x,test_21,two,3.0,3700,0,3700
+"clear, both",y follows x,test_41,half,0.3,3700,0,3700
+"clear, both",y follows x,test_41,half,1.0,3700,0,3700
+"clear, both",y follows x,test_41,half,3.0,3700,0,3700
+"clear, both",y follows x,test_41,one,0.3,3700,0,3700
+"clear, both",y follows x,test_41,one,1.0,3700,0,3700
+"clear, both",y follows x,test_41,one,3.0,3700,0,3700
+"clear, both",y follows x,test_41,two,0.3,3700,0,3700
+"clear, both",y follows x,test_41,two,1.0,3700,0,3700
+"clear, both",y follows x,test_41,two,3.0,3700,0,3700
+"clear, both",y follows x,test_02,half,0.3,3700,0,3700
+"clear, both",y follows x,test_02,half,1.0,3700,0,3700
+"clear, both",y follows x,test_02,half,3.0,3700,0,3700
+"clear, both",y follows x,test_02,one,0.3,3700,0,3700
+"clear, both",y follows x,test_02,one,1.0,3700,0,3700
+"clear, both",y follows x,test_02,one,3.0,3700,0,3700
+"clear, both",y follows x,test_02,two,0.3,3700,0,3700
+"clear, both",y follows x,test_02,two,1.0,3700,0,3700
+"clear, both",y follows x,test_02,two,3.0,3700,0,3700
+"clear, both",y follows x,test_22,half,0.3,3700,0,3700
+"clear, both",y follows x,test_22,half,1.0,3700,0,3700
+"clear, both",y follows x,test_22,half,3.0,3700,0,3700
+"clear, both",y follows x,test_22,one,0.3,3700,0,3700
+"clear, both",y follows x,test_22,one,1.0,3700,0,3700
+"clear, both",y follows x,test_22,one,3.0,3700,0,3700
+"clear, both",y follows x,test_22,two,0.3,3700,0,3700
+"clear, both",y follows x,test_22,two,1.0,3700,0,3700
+"clear, both",y follows x,test_22,two,3.0,3700,0,3700
+"clear, both",y follows x,test_42,half,0.3,3700,0,3700
+"clear, both",y follows x,test_42,half,1.0,3700,0,3700
+"clear, both",y follows x,test_42,half,3.0,3700,0,3700
+"clear, both",y follows x,test_42,one,0.3,3700,0,3700
+"clear, both",y follows x,test_42,one,1.0,3700,0,3700
+"clear, both",y follows x,test_42,one,3.0,3700,0,3700
+"clear, both",y follows x,test_42,two,0.3,3700,0,3700
+"clear, both",y follows x,test_42,two,1.0,3700,0,3700
+"clear, both",y follows x,test_42,two,3.0,3700,0,3700
+"clear, both",y follows x,test_03,half,0.3,3700,0,3700
+"clear, both",y follows x,test_03,half,1.0,3700,0,3700
+"clear, both",y follows x,test_03,half,3.0,3700,0,3700
+"clear, both",y follows x,test_03,one,0.3,3700,0,3700
+"clear, both",y follows x,test_03,one,1.0,3700,0,3700
+"clear, both",y follows x,test_03,one,3.0,3700,0,3700
+"clear, both",y follows x,test_03,two,0.3,3700,0,3700
+"clear, both",y follows x,test_03,two,1.0,3700,0,3700
+"clear, both",y follows x,test_03,two,3.0,3700,0,3700
+"clear, both",y follows x,test_23,half,0.3,3700,0,3700
+"clear, both",y follows x,test_23,half,1.0,3700,0,3700
+"clear, both",y follows x,test_23,half,3.0,3700,0,3700
+"clear, both",y follows x,test_23,one,0.3,3700,0,3700
+"clear, both",y follows x,test_23,one,1.0,3700,0,3700
+"clear, both",y follows x,test_23,one,3.0,3700,0,3700
+"clear, both",y follows x,test_23,two,0.3,3700,0,3700
+"clear, both",y follows x,test_23,two,1.0,3700,0,3700
+"clear, both",y follows x,test_23,two,3.0,3700,0,3700
+"clear, both",y follows x,test_43,half,0.3,3700,0,3700
+"clear, both",y follows x,test_43,half,1.0,3700,0,3700
+"clear, both",y follows x,test_43,half,3.0,3700,0,3700
+"clear, both",y follows x,test_43,one,0.3,3700,0,3700
+"clear, both",y follows x,test_43,one,1.0,3700,0,3700
+"clear, both",y follows x,test_43,one,3.0,3700,0,3700
+"clear, both",y follows x,test_43,two,0.3,3700,0,3700
+"clear, both",y follows x,test_43,two,1.0,3700,0,3700
+"clear, both",y follows x,test_43,two,3.0,3700,0,3700
+"clear, both",y follows x,test_04,half,0.3,3700,0,3700
+"clear, both",y follows x,test_04,half,1.0,3700,0,3700
+"clear, both",y follows x,test_04,half,3.0,3700,0,3700
+"clear, both",y follows x,test_04,one,0.3,3700,0,3700
+"clear, both",y follows x,test_04,one,1.0,3700,0,3700
+"clear, both",y follows x,test_04,one,3.0,3700,0,3700
+"clear, both",y follows x,test_04,two,0.3,3700,0,3700
+"clear, both",y follows x,test_04,two,1.0,3700,0,3700
+"clear, both",y follows x,test_04,two,3.0,3700,0,3700
+"clear, both",y follows x,test_24,half,0.3,3700,0,3700
+"clear, both",y follows x,test_24,half,1.0,3700,0,3700
+"clear, both",y follows x,test_24,half,3.0,3700,0,3700
+"clear, both",y follows x,test_24,one,0.3,3700,0,3700
+"clear, both",y follows x,test_24,one,1.0,3700,0,3700
+"clear, both",y follows x,test_24,one,3.0,3700,0,3700
+"clear, both",y follows x,test_24,two,0.3,3700,0,3700
+"clear, both",y follows x,test_24,two,1.0,3700,0,3700
+"clear, both",y follows x,test_24,two,3.0,3700,0,3700
+"clear, both",y follows x,test_44,half,0.3,3700,0,3700
+"clear, both",y follows x,test_44,half,1.0,3700,0,3700
+"clear, both",y follows x,test_44,half,3.0,3700,0,3700
+"clear, both",y follows x,test_44,one,0.3,3700,0,3700
+"clear, both",y follows x,test_44,one,1.0,3700,0,3700
+"clear, both",y follows x,test_44,one,3.0,3700,0,3700
+"clear, both",y follows x,test_44,two,0.3,3700,0,3700
+"clear, both",y follows x,test_44,two,1.0,3700,0,3700
+"clear, both",y follows x,test_44,two,3.0,3700,0,3700
+"clear, both",y follows x,test_05,half,0.3,3700,0,3700
+"clear, both",y follows x,test_05,half,1.0,3700,0,3700
+"clear, both",y follows x,test_05,half,3.0,3700,0,3700
+"clear, both",y follows x,test_05,one,0.3,3700,0,3700
+"clear, both",y follows x,test_05,one,1.0,3700,0,3700
+"clear, both",y follows x,test_05,one,3.0,3700,0,3700
+"clear, both",y follows x,test_05,two,0.3,3700,0,3700
+"clear, both",y follows x,test_05,two,1.0,3700,0,3700
+"clear, both",y follows x,test_05,two,3.0,3700,0,3700
+"clear, both",y follows x,test_25,half,0.3,3700,0,3700
+"clear, both",y follows x,test_25,half,1.0,3700,0,3700
+"clear, both",y follows x,test_25,half,3.0,3700,0,3700
+"clear, both",y follows x,test_25,one,0.3,3700,0,3700
+"clear, both",y follows x,test_25,one,1.0,3700,0,3700
+"clear, both",y follows x,test_25,one,3.0,3700,0,3700
+"clear, both",y follows x,test_25,two,0.3,3700,0,3700
+"clear, both",y follows x,test_25,two,1.0,3700,0,3700
+"clear, both",y follows x,test_25,two,3.0,3700,0,3700
+"clear, both",y follows x,test_45,half,0.3,3700,0,3700
+"clear, both",y follows x,test_45,half,1.0,3700,0,3700
+"clear, both",y follows x,test_45,half,3.0,3700,0,3700
+"clear, both",y follows x,test_45,one,0.3,3700,0,3700
+"clear, both",y follows x,test_45,one,1.0,3700,0,3700
+"clear, both",y follows x,test_45,one,3.0,3700,0,3700
+"clear, both",y follows x,test_45,two,0.3,3700,0,3700
+"clear, both",y follows x,test_45,two,1.0,3700,0,3700
+"clear, both",y follows x,test_45,two,3.0,3700,0,3700
+"clear, both",y follows x,test_06,half,0.3,3700,0,3700
+"clear, both",y follows x,test_06,half,1.0,3700,0,3700
+"clear, both",y follows x,test_06,half,3.0,3700,0,3700
+"clear, both",y follows x,test_06,one,0.3,3700,0,3700
+"clear, both",y follows x,test_06,one,1.0,3700,0,3700
+"clear, both",y follows x,test_06,one,3.0,3700,0,3700
+"clear, both",y follows x,test_06,two,0.3,3700,0,3700
+"clear, both",y follows x,test_06,two,1.0,3700,0,3700
+"clear, both",y follows x,test_06,two,3.0,3700,0,3700
+"clear, both",y follows x,test_26,half,0.3,3700,0,3700
+"clear, both",y follows x,test_26,half,1.0,3700,0,3700
+"clear, both",y follows x,test_26,half,3.0,3700,0,3700
+"clear, both",y follows x,test_26,one,0.3,3700,0,3700
+"clear, both",y follows x,test_26,one,1.0,3700,0,3700
+"clear, both",y follows x,test_26,one,3.0,3700,0,3700
+"clear, both",y follows x,test_26,two,0.3,3700,0,3700
+"clear, both",y follows x,test_26,two,1.0,3700,0,3700
+"clear, both",y follows x,test_26,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_00,half,0.3,3600,100,3700
+"clear, shape_only",y follows x,test_00,half,1.0,3540,160,3700
+"clear, shape_only",y follows x,test_00,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_00,one,0.3,3600,100,3700
+"clear, shape_only",y follows x,test_00,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_00,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_00,two,0.3,3600,100,3700
+"clear, shape_only",y follows x,test_00,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_00,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_20,half,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_20,half,1.0,3580,120,3700
+"clear, shape_only",y follows x,test_20,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_20,one,0.3,3620,80,3700
+"clear, shape_only",y follows x,test_20,one,1.0,3660,40,3700
+"clear, shape_only",y follows x,test_20,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_20,two,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_20,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_20,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_40,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_40,half,1.0,3380,320,3700
+"clear, shape_only",y follows x,test_40,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_40,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_40,one,1.0,3480,220,3700
+"clear, shape_only",y follows x,test_40,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_40,two,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_40,two,1.0,3520,180,3700
+"clear, shape_only",y follows x,test_40,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_01,half,0.3,3540,160,3700
+"clear, shape_only",y follows x,test_01,half,1.0,3540,160,3700
+"clear, shape_only",y follows x,test_01,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_01,one,0.3,3560,140,3700
+"clear, shape_only",y follows x,test_01,one,1.0,3540,160,3700
+"clear, shape_only",y follows x,test_01,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_01,two,0.3,3560,140,3700
+"clear, shape_only",y follows x,test_01,two,1.0,3520,180,3700
+"clear, shape_only",y follows x,test_01,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_21,half,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_21,half,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_21,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_21,one,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_21,one,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_21,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_21,two,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_21,two,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_21,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_41,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_41,half,1.0,3530,170,3700
+"clear, shape_only",y follows x,test_41,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_41,one,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_41,one,1.0,3590,110,3700
+"clear, shape_only",y follows x,test_41,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_41,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_41,two,1.0,3680,20,3700
+"clear, shape_only",y follows x,test_41,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_02,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_02,half,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_02,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_02,one,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_02,one,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_02,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_02,two,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_02,two,1.0,3660,40,3700
+"clear, shape_only",y follows x,test_02,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_22,half,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_22,half,1.0,3680,20,3700
+"clear, shape_only",y follows x,test_22,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_22,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_22,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_22,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_22,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_22,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_22,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_42,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_42,half,1.0,3300,400,3700
+"clear, shape_only",y follows x,test_42,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_42,one,0.3,3600,100,3700
+"clear, shape_only",y follows x,test_42,one,1.0,3340,360,3700
+"clear, shape_only",y follows x,test_42,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_42,two,0.3,3580,120,3700
+"clear, shape_only",y follows x,test_42,two,1.0,3540,160,3700
+"clear, shape_only",y follows x,test_42,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_03,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_03,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_03,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_03,one,0.3,3620,80,3700
+"clear, shape_only",y follows x,test_03,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_03,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_03,two,0.3,3600,100,3700
+"clear, shape_only",y follows x,test_03,two,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_03,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_23,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_23,half,1.0,3580,120,3700
+"clear, shape_only",y follows x,test_23,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_23,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_23,one,1.0,3560,140,3700
+"clear, shape_only",y follows x,test_23,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_23,two,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_23,two,1.0,3660,40,3700
+"clear, shape_only",y follows x,test_23,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_43,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_43,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_43,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_43,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_43,one,1.0,3660,40,3700
+"clear, shape_only",y follows x,test_43,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_43,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_43,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_43,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_04,half,0.3,3650,50,3700
+"clear, shape_only",y follows x,test_04,half,1.0,3590,110,3700
+"clear, shape_only",y follows x,test_04,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_04,one,0.3,3650,50,3700
+"clear, shape_only",y follows x,test_04,one,1.0,3570,130,3700
+"clear, shape_only",y follows x,test_04,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_04,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_04,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_04,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_24,half,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_24,half,1.0,3580,120,3700
+"clear, shape_only",y follows x,test_24,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_24,one,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_24,one,1.0,3600,100,3700
+"clear, shape_only",y follows x,test_24,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_24,two,0.3,3620,80,3700
+"clear, shape_only",y follows x,test_24,two,1.0,3600,100,3700
+"clear, shape_only",y follows x,test_24,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_44,half,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_44,half,1.0,3500,200,3700
+"clear, shape_only",y follows x,test_44,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_44,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_44,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_44,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_44,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_44,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_44,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,half,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_05,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,one,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_05,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_05,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_05,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_25,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_25,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_25,two,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_25,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_45,half,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_45,half,1.0,3580,120,3700
+"clear, shape_only",y follows x,test_45,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_45,one,0.3,3680,20,3700
+"clear, shape_only",y follows x,test_45,one,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_45,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_45,two,0.3,3660,40,3700
+"clear, shape_only",y follows x,test_45,two,1.0,3660,40,3700
+"clear, shape_only",y follows x,test_45,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_06,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_06,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_06,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_06,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_06,one,1.0,3480,220,3700
+"clear, shape_only",y follows x,test_06,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_06,two,0.3,3640,60,3700
+"clear, shape_only",y follows x,test_06,two,1.0,3620,80,3700
+"clear, shape_only",y follows x,test_06,two,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_26,half,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_26,half,1.0,3700,0,3700
+"clear, shape_only",y follows x,test_26,half,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_26,one,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_26,one,1.0,3690,10,3700
+"clear, shape_only",y follows x,test_26,one,3.0,3700,0,3700
+"clear, shape_only",y follows x,test_26,two,0.3,3700,0,3700
+"clear, shape_only",y follows x,test_26,two,1.0,3690,10,3700
+"clear, shape_only",y follows x,test_26,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_00,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_20,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_40,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_01,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_21,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_41,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_02,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_22,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_42,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_03,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_23,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_43,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_04,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_24,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_44,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_05,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_25,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_45,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_06,two,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,half,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,half,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,half,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,one,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,one,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,one,3.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,two,0.3,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,two,1.0,3700,0,3700
+"clear, shape_mirrored",y follows x,test_26,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_00,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_00,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_00,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_00,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_00,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_00,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_00,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_00,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_00,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_20,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_20,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_20,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_20,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_20,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_20,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_20,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_20,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_20,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_40,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_40,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_40,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_40,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_40,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_40,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_40,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_40,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_40,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_01,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_01,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_01,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_01,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_01,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_01,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_01,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_01,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_01,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_21,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_21,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_21,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_21,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_21,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_21,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_21,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_21,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_21,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_41,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_41,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_41,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_41,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_41,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_41,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_41,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_41,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_41,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_02,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_02,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_02,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_02,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_02,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_02,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_02,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_02,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_02,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_22,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_22,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_22,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_22,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_22,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_22,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_22,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_22,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_22,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_42,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_42,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_42,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_42,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_42,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_42,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_42,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_42,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_42,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_03,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_03,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_03,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_03,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_03,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_03,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_03,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_03,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_03,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_23,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_23,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_23,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_23,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_23,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_23,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_23,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_23,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_23,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_43,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_43,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_43,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_43,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_43,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_43,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_43,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_43,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_43,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_04,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_04,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_04,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_04,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_04,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_04,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_04,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_04,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_04,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_24,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_24,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_24,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_24,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_24,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_24,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_24,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_24,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_24,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_44,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_44,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_44,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_44,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_44,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_44,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_44,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_44,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_44,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_05,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_05,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_05,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_05,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_05,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_05,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_05,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_05,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_05,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_25,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_25,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_25,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_25,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_25,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_25,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_25,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_25,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_25,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_45,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_45,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_45,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_45,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_45,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_45,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_45,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_45,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_45,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_06,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_06,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_06,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_06,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_06,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_06,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_06,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_06,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_06,two,3.0,3700,0,3700
+"clear, position_only",y follows x,test_26,half,0.3,3700,0,3700
+"clear, position_only",y follows x,test_26,half,1.0,3700,0,3700
+"clear, position_only",y follows x,test_26,half,3.0,3700,0,3700
+"clear, position_only",y follows x,test_26,one,0.3,3700,0,3700
+"clear, position_only",y follows x,test_26,one,1.0,3700,0,3700
+"clear, position_only",y follows x,test_26,one,3.0,3700,0,3700
+"clear, position_only",y follows x,test_26,two,0.3,3700,0,3700
+"clear, position_only",y follows x,test_26,two,1.0,3700,0,3700
+"clear, position_only",y follows x,test_26,two,3.0,3700,0,3700
+"clear, neither",none,test_00,half,0.3,0,0,3700
+"clear, neither",none,test_00,half,1.0,0,0,3700
+"clear, neither",none,test_00,half,3.0,0,0,3700
+"clear, neither",none,test_00,one,0.3,750,1080,3700
+"clear, neither",none,test_00,one,1.0,740,1340,3700
+"clear, neither",none,test_00,one,3.0,0,0,3700
+"clear, neither",none,test_00,two,0.3,0,0,3700
+"clear, neither",none,test_00,two,1.0,0,0,3700
+"clear, neither",none,test_00,two,3.0,0,0,3700
+"clear, neither",none,test_20,half,0.3,0,0,3700
+"clear, neither",none,test_20,half,1.0,0,0,3700
+"clear, neither",none,test_20,half,3.0,0,0,3700
+"clear, neither",none,test_20,one,0.3,0,0,3700
+"clear, neither",none,test_20,one,1.0,0,0,3700
+"clear, neither",none,test_20,one,3.0,0,0,3700
+"clear, neither",none,test_20,two,0.3,0,0,3700
+"clear, neither",none,test_20,two,1.0,0,0,3700
+"clear, neither",none,test_20,two,3.0,0,0,3700
+"clear, neither",none,test_40,half,0.3,0,0,3700
+"clear, neither",none,test_40,half,1.0,0,0,3700
+"clear, neither",none,test_40,half,3.0,0,0,3700
+"clear, neither",none,test_40,one,0.3,0,0,3700
+"clear, neither",none,test_40,one,1.0,0,0,3700
+"clear, neither",none,test_40,one,3.0,0,0,3700
+"clear, neither",none,test_40,two,0.3,0,0,3700
+"clear, neither",none,test_40,two,1.0,0,0,3700
+"clear, neither",none,test_40,two,3.0,0,0,3700
+"clear, neither",none,test_01,half,0.3,0,0,3700
+"clear, neither",none,test_01,half,1.0,740,540,3700
+"clear, neither",none,test_01,half,3.0,0,0,3700
+"clear, neither",none,test_01,one,0.3,0,0,3700
+"clear, neither",none,test_01,one,1.0,0,0,3700
+"clear, neither",none,test_01,one,3.0,0,0,3700
+"clear, neither",none,test_01,two,0.3,0,0,3700
+"clear, neither",none,test_01,two,1.0,0,0,3700
+"clear, neither",none,test_01,two,3.0,0,0,3700
+"clear, neither",none,test_21,half,0.3,0,0,3700
+"clear, neither",none,test_21,half,1.0,260,320,3700
+"clear, neither",none,test_21,half,3.0,0,0,3700
+"clear, neither",none,test_21,one,0.3,0,0,3700
+"clear, neither",none,test_21,one,1.0,220,360,3700
+"clear, neither",none,test_21,one,3.0,0,0,3700
+"clear, neither",none,test_21,two,0.3,0,0,3700
+"clear, neither",none,test_21,two,1.0,0,0,3700
+"clear, neither",none,test_21,two,3.0,0,0,3700
+"clear, neither",none,test_41,half,0.3,0,0,3700
+"clear, neither",none,test_41,half,1.0,0,0,3700
+"clear, neither",none,test_41,half,3.0,0,0,3700
+"clear, neither",none,test_41,one,0.3,0,0,3700
+"clear, neither",none,test_41,one,1.0,0,0,3700
+"clear, neither",none,test_41,one,3.0,0,0,3700
+"clear, neither",none,test_41,two,0.3,0,0,3700
+"clear, neither",none,test_41,two,1.0,0,0,3700
+"clear, neither",none,test_41,two,3.0,0,0,3700
+"clear, neither",none,test_02,half,0.3,1260,520,3700
+"clear, neither",none,test_02,half,1.0,0,0,3700
+"clear, neither",none,test_02,half,3.0,0,0,3700
+"clear, neither",none,test_02,one,0.3,1530,340,3700
+"clear, neither",none,test_02,one,1.0,1600,320,3700
+"clear, neither",none,test_02,one,3.0,0,0,3700
+"clear, neither",none,test_02,two,0.3,0,0,3700
+"clear, neither",none,test_02,two,1.0,0,0,3700
+"clear, neither",none,test_02,two,3.0,0,0,3700
+"clear, neither",none,test_22,half,0.3,0,0,3700
+"clear, neither",none,test_22,half,1.0,0,0,3700
+"clear, neither",none,test_22,half,3.0,0,0,3700
+"clear, neither",none,test_22,one,0.3,0,0,3700
+"clear, neither",none,test_22,one,1.0,0,0,3700
+"clear, neither",none,test_22,one,3.0,0,0,3700
+"clear, neither",none,test_22,two,0.3,0,0,3700
+"clear, neither",none,test_22,two,1.0,0,0,3700
+"clear, neither",none,test_22,two,3.0,0,0,3700
+"clear, neither",none,test_42,half,0.3,0,0,3700
+"clear, neither",none,test_42,half,1.0,0,0,3700
+"clear, neither",none,test_42,half,3.0,0,0,3700
+"clear, neither",none,test_42,one,0.3,460,1050,3700
+"clear, neither",none,test_42,one,1.0,0,0,3700
+"clear, neither",none,test_42,one,3.0,0,0,3700
+"clear, neither",none,test_42,two,0.3,0,0,3700
+"clear, neither",none,test_42,two,1.0,0,0,3700
+"clear, neither",none,test_42,two,3.0,0,0,3700
+"clear, neither",none,test_03,half,0.3,0,0,3700
+"clear, neither",none,test_03,half,1.0,0,0,3700
+"clear, neither",none,test_03,half,3.0,0,0,3700
+"clear, neither",none,test_03,one,0.3,0,0,3700
+"clear, neither",none,test_03,one,1.0,0,0,3700
+"clear, neither",none,test_03,one,3.0,0,0,3700
+"clear, neither",none,test_03,two,0.3,0,0,3700
+"clear, neither",none,test_03,two,1.0,0,0,3700
+"clear, neither",none,test_03,two,3.0,0,0,3700
+"clear, neither",none,test_23,half,0.3,0,0,3700
+"clear, neither",none,test_23,half,1.0,1890,810,3700
+"clear, neither",none,test_23,half,3.0,0,0,3700
+"clear, neither",none,test_23,one,0.3,0,0,3700
+"clear, neither",none,test_23,one,1.0,0,0,3700
+"clear, neither",none,test_23,one,3.0,0,0,3700
+"clear, neither",none,test_23,two,0.3,0,0,3700
+"clear, neither",none,test_23,two,1.0,0,0,3700
+"clear, neither",none,test_23,two,3.0,0,0,3700
+"clear, neither",none,test_43,half,0.3,0,0,3700
+"clear, neither",none,test_43,half,1.0,0,0,3700
+"clear, neither",none,test_43,half,3.0,0,0,3700
+"clear, neither",none,test_43,one,0.3,0,0,3700
+"clear, neither",none,test_43,one,1.0,0,0,3700
+"clear, neither",none,test_43,one,3.0,0,0,3700
+"clear, neither",none,test_43,two,0.3,0,0,3700
+"clear, neither",none,test_43,two,1.0,0,0,3700
+"clear, neither",none,test_43,two,3.0,0,0,3700
+"clear, neither",none,test_04,half,0.3,0,0,3700
+"clear, neither",none,test_04,half,1.0,0,0,3700
+"clear, neither",none,test_04,half,3.0,0,0,3700
+"clear, neither",none,test_04,one,0.3,0,0,3700
+"clear, neither",none,test_04,one,1.0,0,0,3700
+"clear, neither",none,test_04,one,3.0,0,0,3700
+"clear, neither",none,test_04,two,0.3,0,0,3700
+"clear, neither",none,test_04,two,1.0,0,0,3700
+"clear, neither",none,test_04,two,3.0,0,0,3700
+"clear, neither",none,test_24,half,0.3,0,0,3700
+"clear, neither",none,test_24,half,1.0,0,0,3700
+"clear, neither",none,test_24,half,3.0,0,0,3700
+"clear, neither",none,test_24,one,0.3,0,0,3700
+"clear, neither",none,test_24,one,1.0,0,0,3700
+"clear, neither",none,test_24,one,3.0,0,0,3700
+"clear, neither",none,test_24,two,0.3,0,0,3700
+"clear, neither",none,test_24,two,1.0,0,0,3700
+"clear, neither",none,test_24,two,3.0,0,0,3700
+"clear, neither",none,test_44,half,0.3,0,0,3700
+"clear, neither",none,test_44,half,1.0,200,320,3700
+"clear, neither",none,test_44,half,3.0,0,0,3700
+"clear, neither",none,test_44,one,0.3,60,160,3700
+"clear, neither",none,test_44,one,1.0,0,0,3700
+"clear, neither",none,test_44,one,3.0,0,0,3700
+"clear, neither",none,test_44,two,0.3,0,0,3700
+"clear, neither",none,test_44,two,1.0,0,0,3700
+"clear, neither",none,test_44,two,3.0,0,0,3700
+"clear, neither",none,test_05,half,0.3,0,0,3700
+"clear, neither",none,test_05,half,1.0,820,530,3700
+"clear, neither",none,test_05,half,3.0,0,0,3700
+"clear, neither",none,test_05,one,0.3,880,430,3700
+"clear, neither",none,test_05,one,1.0,880,650,3700
+"clear, neither",none,test_05,one,3.0,0,0,3700
+"clear, neither",none,test_05,two,0.3,0,0,3700
+"clear, neither",none,test_05,two,1.0,0,0,3700
+"clear, neither",none,test_05,two,3.0,0,0,3700
+"clear, neither",none,test_25,half,0.3,0,0,3700
+"clear, neither",none,test_25,half,1.0,0,0,3700
+"clear, neither",none,test_25,half,3.0,0,0,3700
+"clear, neither",none,test_25,one,0.3,0,0,3700
+"clear, neither",none,test_25,one,1.0,0,0,3700
+"clear, neither",none,test_25,one,3.0,0,0,3700
+"clear, neither",none,test_25,two,0.3,0,0,3700
+"clear, neither",none,test_25,two,1.0,0,0,3700
+"clear, neither",none,test_25,two,3.0,0,0,3700
+"clear, neither",none,test_45,half,0.3,0,0,3700
+"clear, neither",none,test_45,half,1.0,0,0,3700
+"clear, neither",none,test_45,half,3.0,0,0,3700
+"clear, neither",none,test_45,one,0.3,0,0,3700
+"clear, neither",none,test_45,one,1.0,0,0,3700
+"clear, neither",none,test_45,one,3.0,0,0,3700
+"clear, neither",none,test_45,two,0.3,0,0,3700
+"clear, neither",none,test_45,two,1.0,0,0,3700
+"clear, neither",none,test_45,two,3.0,0,0,3700
+"clear, neither",none,test_06,half,0.3,0,0,3700
+"clear, neither",none,test_06,half,1.0,0,0,3700
+"clear, neither",none,test_06,half,3.0,0,0,3700
+"clear, neither",none,test_06,one,0.3,0,0,3700
+"clear, neither",none,test_06,one,1.0,0,0,3700
+"clear, neither",none,test_06,one,3.0,0,0,3700
+"clear, neither",none,test_06,two,0.3,0,0,3700
+"clear, neither",none,test_06,two,1.0,0,0,3700
+"clear, neither",none,test_06,two,3.0,0,0,3700
+"clear, neither",none,test_26,half,0.3,0,0,3700
+"clear, neither",none,test_26,half,1.0,0,0,3700
+"clear, neither",none,test_26,half,3.0,0,0,3700
+"clear, neither",none,test_26,one,0.3,0,0,3700
+"clear, neither",none,test_26,one,1.0,0,0,3700
+"clear, neither",none,test_26,one,3.0,0,0,3700
+"clear, neither",none,test_26,two,0.3,0,0,3700
+"clear, neither",none,test_26,two,1.0,0,0,3700
+"clear, neither",none,test_26,two,3.0,0,0,3700
+"clear, equivalent",none,test_00,half,0.3,0,0,3700
+"clear, equivalent",none,test_00,half,1.0,0,0,3700
+"clear, equivalent",none,test_00,half,3.0,0,0,3700
+"clear, equivalent",none,test_00,one,0.3,0,0,3700
+"clear, equivalent",none,test_00,one,1.0,0,0,3700
+"clear, equivalent",none,test_00,one,3.0,0,0,3700
+"clear, equivalent",none,test_00,two,0.3,0,0,3700
+"clear, equivalent",none,test_00,two,1.0,0,0,3700
+"clear, equivalent",none,test_00,two,3.0,0,0,3700
+"clear, equivalent",none,test_20,half,0.3,0,0,3700
+"clear, equivalent",none,test_20,half,1.0,0,0,3700
+"clear, equivalent",none,test_20,half,3.0,0,0,3700
+"clear, equivalent",none,test_20,one,0.3,0,0,3700
+"clear, equivalent",none,test_20,one,1.0,0,0,3700
+"clear, equivalent",none,test_20,one,3.0,0,0,3700
+"clear, equivalent",none,test_20,two,0.3,0,0,3700
+"clear, equivalent",none,test_20,two,1.0,0,0,3700
+"clear, equivalent",none,test_20,two,3.0,0,0,3700
+"clear, equivalent",none,test_40,half,0.3,0,0,3700
+"clear, equivalent",none,test_40,half,1.0,0,0,3700
+"clear, equivalent",none,test_40,half,3.0,0,0,3700
+"clear, equivalent",none,test_40,one,0.3,0,0,3700
+"clear, equivalent",none,test_40,one,1.0,0,0,3700
+"clear, equivalent",none,test_40,one,3.0,0,0,3700
+"clear, equivalent",none,test_40,two,0.3,0,0,3700
+"clear, equivalent",none,test_40,two,1.0,0,0,3700
+"clear, equivalent",none,test_40,two,3.0,0,0,3700
+"clear, equivalent",none,test_01,half,0.3,0,0,3700
+"clear, equivalent",none,test_01,half,1.0,0,0,3700
+"clear, equivalent",none,test_01,half,3.0,0,0,3700
+"clear, equivalent",none,test_01,one,0.3,0,0,3700
+"clear, equivalent",none,test_01,one,1.0,0,0,3700
+"clear, equivalent",none,test_01,one,3.0,0,0,3700
+"clear, equivalent",none,test_01,two,0.3,0,0,3700
+"clear, equivalent",none,test_01,two,1.0,0,0,3700
+"clear, equivalent",none,test_01,two,3.0,0,0,3700
+"clear, equivalent",none,test_21,half,0.3,0,0,3700
+"clear, equivalent",none,test_21,half,1.0,0,0,3700
+"clear, equivalent",none,test_21,half,3.0,0,0,3700
+"clear, equivalent",none,test_21,one,0.3,0,0,3700
+"clear, equivalent",none,test_21,one,1.0,0,0,3700
+"clear, equivalent",none,test_21,one,3.0,0,0,3700
+"clear, equivalent",none,test_21,two,0.3,0,0,3700
+"clear, equivalent",none,test_21,two,1.0,0,0,3700
+"clear, equivalent",none,test_21,two,3.0,0,0,3700
+"clear, equivalent",none,test_41,half,0.3,0,0,3700
+"clear, equivalent",none,test_41,half,1.0,0,0,3700
+"clear, equivalent",none,test_41,half,3.0,0,0,3700
+"clear, equivalent",none,test_41,one,0.3,0,0,3700
+"clear, equivalent",none,test_41,one,1.0,0,0,3700
+"clear, equivalent",none,test_41,one,3.0,0,0,3700
+"clear, equivalent",none,test_41,two,0.3,0,0,3700
+"clear, equivalent",none,test_41,two,1.0,0,0,3700
+"clear, equivalent",none,test_41,two,3.0,0,0,3700
+"clear, equivalent",none,test_02,half,0.3,0,0,3700
+"clear, equivalent",none,test_02,half,1.0,0,0,3700
+"clear, equivalent",none,test_02,half,3.0,0,0,3700
+"clear, equivalent",none,test_02,one,0.3,0,0,3700
+"clear, equivalent",none,test_02,one,1.0,0,0,3700
+"clear, equivalent",none,test_02,one,3.0,0,0,3700
+"clear, equivalent",none,test_02,two,0.3,0,0,3700
+"clear, equivalent",none,test_02,two,1.0,0,0,3700
+"clear, equivalent",none,test_02,two,3.0,0,0,3700
+"clear, equivalent",none,test_22,half,0.3,0,0,3700
+"clear, equivalent",none,test_22,half,1.0,0,0,3700
+"clear, equivalent",none,test_22,half,3.0,0,0,3700
+"clear, equivalent",none,test_22,one,0.3,0,0,3700
+"clear, equivalent",none,test_22,one,1.0,0,0,3700
+"clear, equivalent",none,test_22,one,3.0,0,0,3700
+"clear, equivalent",none,test_22,two,0.3,0,0,3700
+"clear, equivalent",none,test_22,two,1.0,0,0,3700
+"clear, equivalent",none,test_22,two,3.0,0,0,3700
+"clear, equivalent",none,test_42,half,0.3,0,0,3700
+"clear, equivalent",none,test_42,half,1.0,0,0,3700
+"clear, equivalent",none,test_42,half,3.0,0,0,3700
+"clear, equivalent",none,test_42,one,0.3,0,0,3700
+"clear, equivalent",none,test_42,one,1.0,0,0,3700
+"clear, equivalent",none,test_42,one,3.0,0,0,3700
+"clear, equivalent",none,test_42,two,0.3,0,0,3700
+"clear, equivalent",none,test_42,two,1.0,0,0,3700
+"clear, equivalent",none,test_42,two,3.0,0,0,3700
+"clear, equivalent",none,test_03,half,0.3,0,0,3700
+"clear, equivalent",none,test_03,half,1.0,0,0,3700
+"clear, equivalent",none,test_03,half,3.0,0,0,3700
+"clear, equivalent",none,test_03,one,0.3,0,0,3700
+"clear, equivalent",none,test_03,one,1.0,0,0,3700
+"clear, equivalent",none,test_03,one,3.0,0,0,3700
+"clear, equivalent",none,test_03,two,0.3,0,0,3700
+"clear, equivalent",none,test_03,two,1.0,0,0,3700
+"clear, equivalent",none,test_03,two,3.0,0,0,3700
+"clear, equivalent",none,test_23,half,0.3,0,0,3700
+"clear, equivalent",none,test_23,half,1.0,0,0,3700
+"clear, equivalent",none,test_23,half,3.0,0,0,3700
+"clear, equivalent",none,test_23,one,0.3,0,0,3700
+"clear, equivalent",none,test_23,one,1.0,0,0,3700
+"clear, equivalent",none,test_23,one,3.0,0,0,3700
+"clear, equivalent",none,test_23,two,0.3,0,0,3700
+"clear, equivalent",none,test_23,two,1.0,0,0,3700
+"clear, equivalent",none,test_23,two,3.0,0,0,3700
+"clear, equivalent",none,test_43,half,0.3,0,0,3700
+"clear, equivalent",none,test_43,half,1.0,0,0,3700
+"clear, equivalent",none,test_43,half,3.0,0,0,3700
+"clear, equivalent",none,test_43,one,0.3,0,0,3700
+"clear, equivalent",none,test_43,one,1.0,0,0,3700
+"clear, equivalent",none,test_43,one,3.0,0,0,3700
+"clear, equivalent",none,test_43,two,0.3,0,0,3700
+"clear, equivalent",none,test_43,two,1.0,0,0,3700
+"clear, equivalent",none,test_43,two,3.0,0,0,3700
+"clear, equivalent",none,test_04,half,0.3,0,0,3700
+"clear, equivalent",none,test_04,half,1.0,0,0,3700
+"clear, equivalent",none,test_04,half,3.0,0,0,3700
+"clear, equivalent",none,test_04,one,0.3,0,0,3700
+"clear, equivalent",none,test_04,one,1.0,0,0,3700
+"clear, equivalent",none,test_04,one,3.0,0,0,3700
+"clear, equivalent",none,test_04,two,0.3,0,0,3700
+"clear, equivalent",none,test_04,two,1.0,0,0,3700
+"clear, equivalent",none,test_04,two,3.0,0,0,3700
+"clear, equivalent",none,test_24,half,0.3,0,0,3700
+"clear, equivalent",none,test_24,half,1.0,0,0,3700
+"clear, equivalent",none,test_24,half,3.0,0,0,3700
+"clear, equivalent",none,test_24,one,0.3,0,0,3700
+"clear, equivalent",none,test_24,one,1.0,0,0,3700
+"clear, equivalent",none,test_24,one,3.0,0,0,3700
+"clear, equivalent",none,test_24,two,0.3,0,0,3700
+"clear, equivalent",none,test_24,two,1.0,0,0,3700
+"clear, equivalent",none,test_24,two,3.0,0,0,3700
+"clear, equivalent",none,test_44,half,0.3,0,0,3700
+"clear, equivalent",none,test_44,half,1.0,0,0,3700
+"clear, equivalent",none,test_44,half,3.0,0,0,3700
+"clear, equivalent",none,test_44,one,0.3,0,0,3700
+"clear, equivalent",none,test_44,one,1.0,0,0,3700
+"clear, equivalent",none,test_44,one,3.0,0,0,3700
+"clear, equivalent",none,test_44,two,0.3,0,0,3700
+"clear, equivalent",none,test_44,two,1.0,0,0,3700
+"clear, equivalent",none,test_44,two,3.0,0,0,3700
+"clear, equivalent",none,test_05,half,0.3,0,0,3700
+"clear, equivalent",none,test_05,half,1.0,0,0,3700
+"clear, equivalent",none,test_05,half,3.0,0,0,3700
+"clear, equivalent",none,test_05,one,0.3,0,0,3700
+"clear, equivalent",none,test_05,one,1.0,0,0,3700
+"clear, equivalent",none,test_05,one,3.0,0,0,3700
+"clear, equivalent",none,test_05,two,0.3,0,0,3700
+"clear, equivalent",none,test_05,two,1.0,0,0,3700
+"clear, equivalent",none,test_05,two,3.0,0,0,3700
+"clear, equivalent",none,test_25,half,0.3,0,0,3700
+"clear, equivalent",none,test_25,half,1.0,0,0,3700
+"clear, equivalent",none,test_25,half,3.0,0,0,3700
+"clear, equivalent",none,test_25,one,0.3,0,0,3700
+"clear, equivalent",none,test_25,one,1.0,0,0,3700
+"clear, equivalent",none,test_25,one,3.0,0,0,3700
+"clear, equivalent",none,test_25,two,0.3,0,0,3700
+"clear, equivalent",none,test_25,two,1.0,0,0,3700
+"clear, equivalent",none,test_25,two,3.0,0,0,3700
+"clear, equivalent",none,test_45,half,0.3,0,0,3700
+"clear, equivalent",none,test_45,half,1.0,0,0,3700
+"clear, equivalent",none,test_45,half,3.0,0,0,3700
+"clear, equivalent",none,test_45,one,0.3,0,0,3700
+"clear, equivalent",none,test_45,one,1.0,0,0,3700
+"clear, equivalent",none,test_45,one,3.0,0,0,3700
+"clear, equivalent",none,test_45,two,0.3,0,0,3700
+"clear, equivalent",none,test_45,two,1.0,0,0,3700
+"clear, equivalent",none,test_45,two,3.0,0,0,3700
+"clear, equivalent",none,test_06,half,0.3,0,0,3700
+"clear, equivalent",none,test_06,half,1.0,0,0,3700
+"clear, equivalent",none,test_06,half,3.0,0,0,3700
+"clear, equivalent",none,test_06,one,0.3,0,0,3700
+"clear, equivalent",none,test_06,one,1.0,0,0,3700
+"clear, equivalent",none,test_06,one,3.0,0,0,3700
+"clear, equivalent",none,test_06,two,0.3,0,0,3700
+"clear, equivalent",none,test_06,two,1.0,0,0,3700
+"clear, equivalent",none,test_06,two,3.0,0,0,3700
+"clear, equivalent",none,test_26,half,0.3,0,0,3700
+"clear, equivalent",none,test_26,half,1.0,0,0,3700
+"clear, equivalent",none,test_26,half,3.0,0,0,3700
+"clear, equivalent",none,test_26,one,0.3,0,0,3700
+"clear, equivalent",none,test_26,one,1.0,0,0,3700
+"clear, equivalent",none,test_26,one,3.0,0,0,3700
+"clear, equivalent",none,test_26,two,0.3,0,0,3700
+"clear, equivalent",none,test_26,two,1.0,0,0,3700
+"clear, equivalent",none,test_26,two,3.0,0,0,3700
+"mixed, both_constant",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_00,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_00,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_00,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_40,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_40,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_40,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_40,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_01,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_41,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_41,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_41,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_02,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_02,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_02,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_02,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_22,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,half,0.3,3640,60,3700
+"mixed, both_constant",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_23,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_43,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_43,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_43,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_43,one,0.3,3540,60,3700
+"mixed, both_constant",y follows x,test_43,one,1.0,3540,0,3700
+"mixed, both_constant",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_43,two,0.3,3540,0,3700
+"mixed, both_constant",y follows x,test_43,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_43,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_24,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_44,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_44,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_45,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,one,0.3,3560,0,3700
+"mixed, both_constant",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, both_constant",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, both_constant",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_40,half,0.3,3440,0,3700
+"mixed, both_fast_change",y follows x,test_40,half,1.0,3530,0,3700
+"mixed, both_fast_change",y follows x,test_40,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_40,one,0.3,3530,0,3700
+"mixed, both_fast_change",y follows x,test_40,one,1.0,3530,0,3700
+"mixed, both_fast_change",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_40,two,0.3,3630,0,3700
+"mixed, both_fast_change",y follows x,test_40,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_40,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_41,two,0.3,3540,0,3700
+"mixed, both_fast_change",y follows x,test_41,two,1.0,3540,0,3700
+"mixed, both_fast_change",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_02,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_22,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_43,half,0.3,3520,0,3700
+"mixed, both_fast_change",y follows x,test_43,half,1.0,3630,0,3700
+"mixed, both_fast_change",y follows x,test_43,half,3.0,3630,0,3700
+"mixed, both_fast_change",y follows x,test_43,one,0.3,3610,0,3700
+"mixed, both_fast_change",y follows x,test_43,one,1.0,3570,0,3700
+"mixed, both_fast_change",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_43,two,0.3,3570,0,3700
+"mixed, both_fast_change",y follows x,test_43,two,1.0,3570,0,3700
+"mixed, both_fast_change",y follows x,test_43,two,3.0,3610,0,3700
+"mixed, both_fast_change",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_44,half,0.3,3580,0,3700
+"mixed, both_fast_change",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_44,one,0.3,3460,0,3700
+"mixed, both_fast_change",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_44,two,0.3,3500,0,3700
+"mixed, both_fast_change",y follows x,test_44,two,1.0,3520,0,3700
+"mixed, both_fast_change",y follows x,test_44,two,3.0,3520,0,3700
+"mixed, both_fast_change",y follows x,test_05,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, both_fast_change",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_40,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,half,0.3,3640,60,3700
+"mixed, scale_offset",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,one,0.3,3660,40,3700
+"mixed, scale_offset",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_02,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_22,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,half,0.3,3680,20,3700
+"mixed, scale_offset",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_43,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,half,0.3,3680,20,3700
+"mixed, scale_offset",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_44,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,half,0.3,3680,20,3700
+"mixed, scale_offset",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,one,0.3,3680,20,3700
+"mixed, scale_offset",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, scale_offset",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_00,half,1.0,3540,160,3700
+"mixed, drift_level",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_00,one,0.3,3660,40,3700
+"mixed, drift_level",y follows x,test_00,one,1.0,3520,180,3700
+"mixed, drift_level",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_40,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_40,half,1.0,3280,260,3700
+"mixed, drift_level",y follows x,test_40,half,3.0,3480,0,3700
+"mixed, drift_level",y follows x,test_40,one,0.3,3520,40,3700
+"mixed, drift_level",y follows x,test_40,one,1.0,3360,200,3700
+"mixed, drift_level",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_40,two,0.3,3480,60,3700
+"mixed, drift_level",y follows x,test_40,two,1.0,3360,180,3700
+"mixed, drift_level",y follows x,test_40,two,3.0,3520,180,3700
+"mixed, drift_level",y follows x,test_01,half,0.3,3660,40,3700
+"mixed, drift_level",y follows x,test_01,half,1.0,3640,60,3700
+"mixed, drift_level",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_41,half,0.3,3260,0,3700
+"mixed, drift_level",y follows x,test_41,half,1.0,3620,80,3700
+"mixed, drift_level",y follows x,test_41,half,3.0,3620,80,3700
+"mixed, drift_level",y follows x,test_41,one,0.3,3520,0,3700
+"mixed, drift_level",y follows x,test_41,one,1.0,3620,80,3700
+"mixed, drift_level",y follows x,test_41,one,3.0,3620,80,3700
+"mixed, drift_level",y follows x,test_41,two,0.3,3560,0,3700
+"mixed, drift_level",y follows x,test_41,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_02,half,1.0,3580,120,3700
+"mixed, drift_level",y follows x,test_02,half,3.0,3640,60,3700
+"mixed, drift_level",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_02,one,1.0,3560,140,3700
+"mixed, drift_level",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_02,two,0.3,3580,120,3700
+"mixed, drift_level",y follows x,test_02,two,1.0,3540,160,3700
+"mixed, drift_level",y follows x,test_02,two,3.0,3640,60,3700
+"mixed, drift_level",y follows x,test_22,half,0.3,3620,80,3700
+"mixed, drift_level",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_22,two,3.0,3640,60,3700
+"mixed, drift_level",y follows x,test_42,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_42,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_42,two,0.3,3640,0,3700
+"mixed, drift_level",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_23,half,0.3,3520,0,3700
+"mixed, drift_level",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_23,half,3.0,3620,80,3700
+"mixed, drift_level",y follows x,test_23,one,0.3,3620,80,3700
+"mixed, drift_level",y follows x,test_23,one,1.0,3580,120,3700
+"mixed, drift_level",y follows x,test_23,one,3.0,3560,140,3700
+"mixed, drift_level",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_43,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,one,0.3,3630,0,3700
+"mixed, drift_level",y follows x,test_43,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_43,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_43,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_24,half,0.3,3660,40,3700
+"mixed, drift_level",y follows x,test_24,half,1.0,3520,180,3700
+"mixed, drift_level",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_24,one,0.3,3560,140,3700
+"mixed, drift_level",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,half,0.3,3540,0,3700
+"mixed, drift_level",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,one,0.3,3520,0,3700
+"mixed, drift_level",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_44,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_44,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_05,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_05,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_05,one,3.0,3640,60,3700
+"mixed, drift_level",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_45,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,one,0.3,3680,20,3700
+"mixed, drift_level",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, drift_level",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, drift_level",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_00,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_00,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_40,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_40,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,two,0.3,3540,0,3700
+"mixed, mirrored",y follows x,test_40,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_40,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_01,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_41,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_41,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_41,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_02,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_02,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_02,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_02,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_22,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,one,0.3,3560,0,3700
+"mixed, mirrored",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_23,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_43,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_43,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_43,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_43,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_24,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,half,0.3,3430,0,3700
+"mixed, mirrored",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_44,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_44,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_45,half,0.3,3540,0,3700
+"mixed, mirrored",y follows x,test_45,half,1.0,3540,0,3700
+"mixed, mirrored",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_45,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, mirrored",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, mirrored",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_00,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_00,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_00,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_00,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_20,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_20,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_20,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_20,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_40,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_40,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_40,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_40,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_01,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_01,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_01,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_01,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_21,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_21,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_21,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_21,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_41,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_41,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_41,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_41,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_02,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_02,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_02,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_02,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_22,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_22,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_22,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_22,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_42,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_42,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_42,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_42,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_03,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_03,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_03,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_03,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_23,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_23,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_23,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_23,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_43,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_43,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_43,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_43,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_04,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_04,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_04,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_04,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_24,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_24,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_24,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_24,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_44,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_44,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_44,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_44,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_05,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_05,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_05,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_05,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_25,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_25,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_25,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_25,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_45,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_45,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_45,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_45,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_06,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_06,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_06,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_06,two,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,half,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_26,half,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,half,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,one,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_26,one,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,one,3.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,two,0.3,3700,0,3700
+"mixed, position_only",y follows x,test_26,two,1.0,3700,0,3700
+"mixed, position_only",y follows x,test_26,two,3.0,3700,0,3700
+"mixed, unrelated",none,test_00,half,0.3,0,0,3700
+"mixed, unrelated",none,test_00,half,1.0,0,0,3700
+"mixed, unrelated",none,test_00,half,3.0,0,0,3700
+"mixed, unrelated",none,test_00,one,0.3,0,0,3700
+"mixed, unrelated",none,test_00,one,1.0,0,0,3700
+"mixed, unrelated",none,test_00,one,3.0,0,0,3700
+"mixed, unrelated",none,test_00,two,0.3,0,0,3700
+"mixed, unrelated",none,test_00,two,1.0,0,0,3700
+"mixed, unrelated",none,test_00,two,3.0,0,0,3700
+"mixed, unrelated",none,test_20,half,0.3,0,0,3700
+"mixed, unrelated",none,test_20,half,1.0,0,0,3700
+"mixed, unrelated",none,test_20,half,3.0,0,0,3700
+"mixed, unrelated",none,test_20,one,0.3,0,0,3700
+"mixed, unrelated",none,test_20,one,1.0,0,0,3700
+"mixed, unrelated",none,test_20,one,3.0,0,0,3700
+"mixed, unrelated",none,test_20,two,0.3,0,0,3700
+"mixed, unrelated",none,test_20,two,1.0,0,0,3700
+"mixed, unrelated",none,test_20,two,3.0,0,0,3700
+"mixed, unrelated",none,test_40,half,0.3,0,0,3700
+"mixed, unrelated",none,test_40,half,1.0,0,0,3700
+"mixed, unrelated",none,test_40,half,3.0,0,0,3700
+"mixed, unrelated",none,test_40,one,0.3,0,0,3700
+"mixed, unrelated",none,test_40,one,1.0,0,0,3700
+"mixed, unrelated",none,test_40,one,3.0,0,0,3700
+"mixed, unrelated",none,test_40,two,0.3,0,0,3700
+"mixed, unrelated",none,test_40,two,1.0,0,0,3700
+"mixed, unrelated",none,test_40,two,3.0,0,0,3700
+"mixed, unrelated",none,test_01,half,0.3,0,0,3700
+"mixed, unrelated",none,test_01,half,1.0,0,0,3700
+"mixed, unrelated",none,test_01,half,3.0,0,0,3700
+"mixed, unrelated",none,test_01,one,0.3,0,0,3700
+"mixed, unrelated",none,test_01,one,1.0,0,0,3700
+"mixed, unrelated",none,test_01,one,3.0,1830,790,3700
+"mixed, unrelated",none,test_01,two,0.3,0,0,3700
+"mixed, unrelated",none,test_01,two,1.0,0,0,3700
+"mixed, unrelated",none,test_01,two,3.0,0,0,3700
+"mixed, unrelated",none,test_21,half,0.3,0,0,3700
+"mixed, unrelated",none,test_21,half,1.0,0,0,3700
+"mixed, unrelated",none,test_21,half,3.0,0,0,3700
+"mixed, unrelated",none,test_21,one,0.3,0,0,3700
+"mixed, unrelated",none,test_21,one,1.0,0,0,3700
+"mixed, unrelated",none,test_21,one,3.0,0,0,3700
+"mixed, unrelated",none,test_21,two,0.3,0,0,3700
+"mixed, unrelated",none,test_21,two,1.0,0,0,3700
+"mixed, unrelated",none,test_21,two,3.0,0,0,3700
+"mixed, unrelated",none,test_41,half,0.3,0,0,3700
+"mixed, unrelated",none,test_41,half,1.0,0,0,3700
+"mixed, unrelated",none,test_41,half,3.0,0,0,3700
+"mixed, unrelated",none,test_41,one,0.3,0,0,3700
+"mixed, unrelated",none,test_41,one,1.0,0,0,3700
+"mixed, unrelated",none,test_41,one,3.0,0,0,3700
+"mixed, unrelated",none,test_41,two,0.3,0,0,3700
+"mixed, unrelated",none,test_41,two,1.0,0,0,3700
+"mixed, unrelated",none,test_41,two,3.0,0,0,3700
+"mixed, unrelated",none,test_02,half,0.3,0,0,3700
+"mixed, unrelated",none,test_02,half,1.0,0,0,3700
+"mixed, unrelated",none,test_02,half,3.0,0,0,3700
+"mixed, unrelated",none,test_02,one,0.3,0,0,3700
+"mixed, unrelated",none,test_02,one,1.0,0,0,3700
+"mixed, unrelated",none,test_02,one,3.0,0,0,3700
+"mixed, unrelated",none,test_02,two,0.3,0,0,3700
+"mixed, unrelated",none,test_02,two,1.0,0,0,3700
+"mixed, unrelated",none,test_02,two,3.0,0,0,3700
+"mixed, unrelated",none,test_22,half,0.3,410,910,3700
+"mixed, unrelated",none,test_22,half,1.0,0,0,3700
+"mixed, unrelated",none,test_22,half,3.0,0,0,3700
+"mixed, unrelated",none,test_22,one,0.3,0,0,3700
+"mixed, unrelated",none,test_22,one,1.0,1010,1170,3700
+"mixed, unrelated",none,test_22,one,3.0,0,0,3700
+"mixed, unrelated",none,test_22,two,0.3,0,0,3700
+"mixed, unrelated",none,test_22,two,1.0,0,0,3700
+"mixed, unrelated",none,test_22,two,3.0,0,0,3700
+"mixed, unrelated",none,test_42,half,0.3,0,0,3700
+"mixed, unrelated",none,test_42,half,1.0,0,0,3700
+"mixed, unrelated",none,test_42,half,3.0,0,0,3700
+"mixed, unrelated",none,test_42,one,0.3,0,0,3700
+"mixed, unrelated",none,test_42,one,1.0,0,0,3700
+"mixed, unrelated",none,test_42,one,3.0,0,0,3700
+"mixed, unrelated",none,test_42,two,0.3,0,0,3700
+"mixed, unrelated",none,test_42,two,1.0,0,0,3700
+"mixed, unrelated",none,test_42,two,3.0,0,0,3700
+"mixed, unrelated",none,test_03,half,0.3,0,0,3700
+"mixed, unrelated",none,test_03,half,1.0,0,0,3700
+"mixed, unrelated",none,test_03,half,3.0,0,0,3700
+"mixed, unrelated",none,test_03,one,0.3,0,0,3700
+"mixed, unrelated",none,test_03,one,1.0,0,0,3700
+"mixed, unrelated",none,test_03,one,3.0,0,0,3700
+"mixed, unrelated",none,test_03,two,0.3,0,0,3700
+"mixed, unrelated",none,test_03,two,1.0,0,0,3700
+"mixed, unrelated",none,test_03,two,3.0,0,0,3700
+"mixed, unrelated",none,test_23,half,0.3,1080,810,3700
+"mixed, unrelated",none,test_23,half,1.0,0,0,3700
+"mixed, unrelated",none,test_23,half,3.0,1480,1670,3700
+"mixed, unrelated",none,test_23,one,0.3,1200,910,3700
+"mixed, unrelated",none,test_23,one,1.0,1520,890,3700
+"mixed, unrelated",none,test_23,one,3.0,0,0,3700
+"mixed, unrelated",none,test_23,two,0.3,1440,1190,3700
+"mixed, unrelated",none,test_23,two,1.0,0,0,3700
+"mixed, unrelated",none,test_23,two,3.0,0,0,3700
+"mixed, unrelated",none,test_43,half,0.3,860,870,3700
+"mixed, unrelated",none,test_43,half,1.0,0,0,3700
+"mixed, unrelated",none,test_43,half,3.0,1400,1230,3700
+"mixed, unrelated",none,test_43,one,0.3,0,0,3700
+"mixed, unrelated",none,test_43,one,1.0,0,0,3700
+"mixed, unrelated",none,test_43,one,3.0,0,0,3700
+"mixed, unrelated",none,test_43,two,0.3,0,0,3700
+"mixed, unrelated",none,test_43,two,1.0,0,0,3700
+"mixed, unrelated",none,test_43,two,3.0,0,0,3700
+"mixed, unrelated",none,test_04,half,0.3,0,0,3700
+"mixed, unrelated",none,test_04,half,1.0,0,0,3700
+"mixed, unrelated",none,test_04,half,3.0,0,0,3700
+"mixed, unrelated",none,test_04,one,0.3,0,0,3700
+"mixed, unrelated",none,test_04,one,1.0,0,0,3700
+"mixed, unrelated",none,test_04,one,3.0,0,0,3700
+"mixed, unrelated",none,test_04,two,0.3,0,0,3700
+"mixed, unrelated",none,test_04,two,1.0,0,0,3700
+"mixed, unrelated",none,test_04,two,3.0,0,0,3700
+"mixed, unrelated",none,test_24,half,0.3,0,0,3700
+"mixed, unrelated",none,test_24,half,1.0,0,0,3700
+"mixed, unrelated",none,test_24,half,3.0,0,0,3700
+"mixed, unrelated",none,test_24,one,0.3,0,0,3700
+"mixed, unrelated",none,test_24,one,1.0,0,0,3700
+"mixed, unrelated",none,test_24,one,3.0,0,0,3700
+"mixed, unrelated",none,test_24,two,0.3,0,0,3700
+"mixed, unrelated",none,test_24,two,1.0,0,0,3700
+"mixed, unrelated",none,test_24,two,3.0,540,1910,3700
+"mixed, unrelated",none,test_44,half,0.3,0,0,3700
+"mixed, unrelated",none,test_44,half,1.0,0,0,3700
+"mixed, unrelated",none,test_44,half,3.0,0,0,3700
+"mixed, unrelated",none,test_44,one,0.3,820,1100,3700
+"mixed, unrelated",none,test_44,one,1.0,1120,1050,3700
+"mixed, unrelated",none,test_44,one,3.0,0,0,3700
+"mixed, unrelated",none,test_44,two,0.3,850,1230,3700
+"mixed, unrelated",none,test_44,two,1.0,850,1220,3700
+"mixed, unrelated",none,test_44,two,3.0,1170,1600,3700
+"mixed, unrelated",none,test_05,half,0.3,0,0,3700
+"mixed, unrelated",none,test_05,half,1.0,0,0,3700
+"mixed, unrelated",none,test_05,half,3.0,0,0,3700
+"mixed, unrelated",none,test_05,one,0.3,0,0,3700
+"mixed, unrelated",none,test_05,one,1.0,0,0,3700
+"mixed, unrelated",none,test_05,one,3.0,0,0,3700
+"mixed, unrelated",none,test_05,two,0.3,0,0,3700
+"mixed, unrelated",none,test_05,two,1.0,0,0,3700
+"mixed, unrelated",none,test_05,two,3.0,0,0,3700
+"mixed, unrelated",none,test_25,half,0.3,0,0,3700
+"mixed, unrelated",none,test_25,half,1.0,0,0,3700
+"mixed, unrelated",none,test_25,half,3.0,0,0,3700
+"mixed, unrelated",none,test_25,one,0.3,0,0,3700
+"mixed, unrelated",none,test_25,one,1.0,0,0,3700
+"mixed, unrelated",none,test_25,one,3.0,0,0,3700
+"mixed, unrelated",none,test_25,two,0.3,0,0,3700
+"mixed, unrelated",none,test_25,two,1.0,0,0,3700
+"mixed, unrelated",none,test_25,two,3.0,0,0,3700
+"mixed, unrelated",none,test_45,half,0.3,0,0,3700
+"mixed, unrelated",none,test_45,half,1.0,0,0,3700
+"mixed, unrelated",none,test_45,half,3.0,0,0,3700
+"mixed, unrelated",none,test_45,one,0.3,410,1450,3700
+"mixed, unrelated",none,test_45,one,1.0,0,0,3700
+"mixed, unrelated",none,test_45,one,3.0,690,1810,3700
+"mixed, unrelated",none,test_45,two,0.3,0,0,3700
+"mixed, unrelated",none,test_45,two,1.0,970,1180,3700
+"mixed, unrelated",none,test_45,two,3.0,1370,900,3700
+"mixed, unrelated",none,test_06,half,0.3,0,0,3700
+"mixed, unrelated",none,test_06,half,1.0,0,0,3700
+"mixed, unrelated",none,test_06,half,3.0,0,0,3700
+"mixed, unrelated",none,test_06,one,0.3,0,0,3700
+"mixed, unrelated",none,test_06,one,1.0,0,0,3700
+"mixed, unrelated",none,test_06,one,3.0,0,0,3700
+"mixed, unrelated",none,test_06,two,0.3,0,0,3700
+"mixed, unrelated",none,test_06,two,1.0,0,0,3700
+"mixed, unrelated",none,test_06,two,3.0,0,0,3700
+"mixed, unrelated",none,test_26,half,0.3,0,0,3700
+"mixed, unrelated",none,test_26,half,1.0,0,0,3700
+"mixed, unrelated",none,test_26,half,3.0,0,0,3700
+"mixed, unrelated",none,test_26,one,0.3,0,0,3700
+"mixed, unrelated",none,test_26,one,1.0,0,0,3700
+"mixed, unrelated",none,test_26,one,3.0,0,0,3700
+"mixed, unrelated",none,test_26,two,0.3,0,0,3700
+"mixed, unrelated",none,test_26,two,1.0,0,0,3700
+"mixed, unrelated",none,test_26,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_00,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_00,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_00,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_00,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_00,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_00,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_00,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_00,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_00,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_20,half,0.3,60,80,3700
+"mixed, zero_delay",none,test_20,half,1.0,320,0,3700
+"mixed, zero_delay",none,test_20,half,3.0,320,0,3700
+"mixed, zero_delay",none,test_20,one,0.3,200,100,3700
+"mixed, zero_delay",none,test_20,one,1.0,300,0,3700
+"mixed, zero_delay",none,test_20,one,3.0,320,0,3700
+"mixed, zero_delay",none,test_20,two,0.3,140,40,3700
+"mixed, zero_delay",none,test_20,two,1.0,220,100,3700
+"mixed, zero_delay",none,test_20,two,3.0,280,0,3700
+"mixed, zero_delay",none,test_40,half,0.3,590,340,3700
+"mixed, zero_delay",none,test_40,half,1.0,550,420,3700
+"mixed, zero_delay",none,test_40,half,3.0,500,440,3700
+"mixed, zero_delay",none,test_40,one,0.3,640,360,3700
+"mixed, zero_delay",none,test_40,one,1.0,480,400,3700
+"mixed, zero_delay",none,test_40,one,3.0,350,400,3700
+"mixed, zero_delay",none,test_40,two,0.3,320,340,3700
+"mixed, zero_delay",none,test_40,two,1.0,480,320,3700
+"mixed, zero_delay",none,test_40,two,3.0,460,460,3700
+"mixed, zero_delay",none,test_01,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_01,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_01,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_01,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_01,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_01,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_01,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_01,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_01,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_21,half,0.3,180,120,3700
+"mixed, zero_delay",none,test_21,half,1.0,0,120,3700
+"mixed, zero_delay",none,test_21,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_21,one,0.3,0,80,3700
+"mixed, zero_delay",none,test_21,one,1.0,80,160,3700
+"mixed, zero_delay",none,test_21,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_21,two,0.3,60,60,3700
+"mixed, zero_delay",none,test_21,two,1.0,60,0,3700
+"mixed, zero_delay",none,test_21,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_41,half,0.3,20,700,3700
+"mixed, zero_delay",none,test_41,half,1.0,200,580,3700
+"mixed, zero_delay",none,test_41,half,3.0,120,840,3700
+"mixed, zero_delay",none,test_41,one,0.3,60,680,3700
+"mixed, zero_delay",none,test_41,one,1.0,0,680,3700
+"mixed, zero_delay",none,test_41,one,3.0,60,900,3700
+"mixed, zero_delay",none,test_41,two,0.3,40,1080,3700
+"mixed, zero_delay",none,test_41,two,1.0,80,840,3700
+"mixed, zero_delay",none,test_41,two,3.0,20,540,3700
+"mixed, zero_delay",none,test_02,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_02,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_02,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_02,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_02,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_02,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_02,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_02,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_02,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_22,half,0.3,80,20,3700
+"mixed, zero_delay",none,test_22,half,1.0,0,120,3700
+"mixed, zero_delay",none,test_22,half,3.0,0,120,3700
+"mixed, zero_delay",none,test_22,one,0.3,20,220,3700
+"mixed, zero_delay",none,test_22,one,1.0,140,80,3700
+"mixed, zero_delay",none,test_22,one,3.0,0,120,3700
+"mixed, zero_delay",none,test_22,two,0.3,0,40,3700
+"mixed, zero_delay",none,test_22,two,1.0,100,0,3700
+"mixed, zero_delay",none,test_22,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_42,half,0.3,500,610,3700
+"mixed, zero_delay",none,test_42,half,1.0,440,600,3700
+"mixed, zero_delay",none,test_42,half,3.0,220,610,3700
+"mixed, zero_delay",none,test_42,one,0.3,300,470,3700
+"mixed, zero_delay",none,test_42,one,1.0,440,270,3700
+"mixed, zero_delay",none,test_42,one,3.0,260,340,3700
+"mixed, zero_delay",none,test_42,two,0.3,400,270,3700
+"mixed, zero_delay",none,test_42,two,1.0,420,250,3700
+"mixed, zero_delay",none,test_42,two,3.0,140,440,3700
+"mixed, zero_delay",none,test_03,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_03,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_03,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_03,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_03,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_03,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_03,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_03,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_03,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_23,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_23,half,1.0,40,200,3700
+"mixed, zero_delay",none,test_23,half,3.0,0,160,3700
+"mixed, zero_delay",none,test_23,one,0.3,20,80,3700
+"mixed, zero_delay",none,test_23,one,1.0,20,160,3700
+"mixed, zero_delay",none,test_23,one,3.0,0,160,3700
+"mixed, zero_delay",none,test_23,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_23,two,1.0,40,140,3700
+"mixed, zero_delay",none,test_23,two,3.0,0,140,3700
+"mixed, zero_delay",none,test_43,half,0.3,140,660,3700
+"mixed, zero_delay",none,test_43,half,1.0,220,660,3700
+"mixed, zero_delay",none,test_43,half,3.0,380,150,3700
+"mixed, zero_delay",none,test_43,one,0.3,40,220,3700
+"mixed, zero_delay",none,test_43,one,1.0,180,260,3700
+"mixed, zero_delay",none,test_43,one,3.0,560,290,3700
+"mixed, zero_delay",none,test_43,two,0.3,180,40,3700
+"mixed, zero_delay",none,test_43,two,1.0,300,40,3700
+"mixed, zero_delay",none,test_43,two,3.0,620,230,3700
+"mixed, zero_delay",none,test_04,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_04,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_04,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_04,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_04,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_04,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_04,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_04,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_04,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_24,half,0.3,0,100,3700
+"mixed, zero_delay",none,test_24,half,1.0,0,200,3700
+"mixed, zero_delay",none,test_24,half,3.0,0,120,3700
+"mixed, zero_delay",none,test_24,one,0.3,40,40,3700
+"mixed, zero_delay",none,test_24,one,1.0,0,120,3700
+"mixed, zero_delay",none,test_24,one,3.0,0,120,3700
+"mixed, zero_delay",none,test_24,two,0.3,0,20,3700
+"mixed, zero_delay",none,test_24,two,1.0,0,120,3700
+"mixed, zero_delay",none,test_24,two,3.0,0,120,3700
+"mixed, zero_delay",none,test_44,half,0.3,140,1280,3700
+"mixed, zero_delay",none,test_44,half,1.0,120,1530,3700
+"mixed, zero_delay",none,test_44,half,3.0,320,940,3700
+"mixed, zero_delay",none,test_44,one,0.3,120,530,3700
+"mixed, zero_delay",none,test_44,one,1.0,160,1130,3700
+"mixed, zero_delay",none,test_44,one,3.0,260,1050,3700
+"mixed, zero_delay",none,test_44,two,0.3,60,730,3700
+"mixed, zero_delay",none,test_44,two,1.0,100,1070,3700
+"mixed, zero_delay",none,test_44,two,3.0,300,1110,3700
+"mixed, zero_delay",none,test_05,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_05,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_05,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_05,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_05,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_05,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_05,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_05,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_05,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_25,half,0.3,120,80,3700
+"mixed, zero_delay",none,test_25,half,1.0,40,0,3700
+"mixed, zero_delay",none,test_25,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_25,one,0.3,40,0,3700
+"mixed, zero_delay",none,test_25,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_25,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_25,two,0.3,40,0,3700
+"mixed, zero_delay",none,test_25,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_25,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_45,half,0.3,380,440,3700
+"mixed, zero_delay",none,test_45,half,1.0,520,220,3700
+"mixed, zero_delay",none,test_45,half,3.0,360,560,3700
+"mixed, zero_delay",none,test_45,one,0.3,340,240,3700
+"mixed, zero_delay",none,test_45,one,1.0,280,380,3700
+"mixed, zero_delay",none,test_45,one,3.0,180,540,3700
+"mixed, zero_delay",none,test_45,two,0.3,140,120,3700
+"mixed, zero_delay",none,test_45,two,1.0,140,440,3700
+"mixed, zero_delay",none,test_45,two,3.0,220,420,3700
+"mixed, zero_delay",none,test_06,half,0.3,0,0,3700
+"mixed, zero_delay",none,test_06,half,1.0,0,0,3700
+"mixed, zero_delay",none,test_06,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_06,one,0.3,0,0,3700
+"mixed, zero_delay",none,test_06,one,1.0,0,0,3700
+"mixed, zero_delay",none,test_06,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_06,two,0.3,0,0,3700
+"mixed, zero_delay",none,test_06,two,1.0,0,0,3700
+"mixed, zero_delay",none,test_06,two,3.0,0,0,3700
+"mixed, zero_delay",none,test_26,half,0.3,220,20,3700
+"mixed, zero_delay",none,test_26,half,1.0,140,220,3700
+"mixed, zero_delay",none,test_26,half,3.0,0,0,3700
+"mixed, zero_delay",none,test_26,one,0.3,140,40,3700
+"mixed, zero_delay",none,test_26,one,1.0,0,40,3700
+"mixed, zero_delay",none,test_26,one,3.0,0,0,3700
+"mixed, zero_delay",none,test_26,two,0.3,60,20,3700
+"mixed, zero_delay",none,test_26,two,1.0,60,20,3700
+"mixed, zero_delay",none,test_26,two,3.0,60,0,3700

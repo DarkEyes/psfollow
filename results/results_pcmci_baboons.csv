@@ -1,0 +1,3 @@
+known_answer,pairs,pcmci_right,pcmci_wrong,pcmciplus_right,pcmciplus_wrong
+"others follow ID 3, steps 1-100",15,4,1,1,0
+"others follow ID 1, steps 200-300",15,2,0,1,0

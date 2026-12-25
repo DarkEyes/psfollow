@@ -1,0 +1,11 @@
+# Versions that produced the results in results/. Install with: pip install -r requirements.txt
+# numpy is fixed so that generate_simulation.py writes the same random numbers. The checksums in
+# code/simulation_checksums.csv tell whether the generated files are the same.
+numpy==2.5.3
+scipy==1.18.1
+tigramite==5.2.10.1
+pandas==3.0.5
+# Not in this file:
+#   Moirai (run_moirai.py, run_moirai_real.py): torch and uni2ts. See PS_Follow_Moirai_Colab.ipynb for the install on Colab.
+#   VLTE (run_vlte.py): R with the package VLTimeCausality.
+#   A C compiler that answers to the command cc (for ffr.c and tops.c).

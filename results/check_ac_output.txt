@@ -1,0 +1,6 @@
+== Check 1. C code against the direct version: 60 pairs, paths that differ 0, largest difference of the score 8.9e-16
+== Check 2. The paper's synthetic pairs, mean of 100 series: forecast error (AC, DTW, actual path) | mean absolute error of the lag in steps (AC, DTW) | windows chosen
+   STS-1  0.720, 0.738, 0.695 | 0.66, 1.58 | k = 5: 60, k = 12: 33, k = 25: 7
+   STS-2  0.819, 0.828, 0.782 | 0.80, 1.28 | k = 5: 87, k = 12: 13
+   STS-3  0.438, 0.480, 0.411 | 0.27, 0.89 | k = 5: 74, k = 12: 19, k = 25: 7
+   STS-4  0.493, 0.522, 0.429 | 0.67, 1.21 | k = 5: 81, k = 12: 19

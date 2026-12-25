@@ -1,0 +1,19 @@
+== Offset sweep on a straight path, 60 pairs per offset, true lag 10 at speed 1 (the boundary of Theorem 2.1 is the offset 10)
+   offset | lag predicted by Equation (4) | median lag of the position search (lowest to highest pair) | PS-Follow, share of time steps: right / zero lag / reversed / none | PS-Follow calls right, reversed | position passes, shape passes (of 60) | DTW relation, time steps right / reversed | cross correlation, time steps right / reversed
+    -10.0 |   20.0 |   20.0 (20.0 to 20.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 5 | 1.00 / 0.00 | 0.49 / 0.49
+     -5.0 |   15.0 |   15.0 (15.0 to 15.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 4 | 1.00 / 0.00 | 0.49 / 0.49
+      0.0 |   10.0 |   10.0 (10.0 to 10.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 4 | 1.00 / 0.00 | 0.49 / 0.49
+      2.5 |    7.5 |    7.0 (7.0 to 8.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 6 | 1.00 / 0.00 | 0.49 / 0.49
+      5.0 |    5.0 |    5.0 (5.0 to 5.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 5 | 1.00 / 0.00 | 0.49 / 0.49
+      7.5 |    2.5 |    2.0 (2.0 to 3.0) | 1.00 / 0.00 / 0.00 / 0.00 | 60, 0 | 60, 5 | 1.00 / 0.00 | 0.49 / 0.49
+      9.0 |    1.0 |    1.0 (1.0 to 1.0) | 0.99 / 0.01 / 0.00 / 0.00 | 60, 0 | 60, 3 | 0.52 / 0.00 | 0.49 / 0.49
+     10.0 |    0.0 |    0.0 (0.0 to 0.0) | 0.02 / 0.97 / 0.01 / 0.00 | 0, 0 | 60, 5 | 0.01 / 0.01 | 0.49 / 0.49
+     11.0 |   -1.0 |   -1.0 (-1.0 to -1.0) | 0.00 / 0.01 / 0.99 / 0.00 | 0, 60 | 60, 4 | 0.00 / 0.51 | 0.49 / 0.49
+     12.5 |   -2.5 |   -3.0 (-3.0 to -2.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 5 | 0.00 / 1.00 | 0.49 / 0.49
+     15.0 |   -5.0 |   -5.0 (-5.0 to -5.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 3 | 0.00 / 1.00 | 0.49 / 0.49
+     17.5 |   -7.5 |   -8.0 (-8.0 to -7.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 6 | 0.00 / 1.00 | 0.49 / 0.49
+     20.0 |  -10.0 |  -10.0 (-10.0 to -10.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 6 | 0.00 / 1.00 | 0.49 / 0.49
+     25.0 |  -15.0 |  -15.0 (-15.0 to -15.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 4 | 0.00 / 1.00 | 0.49 / 0.49
+     30.0 |  -20.0 |  -20.0 (-20.0 to -20.0) | 0.00 / 0.00 / 1.00 / 0.00 | 0, 60 | 60, 6 | 0.00 / 1.00 | 0.49 / 0.49
+   largest difference between the median lag and the prediction over the offsets: 0.50 steps
+   share of time steps reported as position, lowest over the offsets: 1.00 (with the time steps with no report); as shape, highest: 0.00

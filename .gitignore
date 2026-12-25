@@ -1,0 +1,17 @@
+# compiled C libraries (built on the first run)
+*.so
+*.dylib
+*.dll
+__pycache__/
+build/
+dist/
+*.egg-info/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# the simulated pairs are generated (see data/README.md)
+data/simulation/
+
+# model weights of the Moirai baseline
+models/

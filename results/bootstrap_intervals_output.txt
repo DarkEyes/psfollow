@@ -1,0 +1,33 @@
+== Simulation, 840 pairs, over time steps
+   PS-Follow                   F1 0.99  [0.98, 0.99]
+   DTW relation                F1 0.65  [0.64, 0.65]
+   cross correlation           F1 0.68  [0.67, 0.68]
+   TOPS                        F1 0.64  [0.64, 0.65]
+   PS-Follow minus DTW relation    +0.34  [+0.33, +0.34]  share of resamples above 0: 1.000
+   PS-Follow minus cross correlation +0.31  [+0.31, +0.32]  share of resamples above 0: 1.000
+   PS-Follow minus TOPS            +0.34  [+0.34, +0.35]  share of resamples above 0: 1.000
+== Simulation, 840 pairs, calls over pairs
+   PS-Follow                   F1 1.00  [1.00, 1.00]
+   DTW relation                F1 0.62  [0.62, 0.62]
+   cross correlation           F1 0.68  [0.67, 0.69]
+   TOPS                        F1 0.68  [0.67, 0.68]
+   PCMCI+                      F1 0.89  [0.87, 0.90]
+   PS-Follow minus DTW relation    +0.37  [+0.37, +0.38]  share of resamples above 0: 1.000
+   PS-Follow minus cross correlation +0.31  [+0.30, +0.33]  share of resamples above 0: 1.000
+   PS-Follow minus TOPS            +0.32  [+0.32, +0.33]  share of resamples above 0: 1.000
+   PS-Follow minus PCMCI+          +0.11  [+0.10, +0.13]  share of resamples above 0: 1.000
+== CAMELS, 90 related and 180 unrelated pairs, over time steps
+   PS-Follow                   F1 0.58  [0.51, 0.65]
+   DTW relation                F1 0.27  [0.23, 0.30]
+   cross correlation           F1 0.22  [0.18, 0.26]
+   TOPS                        F1 0.32  [0.26, 0.39]
+   PS-Follow minus DTW relation    +0.31  [+0.24, +0.37]  share of resamples above 0: 1.000
+   PS-Follow minus cross correlation +0.36  [+0.32, +0.40]  share of resamples above 0: 1.000
+   PS-Follow minus TOPS            +0.26  [+0.17, +0.34]  share of resamples above 0: 1.000
+== Fish, median F1 over 24 trials
+   PS-Follow                   F1 0.70  [0.63, 0.75]
+   DTW relation                F1 0.49  [0.44, 0.57]
+   cross correlation           F1 0.55  [0.50, 0.60]
+   PS-Follow minus DTW relation    +0.20  [+0.13, +0.29]  share of resamples above 0: 1.000
+   PS-Follow minus cross correlation +0.15  [+0.05, +0.23]  share of resamples above 0: 1.000
+   trials with F1 of PS-Follow above the DTW relation: 24 of 24; above cross correlation: 21

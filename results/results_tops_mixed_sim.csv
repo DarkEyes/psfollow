@@ -1,0 +1,841 @@
+case,true_direction,pair,tops_right,tops_wrong,tops_cells,tops_call,tops_mixed_right,tops_mixed_wrong,tops_mixed_cells,tops_mixed_call
+"clear, both",y follows x,test_00,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_01,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_02,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_03,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_04,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_05,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_06,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_07,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_08,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_09,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_10,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_11,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_12,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_13,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_14,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_15,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_16,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_17,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_18,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_19,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_20,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_21,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_22,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_23,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_24,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_25,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_26,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_27,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_28,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_29,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_30,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_31,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_32,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_33,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_34,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_35,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_36,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_37,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_38,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_39,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_40,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_41,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_42,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_43,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_44,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_45,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_46,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_47,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_48,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_49,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_50,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_51,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_52,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_53,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_54,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_55,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_56,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_57,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_58,3700,0,3700,1,3700,0,3700,1
+"clear, both",y follows x,test_59,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_00,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_01,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_02,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_03,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_04,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_05,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_06,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_07,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_08,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_09,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_10,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_11,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_12,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_13,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_14,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_15,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_16,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_17,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_18,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_19,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_20,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_21,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_22,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_23,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_24,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_25,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_26,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_27,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_28,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_29,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_30,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_31,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_32,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_33,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_34,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_35,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_36,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_37,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_38,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_39,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_40,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_41,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_42,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_43,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_44,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_45,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_46,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_47,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_48,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_49,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_50,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_51,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_52,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_53,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_54,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_55,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_56,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_57,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_58,3700,0,3700,1,3700,0,3700,1
+"clear, shape_only",y follows x,test_59,3700,0,3700,1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_00,0,2820,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_01,0,2990,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_02,0,2750,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_03,0,3020,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_04,0,2660,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_05,0,2600,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_06,0,2680,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_07,0,2530,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_08,0,3010,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_09,0,3010,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_10,0,2440,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_11,0,3020,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_12,0,2790,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_13,0,3240,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_14,0,3060,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_15,0,2980,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_16,0,3030,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_17,0,3140,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_18,0,2700,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_19,0,2720,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_20,0,3140,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_21,0,2690,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_22,0,2820,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_23,0,2440,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_24,0,3030,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_25,0,3210,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_26,0,3020,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_27,0,3090,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_28,0,2800,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_29,0,2980,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_30,0,3230,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_31,0,2640,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_32,0,2920,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_33,0,2720,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_34,0,3050,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_35,0,2780,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_36,0,2840,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_37,0,2850,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_38,0,2580,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_39,0,2910,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_40,0,2160,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_41,0,3080,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_42,0,2940,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_43,0,2960,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_44,0,3020,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_45,0,3120,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_46,0,3000,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_47,0,2600,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_48,0,3050,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_49,0,2910,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_50,0,2890,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_51,0,3020,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_52,0,2910,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_53,0,2800,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_54,0,2380,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_55,0,3300,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_56,0,2900,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_57,0,2690,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_58,0,2500,3700,-1,3700,0,3700,1
+"clear, shape_mirrored",y follows x,test_59,0,2530,3700,-1,3700,0,3700,1
+"clear, position_only",y follows x,test_00,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_01,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_02,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_03,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_04,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_05,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_06,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_07,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_08,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_09,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_10,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_11,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_12,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_13,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_14,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_15,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_16,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_17,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_18,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_19,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_20,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_21,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_22,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_23,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_24,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_25,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_26,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_27,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_28,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_29,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_30,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_31,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_32,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_33,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_34,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_35,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_36,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_37,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_38,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_39,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_40,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_41,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_42,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_43,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_44,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_45,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_46,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_47,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_48,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_49,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_50,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_51,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_52,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_53,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_54,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_55,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_56,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_57,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_58,0,0,3700,0,0,0,3700,0
+"clear, position_only",y follows x,test_59,0,0,3700,0,0,0,3700,0
+"clear, neither",none,test_00,400,280,3700,0,790,220,3700,0
+"clear, neither",none,test_01,410,290,3700,0,490,520,3700,0
+"clear, neither",none,test_02,240,790,3700,0,180,420,3700,0
+"clear, neither",none,test_03,770,550,3700,0,940,360,3700,0
+"clear, neither",none,test_04,280,160,3700,0,610,260,3700,0
+"clear, neither",none,test_05,0,1110,3700,0,340,400,3700,0
+"clear, neither",none,test_06,220,280,3700,0,410,740,3700,0
+"clear, neither",none,test_07,600,480,3700,0,360,820,3700,0
+"clear, neither",none,test_08,1010,160,3700,0,640,500,3700,0
+"clear, neither",none,test_09,700,20,3700,0,1010,160,3700,0
+"clear, neither",none,test_10,390,500,3700,0,570,660,3700,0
+"clear, neither",none,test_11,660,20,3700,0,600,600,3700,0
+"clear, neither",none,test_12,770,460,3700,0,250,760,3700,0
+"clear, neither",none,test_13,740,500,3700,0,550,440,3700,0
+"clear, neither",none,test_14,1040,140,3700,0,860,490,3700,0
+"clear, neither",none,test_15,300,540,3700,0,330,440,3700,0
+"clear, neither",none,test_16,320,180,3700,0,400,630,3700,0
+"clear, neither",none,test_17,340,380,3700,0,160,820,3700,0
+"clear, neither",none,test_18,560,120,3700,0,420,440,3700,0
+"clear, neither",none,test_19,440,730,3700,0,940,790,3700,0
+"clear, neither",none,test_20,900,230,3700,0,1080,0,3700,0
+"clear, neither",none,test_21,400,520,3700,0,570,880,3700,0
+"clear, neither",none,test_22,310,480,3700,0,240,700,3700,0
+"clear, neither",none,test_23,280,460,3700,0,470,400,3700,0
+"clear, neither",none,test_24,240,280,3700,0,600,410,3700,0
+"clear, neither",none,test_25,480,430,3700,0,700,590,3700,0
+"clear, neither",none,test_26,180,660,3700,0,170,860,3700,0
+"clear, neither",none,test_27,340,730,3700,0,160,1090,3700,0
+"clear, neither",none,test_28,420,300,3700,0,650,550,3700,0
+"clear, neither",none,test_29,820,40,3700,0,600,320,3700,0
+"clear, neither",none,test_30,220,850,3700,0,740,200,3700,0
+"clear, neither",none,test_31,640,320,3700,0,780,660,3700,0
+"clear, neither",none,test_32,250,330,3700,0,400,300,3700,0
+"clear, neither",none,test_33,550,560,3700,0,870,180,3700,0
+"clear, neither",none,test_34,700,620,3700,0,400,700,3700,0
+"clear, neither",none,test_35,120,320,3700,0,1050,0,3700,0
+"clear, neither",none,test_36,360,240,3700,0,560,320,3700,0
+"clear, neither",none,test_37,670,220,3700,0,630,400,3700,0
+"clear, neither",none,test_38,260,300,3700,0,540,760,3700,0
+"clear, neither",none,test_39,180,520,3700,0,200,660,3700,0
+"clear, neither",none,test_40,130,800,3700,0,440,320,3700,0
+"clear, neither",none,test_41,340,460,3700,0,180,770,3700,0
+"clear, neither",none,test_42,780,100,3700,0,120,530,3700,0
+"clear, neither",none,test_43,620,240,3700,0,490,280,3700,0
+"clear, neither",none,test_44,40,140,3700,0,630,640,3700,0
+"clear, neither",none,test_45,380,320,3700,0,760,110,3700,0
+"clear, neither",none,test_46,480,140,3700,0,440,770,3700,0
+"clear, neither",none,test_47,420,630,3700,0,400,600,3700,0
+"clear, neither",none,test_48,430,340,3700,0,500,630,3700,0
+"clear, neither",none,test_49,240,880,3700,0,380,840,3700,0
+"clear, neither",none,test_50,450,40,3700,0,120,660,3700,0
+"clear, neither",none,test_51,600,100,3700,0,240,760,3700,0
+"clear, neither",none,test_52,320,300,3700,0,480,240,3700,0
+"clear, neither",none,test_53,390,390,3700,0,490,440,3700,0
+"clear, neither",none,test_54,1080,240,3700,0,540,830,3700,0
+"clear, neither",none,test_55,320,400,3700,0,600,840,3700,0
+"clear, neither",none,test_56,500,370,3700,0,750,640,3700,0
+"clear, neither",none,test_57,340,560,3700,0,380,260,3700,0
+"clear, neither",none,test_58,340,280,3700,0,730,480,3700,0
+"clear, neither",none,test_59,380,320,3700,0,690,600,3700,0
+"clear, equivalent",none,test_00,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_01,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_02,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_03,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_04,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_05,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_06,0,0,3700,0,60,40,3700,0
+"clear, equivalent",none,test_07,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_08,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_09,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_10,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_11,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_12,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_13,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_14,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_15,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_16,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_17,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_18,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_19,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_20,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_21,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_22,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_23,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_24,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_25,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_26,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_27,0,0,3700,0,0,100,3700,0
+"clear, equivalent",none,test_28,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_29,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_30,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_31,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_32,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_33,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_34,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_35,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_36,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_37,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_38,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_39,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_40,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_41,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_42,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_43,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_44,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_45,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_46,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_47,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_48,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_49,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_50,0,0,3700,0,0,40,3700,0
+"clear, equivalent",none,test_51,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_52,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_53,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_54,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_55,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_56,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_57,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_58,0,0,3700,0,0,0,3700,0
+"clear, equivalent",none,test_59,0,0,3700,0,0,0,3700,0
+"mixed, both_constant",y follows x,test_00,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_01,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_02,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_03,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_04,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_05,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_06,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_07,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_08,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_09,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_10,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_11,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_12,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_13,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_14,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_15,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_16,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_17,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_18,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_19,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_20,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_21,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_22,3700,0,3700,1,3600,0,3700,1
+"mixed, both_constant",y follows x,test_23,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_24,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_25,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_26,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_27,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_28,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_29,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_30,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_31,3700,0,3700,1,3600,0,3700,1
+"mixed, both_constant",y follows x,test_32,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_33,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_34,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_35,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_36,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_37,3700,0,3700,1,3680,0,3700,1
+"mixed, both_constant",y follows x,test_38,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_39,3700,0,3700,1,3700,0,3700,1
+"mixed, both_constant",y follows x,test_40,3500,0,3700,1,2190,0,3700,1
+"mixed, both_constant",y follows x,test_41,3520,0,3700,1,2010,0,3700,1
+"mixed, both_constant",y follows x,test_42,3440,0,3700,1,2470,40,3700,1
+"mixed, both_constant",y follows x,test_43,3330,0,3700,1,2570,0,3700,1
+"mixed, both_constant",y follows x,test_44,3640,0,3700,1,2960,0,3700,1
+"mixed, both_constant",y follows x,test_45,3620,0,3700,1,2430,60,3700,1
+"mixed, both_constant",y follows x,test_46,3660,0,3700,1,2270,0,3700,1
+"mixed, both_constant",y follows x,test_47,3680,0,3700,1,2800,0,3700,1
+"mixed, both_constant",y follows x,test_48,3520,0,3700,1,2820,0,3700,1
+"mixed, both_constant",y follows x,test_49,3220,0,3700,1,2610,0,3700,1
+"mixed, both_constant",y follows x,test_50,3160,0,3700,1,2520,80,3700,1
+"mixed, both_constant",y follows x,test_51,3580,0,3700,1,3200,0,3700,1
+"mixed, both_constant",y follows x,test_52,3620,0,3700,1,2320,0,3700,1
+"mixed, both_constant",y follows x,test_53,3560,0,3700,1,2330,20,3700,1
+"mixed, both_constant",y follows x,test_54,3560,0,3700,1,1990,80,3700,1
+"mixed, both_constant",y follows x,test_55,3460,0,3700,1,2720,0,3700,1
+"mixed, both_constant",y follows x,test_56,3680,0,3700,1,2930,0,3700,1
+"mixed, both_constant",y follows x,test_57,3500,0,3700,1,2920,0,3700,1
+"mixed, both_constant",y follows x,test_58,3460,0,3700,1,2820,0,3700,1
+"mixed, both_constant",y follows x,test_59,3540,0,3700,1,3140,0,3700,1
+"mixed, both_fast_change",y follows x,test_00,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_01,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_02,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_03,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_04,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_05,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_06,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_07,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_08,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_09,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_10,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_11,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_12,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_13,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_14,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_15,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_16,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_17,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_18,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_19,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_20,3700,0,3700,1,3660,0,3700,1
+"mixed, both_fast_change",y follows x,test_21,3700,0,3700,1,3390,0,3700,1
+"mixed, both_fast_change",y follows x,test_22,3700,0,3700,1,2910,0,3700,1
+"mixed, both_fast_change",y follows x,test_23,3700,0,3700,1,3660,0,3700,1
+"mixed, both_fast_change",y follows x,test_24,3700,0,3700,1,3510,0,3700,1
+"mixed, both_fast_change",y follows x,test_25,3700,0,3700,1,3540,0,3700,1
+"mixed, both_fast_change",y follows x,test_26,3700,0,3700,1,3510,0,3700,1
+"mixed, both_fast_change",y follows x,test_27,3700,0,3700,1,3580,0,3700,1
+"mixed, both_fast_change",y follows x,test_28,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_29,3700,0,3700,1,3500,0,3700,1
+"mixed, both_fast_change",y follows x,test_30,3700,0,3700,1,3440,0,3700,1
+"mixed, both_fast_change",y follows x,test_31,3700,0,3700,1,3260,0,3700,1
+"mixed, both_fast_change",y follows x,test_32,3700,0,3700,1,3580,0,3700,1
+"mixed, both_fast_change",y follows x,test_33,3700,0,3700,1,3520,0,3700,1
+"mixed, both_fast_change",y follows x,test_34,3700,0,3700,1,3360,0,3700,1
+"mixed, both_fast_change",y follows x,test_35,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_36,3700,0,3700,1,3550,0,3700,1
+"mixed, both_fast_change",y follows x,test_37,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_38,3580,0,3700,1,3440,0,3700,1
+"mixed, both_fast_change",y follows x,test_39,3700,0,3700,1,3700,0,3700,1
+"mixed, both_fast_change",y follows x,test_40,3490,0,3700,1,1910,0,3700,1
+"mixed, both_fast_change",y follows x,test_41,2840,0,3700,1,1320,80,3700,0
+"mixed, both_fast_change",y follows x,test_42,3490,0,3700,1,1580,20,3700,0
+"mixed, both_fast_change",y follows x,test_43,3200,0,3700,1,1270,0,3700,0
+"mixed, both_fast_change",y follows x,test_44,3620,0,3700,1,2150,0,3700,1
+"mixed, both_fast_change",y follows x,test_45,3500,0,3700,1,2740,0,3700,1
+"mixed, both_fast_change",y follows x,test_46,3680,0,3700,1,2810,0,3700,1
+"mixed, both_fast_change",y follows x,test_47,3120,0,3700,1,1380,0,3700,0
+"mixed, both_fast_change",y follows x,test_48,3200,0,3700,1,3080,0,3700,1
+"mixed, both_fast_change",y follows x,test_49,3110,0,3700,1,2560,0,3700,1
+"mixed, both_fast_change",y follows x,test_50,3110,0,3700,1,2160,80,3700,1
+"mixed, both_fast_change",y follows x,test_51,3190,0,3700,1,1980,20,3700,1
+"mixed, both_fast_change",y follows x,test_52,3260,0,3700,1,1350,60,3700,0
+"mixed, both_fast_change",y follows x,test_53,3460,0,3700,1,2040,0,3700,1
+"mixed, both_fast_change",y follows x,test_54,3340,0,3700,1,2360,60,3700,1
+"mixed, both_fast_change",y follows x,test_55,3480,0,3700,1,1330,0,3700,0
+"mixed, both_fast_change",y follows x,test_56,3000,0,3700,1,1630,0,3700,0
+"mixed, both_fast_change",y follows x,test_57,2640,0,3700,1,1870,20,3700,1
+"mixed, both_fast_change",y follows x,test_58,3440,0,3700,1,1580,60,3700,0
+"mixed, both_fast_change",y follows x,test_59,3140,0,3700,1,1290,140,3700,0
+"mixed, scale_offset",y follows x,test_00,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_01,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_02,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_03,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_04,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_05,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_06,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_07,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_08,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_09,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_10,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_11,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_12,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_13,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_14,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_15,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_16,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_17,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_18,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_19,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_20,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_21,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_22,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_23,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_24,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_25,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_26,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_27,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_28,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_29,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_30,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_31,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_32,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_33,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_34,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_35,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_36,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_37,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_38,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_39,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_40,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_41,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_42,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_43,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_44,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_45,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_46,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_47,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_48,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_49,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_50,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_51,3700,0,3700,1,3460,0,3700,1
+"mixed, scale_offset",y follows x,test_52,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_53,3700,0,3700,1,3660,0,3700,1
+"mixed, scale_offset",y follows x,test_54,3700,0,3700,1,3580,0,3700,1
+"mixed, scale_offset",y follows x,test_55,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_56,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_57,3700,0,3700,1,3680,0,3700,1
+"mixed, scale_offset",y follows x,test_58,3700,0,3700,1,3700,0,3700,1
+"mixed, scale_offset",y follows x,test_59,3700,0,3700,1,3680,0,3700,1
+"mixed, drift_level",y follows x,test_00,2500,0,3700,1,1400,180,3700,0
+"mixed, drift_level",y follows x,test_01,2190,0,3700,1,1110,610,3700,0
+"mixed, drift_level",y follows x,test_02,2850,0,3700,1,1850,20,3700,1
+"mixed, drift_level",y follows x,test_03,3320,0,3700,1,610,760,3700,0
+"mixed, drift_level",y follows x,test_04,2520,0,3700,1,1020,650,3700,0
+"mixed, drift_level",y follows x,test_05,2250,0,3700,1,790,420,3700,0
+"mixed, drift_level",y follows x,test_06,2640,0,3700,1,1040,200,3700,0
+"mixed, drift_level",y follows x,test_07,3140,0,3700,1,960,160,3700,0
+"mixed, drift_level",y follows x,test_08,3170,0,3700,1,1540,180,3700,0
+"mixed, drift_level",y follows x,test_09,2290,0,3700,1,1080,580,3700,0
+"mixed, drift_level",y follows x,test_10,2290,0,3700,1,1410,220,3700,0
+"mixed, drift_level",y follows x,test_11,2770,0,3700,1,1740,210,3700,0
+"mixed, drift_level",y follows x,test_12,2790,0,3700,1,1020,410,3700,0
+"mixed, drift_level",y follows x,test_13,2190,0,3700,1,650,480,3700,0
+"mixed, drift_level",y follows x,test_14,3030,0,3700,1,1200,140,3700,0
+"mixed, drift_level",y follows x,test_15,2740,0,3700,1,1760,220,3700,0
+"mixed, drift_level",y follows x,test_16,3210,0,3700,1,1340,140,3700,0
+"mixed, drift_level",y follows x,test_17,2330,0,3700,1,1050,200,3700,0
+"mixed, drift_level",y follows x,test_18,2190,0,3700,1,1140,710,3700,0
+"mixed, drift_level",y follows x,test_19,2450,0,3700,1,1000,320,3700,0
+"mixed, drift_level",y follows x,test_20,2280,0,3700,1,460,280,3700,0
+"mixed, drift_level",y follows x,test_21,2180,0,3700,1,970,340,3700,0
+"mixed, drift_level",y follows x,test_22,2680,0,3700,1,1700,120,3700,0
+"mixed, drift_level",y follows x,test_23,2720,0,3700,1,1050,180,3700,0
+"mixed, drift_level",y follows x,test_24,2570,0,3700,1,1440,100,3700,0
+"mixed, drift_level",y follows x,test_25,2490,0,3700,1,510,740,3700,0
+"mixed, drift_level",y follows x,test_26,3130,0,3700,1,2020,130,3700,1
+"mixed, drift_level",y follows x,test_27,2310,0,3700,1,1040,340,3700,0
+"mixed, drift_level",y follows x,test_28,2670,0,3700,1,1140,310,3700,0
+"mixed, drift_level",y follows x,test_29,2820,0,3700,1,640,140,3700,0
+"mixed, drift_level",y follows x,test_30,2260,0,3700,1,1260,200,3700,0
+"mixed, drift_level",y follows x,test_31,2630,0,3700,1,2030,80,3700,1
+"mixed, drift_level",y follows x,test_32,2630,0,3700,1,1940,240,3700,1
+"mixed, drift_level",y follows x,test_33,2770,0,3700,1,990,160,3700,0
+"mixed, drift_level",y follows x,test_34,2380,0,3700,1,1420,380,3700,0
+"mixed, drift_level",y follows x,test_35,2200,0,3700,1,570,520,3700,0
+"mixed, drift_level",y follows x,test_36,2380,0,3700,1,1100,140,3700,0
+"mixed, drift_level",y follows x,test_37,2770,0,3700,1,860,450,3700,0
+"mixed, drift_level",y follows x,test_38,2640,0,3700,1,860,570,3700,0
+"mixed, drift_level",y follows x,test_39,2360,0,3700,1,620,400,3700,0
+"mixed, drift_level",y follows x,test_40,1840,0,3700,0,590,220,3700,0
+"mixed, drift_level",y follows x,test_41,2670,0,3700,1,900,120,3700,0
+"mixed, drift_level",y follows x,test_42,1960,0,3700,1,760,80,3700,0
+"mixed, drift_level",y follows x,test_43,3090,0,3700,1,570,420,3700,0
+"mixed, drift_level",y follows x,test_44,2590,0,3700,1,1640,260,3700,0
+"mixed, drift_level",y follows x,test_45,2270,0,3700,1,1340,80,3700,0
+"mixed, drift_level",y follows x,test_46,2780,0,3700,1,1000,160,3700,0
+"mixed, drift_level",y follows x,test_47,2390,0,3700,1,1030,40,3700,0
+"mixed, drift_level",y follows x,test_48,2800,0,3700,1,1410,0,3700,0
+"mixed, drift_level",y follows x,test_49,2610,0,3700,1,1410,40,3700,0
+"mixed, drift_level",y follows x,test_50,1830,0,3700,0,470,420,3700,0
+"mixed, drift_level",y follows x,test_51,2590,0,3700,1,710,380,3700,0
+"mixed, drift_level",y follows x,test_52,2810,0,3700,1,1200,150,3700,0
+"mixed, drift_level",y follows x,test_53,2400,0,3700,1,1290,180,3700,0
+"mixed, drift_level",y follows x,test_54,2630,0,3700,1,2280,40,3700,1
+"mixed, drift_level",y follows x,test_55,2560,0,3700,1,1220,120,3700,0
+"mixed, drift_level",y follows x,test_56,2810,0,3700,1,1570,160,3700,0
+"mixed, drift_level",y follows x,test_57,2110,0,3700,1,740,230,3700,0
+"mixed, drift_level",y follows x,test_58,2470,0,3700,1,1760,180,3700,0
+"mixed, drift_level",y follows x,test_59,2480,0,3700,1,860,280,3700,0
+"mixed, mirrored",y follows x,test_00,0,3300,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_01,0,2890,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_02,0,3160,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_03,0,3530,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_04,0,3200,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_05,0,3020,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_06,0,3410,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_07,0,3300,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_08,0,3040,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_09,0,3220,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_10,0,3130,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_11,0,3500,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_12,0,3220,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_13,0,2890,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_14,0,2880,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_15,0,2500,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_16,0,3460,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_17,0,3400,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_18,0,2760,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_19,0,2600,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_20,0,1320,3700,0,3680,0,3700,1
+"mixed, mirrored",y follows x,test_21,0,2140,3700,-1,3680,0,3700,1
+"mixed, mirrored",y follows x,test_22,0,2640,3700,-1,3680,0,3700,1
+"mixed, mirrored",y follows x,test_23,0,3010,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_24,0,2730,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_25,0,2600,3700,-1,3480,0,3700,1
+"mixed, mirrored",y follows x,test_26,0,2230,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_27,0,2520,3700,-1,3560,0,3700,1
+"mixed, mirrored",y follows x,test_28,0,2510,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_29,0,2250,3700,-1,3600,0,3700,1
+"mixed, mirrored",y follows x,test_30,0,2480,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_31,0,2330,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_32,0,2150,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_33,0,2360,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_34,0,2320,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_35,0,2210,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_36,0,1630,3700,0,3700,0,3700,1
+"mixed, mirrored",y follows x,test_37,0,2480,3700,-1,3580,0,3700,1
+"mixed, mirrored",y follows x,test_38,0,2900,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_39,0,2520,3700,-1,3700,0,3700,1
+"mixed, mirrored",y follows x,test_40,0,1030,3700,0,2860,0,3700,1
+"mixed, mirrored",y follows x,test_41,0,1950,3700,-1,2480,0,3700,1
+"mixed, mirrored",y follows x,test_42,0,1300,3700,0,2700,0,3700,1
+"mixed, mirrored",y follows x,test_43,0,1050,3700,0,2930,0,3700,1
+"mixed, mirrored",y follows x,test_44,0,1920,3700,-1,2440,0,3700,1
+"mixed, mirrored",y follows x,test_45,0,1180,3700,0,3010,0,3700,1
+"mixed, mirrored",y follows x,test_46,0,1740,3700,0,2390,0,3700,1
+"mixed, mirrored",y follows x,test_47,0,1090,3700,0,2690,0,3700,1
+"mixed, mirrored",y follows x,test_48,0,1380,3700,0,2650,0,3700,1
+"mixed, mirrored",y follows x,test_49,0,1340,3700,0,2790,0,3700,1
+"mixed, mirrored",y follows x,test_50,0,2030,3700,-1,2620,0,3700,1
+"mixed, mirrored",y follows x,test_51,0,1370,3700,0,3640,0,3700,1
+"mixed, mirrored",y follows x,test_52,0,1470,3700,0,2550,0,3700,1
+"mixed, mirrored",y follows x,test_53,0,1700,3700,0,2840,0,3700,1
+"mixed, mirrored",y follows x,test_54,0,1380,3700,0,2220,0,3700,1
+"mixed, mirrored",y follows x,test_55,0,1390,3700,0,1230,0,3700,0
+"mixed, mirrored",y follows x,test_56,0,1330,3700,0,2640,40,3700,1
+"mixed, mirrored",y follows x,test_57,0,1620,3700,0,2920,0,3700,1
+"mixed, mirrored",y follows x,test_58,0,1280,3700,0,2590,100,3700,1
+"mixed, mirrored",y follows x,test_59,0,1390,3700,0,2860,0,3700,1
+"mixed, position_only",y follows x,test_00,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_01,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_02,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_03,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_04,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_05,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_06,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_07,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_08,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_09,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_10,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_11,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_12,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_13,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_14,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_15,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_16,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_17,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_18,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_19,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_20,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_21,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_22,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_23,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_24,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_25,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_26,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_27,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_28,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_29,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_30,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_31,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_32,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_33,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_34,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_35,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_36,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_37,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_38,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_39,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_40,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_41,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_42,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_43,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_44,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_45,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_46,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_47,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_48,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_49,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_50,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_51,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_52,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_53,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_54,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_55,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_56,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_57,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_58,0,0,3700,0,0,0,3700,0
+"mixed, position_only",y follows x,test_59,0,0,3700,0,0,0,3700,0
+"mixed, unrelated",none,test_00,400,150,3700,0,760,250,3700,0
+"mixed, unrelated",none,test_01,390,300,3700,0,370,540,3700,0
+"mixed, unrelated",none,test_02,340,580,3700,0,400,620,3700,0
+"mixed, unrelated",none,test_03,630,390,3700,0,780,580,3700,0
+"mixed, unrelated",none,test_04,320,740,3700,0,420,320,3700,0
+"mixed, unrelated",none,test_05,650,360,3700,0,470,660,3700,0
+"mixed, unrelated",none,test_06,660,360,3700,0,440,590,3700,0
+"mixed, unrelated",none,test_07,690,560,3700,0,530,440,3700,0
+"mixed, unrelated",none,test_08,400,170,3700,0,360,180,3700,0
+"mixed, unrelated",none,test_09,790,500,3700,0,660,420,3700,0
+"mixed, unrelated",none,test_10,600,550,3700,0,400,380,3700,0
+"mixed, unrelated",none,test_11,160,520,3700,0,440,730,3700,0
+"mixed, unrelated",none,test_12,180,380,3700,0,560,180,3700,0
+"mixed, unrelated",none,test_13,340,540,3700,0,900,420,3700,0
+"mixed, unrelated",none,test_14,340,620,3700,0,480,340,3700,0
+"mixed, unrelated",none,test_15,400,250,3700,0,370,740,3700,0
+"mixed, unrelated",none,test_16,100,100,3700,0,980,320,3700,0
+"mixed, unrelated",none,test_17,440,400,3700,0,180,690,3700,0
+"mixed, unrelated",none,test_18,400,700,3700,0,1000,500,3700,0
+"mixed, unrelated",none,test_19,610,320,3700,0,400,440,3700,0
+"mixed, unrelated",none,test_20,420,520,3700,0,250,260,3700,0
+"mixed, unrelated",none,test_21,600,160,3700,0,550,120,3700,0
+"mixed, unrelated",none,test_22,330,240,3700,0,370,270,3700,0
+"mixed, unrelated",none,test_23,700,590,3700,0,540,650,3700,0
+"mixed, unrelated",none,test_24,400,120,3700,0,240,530,3700,0
+"mixed, unrelated",none,test_25,120,350,3700,0,540,120,3700,0
+"mixed, unrelated",none,test_26,200,380,3700,0,400,380,3700,0
+"mixed, unrelated",none,test_27,480,160,3700,0,180,460,3700,0
+"mixed, unrelated",none,test_28,280,640,3700,0,320,500,3700,0
+"mixed, unrelated",none,test_29,360,890,3700,0,120,900,3700,0
+"mixed, unrelated",none,test_30,500,570,3700,0,380,510,3700,0
+"mixed, unrelated",none,test_31,300,140,3700,0,940,460,3700,0
+"mixed, unrelated",none,test_32,100,660,3700,0,560,220,3700,0
+"mixed, unrelated",none,test_33,220,460,3700,0,160,440,3700,0
+"mixed, unrelated",none,test_34,200,610,3700,0,440,280,3700,0
+"mixed, unrelated",none,test_35,500,280,3700,0,180,800,3700,0
+"mixed, unrelated",none,test_36,640,400,3700,0,770,280,3700,0
+"mixed, unrelated",none,test_37,520,420,3700,0,150,740,3700,0
+"mixed, unrelated",none,test_38,0,700,3700,0,220,480,3700,0
+"mixed, unrelated",none,test_39,100,540,3700,0,440,60,3700,0
+"mixed, unrelated",none,test_40,360,380,3700,0,400,120,3700,0
+"mixed, unrelated",none,test_41,220,100,3700,0,260,40,3700,0
+"mixed, unrelated",none,test_42,290,220,3700,0,80,300,3700,0
+"mixed, unrelated",none,test_43,20,540,3700,0,280,540,3700,0
+"mixed, unrelated",none,test_44,110,80,3700,0,170,260,3700,0
+"mixed, unrelated",none,test_45,760,120,3700,0,400,210,3700,0
+"mixed, unrelated",none,test_46,380,190,3700,0,180,420,3700,0
+"mixed, unrelated",none,test_47,420,120,3700,0,100,360,3700,0
+"mixed, unrelated",none,test_48,360,460,3700,0,320,120,3700,0
+"mixed, unrelated",none,test_49,20,460,3700,0,600,110,3700,0
+"mixed, unrelated",none,test_50,100,160,3700,0,330,300,3700,0
+"mixed, unrelated",none,test_51,380,260,3700,0,160,300,3700,0
+"mixed, unrelated",none,test_52,440,20,3700,0,610,140,3700,0
+"mixed, unrelated",none,test_53,300,200,3700,0,430,310,3700,0
+"mixed, unrelated",none,test_54,400,200,3700,0,460,360,3700,0
+"mixed, unrelated",none,test_55,420,80,3700,0,200,60,3700,0
+"mixed, unrelated",none,test_56,560,40,3700,0,100,300,3700,0
+"mixed, unrelated",none,test_57,260,610,3700,0,230,100,3700,0
+"mixed, unrelated",none,test_58,320,140,3700,0,400,340,3700,0
+"mixed, unrelated",none,test_59,520,200,3700,0,170,160,3700,0
+"mixed, zero_delay",none,test_00,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_01,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_02,0,0,3700,0,80,0,3700,0
+"mixed, zero_delay",none,test_03,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_04,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_05,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_06,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_07,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_08,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_09,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_10,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_11,0,0,3700,0,40,20,3700,0
+"mixed, zero_delay",none,test_12,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_13,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_14,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_15,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_16,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_17,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_18,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_19,0,0,3700,0,0,0,3700,0
+"mixed, zero_delay",none,test_20,0,290,3700,0,320,650,3700,0
+"mixed, zero_delay",none,test_21,350,60,3700,0,580,340,3700,0
+"mixed, zero_delay",none,test_22,140,200,3700,0,540,200,3700,0
+"mixed, zero_delay",none,test_23,0,400,3700,0,600,780,3700,0
+"mixed, zero_delay",none,test_24,120,320,3700,0,670,480,3700,0
+"mixed, zero_delay",none,test_25,100,370,3700,0,1120,600,3700,0
+"mixed, zero_delay",none,test_26,320,80,3700,0,600,240,3700,0
+"mixed, zero_delay",none,test_27,220,20,3700,0,500,210,3700,0
+"mixed, zero_delay",none,test_28,0,180,3700,0,470,400,3700,0
+"mixed, zero_delay",none,test_29,160,40,3700,0,630,780,3700,0
+"mixed, zero_delay",none,test_30,140,80,3700,0,210,680,3700,0
+"mixed, zero_delay",none,test_31,180,120,3700,0,280,640,3700,0
+"mixed, zero_delay",none,test_32,0,370,3700,0,600,520,3700,0
+"mixed, zero_delay",none,test_33,250,80,3700,0,380,350,3700,0
+"mixed, zero_delay",none,test_34,240,0,3700,0,1060,220,3700,0
+"mixed, zero_delay",none,test_35,70,200,3700,0,250,880,3700,0
+"mixed, zero_delay",none,test_36,120,80,3700,0,500,290,3700,0
+"mixed, zero_delay",none,test_37,180,320,3700,0,350,320,3700,0
+"mixed, zero_delay",none,test_38,0,220,3700,0,440,1190,3700,0
+"mixed, zero_delay",none,test_39,120,200,3700,0,200,240,3700,0
+"mixed, zero_delay",none,test_40,500,120,3700,0,730,700,3700,0
+"mixed, zero_delay",none,test_41,40,260,3700,0,400,780,3700,0
+"mixed, zero_delay",none,test_42,420,240,3700,0,1060,320,3700,0
+"mixed, zero_delay",none,test_43,260,280,3700,0,910,640,3700,0
+"mixed, zero_delay",none,test_44,20,160,3700,0,520,720,3700,0
+"mixed, zero_delay",none,test_45,40,160,3700,0,1180,260,3700,0
+"mixed, zero_delay",none,test_46,80,240,3700,0,500,940,3700,0
+"mixed, zero_delay",none,test_47,160,280,3700,0,1080,700,3700,0
+"mixed, zero_delay",none,test_48,270,60,3700,0,220,1200,3700,0
+"mixed, zero_delay",none,test_49,410,280,3700,0,1040,510,3700,0
+"mixed, zero_delay",none,test_50,240,190,3700,0,580,1170,3700,0
+"mixed, zero_delay",none,test_51,20,460,3700,0,1180,340,3700,0
+"mixed, zero_delay",none,test_52,260,610,3700,0,500,900,3700,0
+"mixed, zero_delay",none,test_53,220,120,3700,0,960,360,3700,0
+"mixed, zero_delay",none,test_54,340,60,3700,0,850,560,3700,0
+"mixed, zero_delay",none,test_55,320,270,3700,0,120,810,3700,0
+"mixed, zero_delay",none,test_56,80,180,3700,0,720,1210,3700,0
+"mixed, zero_delay",none,test_57,260,500,3700,0,720,1240,3700,0
+"mixed, zero_delay",none,test_58,340,100,3700,0,850,240,3700,0
+"mixed, zero_delay",none,test_59,120,120,3700,0,440,780,3700,0

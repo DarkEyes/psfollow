@@ -1,0 +1,59 @@
+== Table 1. Cases with a true direction, over time steps (precision / recall / F1)
+   clear, both              | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 1.00 / 1.00 / 1.00 | TOPS 1.00 / 1.00 / 1.00
+   clear, shape_only        | PS-Follow 0.98 / 0.98 / 0.98 | DTW relation 0.51 / 0.00 / 0.00 | cross correlation 1.00 / 1.00 / 1.00 | TOPS 1.00 / 1.00 / 1.00
+   clear, shape_mirrored    | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation no report / 0.00 / 0.00 | cross correlation 0.06 / 0.06 / 0.06 | TOPS 0.00 / 0.00 / 0.00
+   clear, position_only     | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 0.50 / 0.49 / 0.49 | TOPS no report / 0.00 / 0.00
+   mixed, both_constant     | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 0.96 / 0.98 | cross correlation 1.00 / 1.00 / 1.00 | TOPS 1.00 / 0.98 / 0.99
+   mixed, both_fast_change  | PS-Follow 1.00 / 0.99 / 1.00 | DTW relation 1.00 / 0.90 / 0.95 | cross correlation 0.98 / 0.98 / 0.98 | TOPS 1.00 / 0.96 / 0.98
+   mixed, scale_offset      | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 0.98 / 0.17 / 0.30 | cross correlation 1.00 / 1.00 / 1.00 | TOPS 1.00 / 1.00 / 1.00
+   mixed, drift_level       | PS-Follow 0.99 / 0.99 / 0.99 | DTW relation 0.94 / 0.31 / 0.46 | cross correlation 0.98 / 0.98 / 0.98 | TOPS 1.00 / 0.69 / 0.82
+   mixed, mirrored          | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 0.00 / 0.00 / 0.00 | cross correlation 0.06 / 0.06 / 0.06 | TOPS 0.00 / 0.00 / 0.00
+   mixed, position_only     | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 0.86 / 0.85 / 0.86 | TOPS no report / 0.00 / 0.00
+   average                  | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 0.83 / 0.53 / 0.57 | cross correlation 0.75 / 0.74 / 0.74 | TOPS 0.75 / 0.56 / 0.58
+== Table 2. Cases with no direction, share of time steps with any direction
+   clear, neither           | PS-Follow 0.05 | DTW relation 0.00 | cross correlation 0.98 | TOPS 0.23
+   clear, equivalent        | PS-Follow 0.00 | DTW relation 0.00 | cross correlation 0.00 | TOPS 0.00
+   mixed, unrelated         | PS-Follow 0.08 | DTW relation 0.28 | cross correlation 0.98 | TOPS 0.20
+   mixed, zero_delay        | PS-Follow 0.08 | DTW relation 0.05 | cross correlation 0.08 | TOPS 0.07
+   average                  | PS-Follow 0.05 | DTW relation 0.08 | cross correlation 0.51 | TOPS 0.12
+== Both tables as one score over time steps (the cases with no direction are the negative class)
+   PS-Follow         0.98 / 1.00 / 0.99
+   DTW relation      0.83 / 0.53 / 0.65
+   cross correlation 0.62 / 0.74 / 0.68
+   TOPS              0.75 / 0.56 / 0.64
+== Table 10. Calls over pairs: right (wrong) of the pairs of a case, or the pairs with a call for a case with no direction
+   clear, both              | PS-Follow 60 | DTW relation 60 | cross correlation 60 | TOPS 60 | PCMCI+ 60
+   clear, shape_only        | PS-Follow 60 | DTW relation 0 | cross correlation 60 | TOPS 60 | PCMCI+ 60
+   clear, shape_mirrored    | PS-Follow 60 | DTW relation 0 | cross correlation 0 (60 wrong) | TOPS 0 (60 wrong) | PCMCI+ 60
+   clear, position_only     | PS-Follow 60 | DTW relation 60 | cross correlation 11 (16 wrong) | TOPS 0 | PCMCI+ 13 (14 wrong)
+   clear, neither           | PS-Follow 0 calls | DTW relation 0 calls | cross correlation 39 calls | TOPS 0 calls | PCMCI+ 2 calls
+   clear, equivalent        | PS-Follow 0 calls | DTW relation 0 calls | cross correlation 0 calls | TOPS 0 calls | PCMCI+ 2 calls
+   mixed, both_constant     | PS-Follow 60 | DTW relation 60 | cross correlation 60 | TOPS 60 | PCMCI+ 60
+   mixed, both_fast_change  | PS-Follow 60 | DTW relation 60 | cross correlation 60 | TOPS 60 | PCMCI+ 58
+   mixed, scale_offset      | PS-Follow 60 | DTW relation 0 | cross correlation 60 | TOPS 60 | PCMCI+ 60
+   mixed, drift_level       | PS-Follow 60 | DTW relation 0 | cross correlation 60 | TOPS 58 | PCMCI+ 41
+   mixed, mirrored          | PS-Follow 60 | DTW relation 0 (60 wrong) | cross correlation 0 (60 wrong) | TOPS 0 (41 wrong) | PCMCI+ 60
+   mixed, position_only     | PS-Follow 60 | DTW relation 60 | cross correlation 57 | TOPS 0 | PCMCI+ 27 (5 wrong)
+   mixed, unrelated         | PS-Follow 1 calls | DTW relation 0 calls | cross correlation 48 calls | TOPS 0 calls | PCMCI+ 2 calls
+   mixed, zero_delay        | PS-Follow 0 calls | DTW relation 0 calls | cross correlation 0 calls | TOPS 0 calls | PCMCI+ 2 calls
+   over the 840 pairs, PS-Follow         1.00 / 1.00 / 1.00   (600 right of 601 calls)
+   over the 840 pairs, DTW relation      0.83 / 0.50 / 0.62   (300 right of 360 calls)
+   over the 840 pairs, cross correlation 0.66 / 0.71 / 0.68   (428 right of 651 calls)
+   over the 840 pairs, TOPS              0.78 / 0.60 / 0.68   (358 right of 459 calls)
+   over the 840 pairs, PCMCI+            0.95 / 0.83 / 0.89   (499 right of 526 calls)
+== Appendix A. PS-Follow with the class known (one gate per case), and the labels of PS-Follow with each pair judged alone
+   clear, both              gate: distance 1.00, correlation 1.00 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 1.00 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 1.00
+   clear, shape_only        gate: distance 0.95, correlation 1.00 | with the gate 0.98 / 0.98 / 0.98 | judged alone: position on 0.40 and shape on 0.60 of the time steps, tests pass: distance 0.97, correlation 1.00
+   clear, shape_mirrored    gate: distance 0.00, correlation 1.00 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 0.00 and shape on 1.00 of the time steps, tests pass: distance 0.00, correlation 1.00
+   clear, position_only     gate: distance 1.00, correlation 0.05 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 1.00 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 0.05
+   clear, neither           gate: distance 0.05, correlation 0.00 | with the gate any direction 0.00 | judged alone: position on 0.00 and shape on 0.05 of the time steps, tests pass: distance 0.02, correlation 0.10
+   clear, equivalent        gate: distance 1.00, correlation 1.00 | with the gate any direction 0.00 | judged alone: position on 1.00 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 1.00
+   mixed, both_constant     gate: distance 1.00, correlation 1.00 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 1.00 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 1.00
+   mixed, both_fast_change  gate: distance 1.00, correlation 1.00 | with the gate 1.00 / 0.99 / 1.00 | judged alone: position on 0.99 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 1.00
+   mixed, scale_offset      gate: distance 1.00, correlation 1.00 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 0.94 and shape on 0.06 of the time steps, tests pass: distance 1.00, correlation 1.00
+   mixed, drift_level       gate: distance 0.75, correlation 1.00 | with the gate 0.99 / 0.99 / 0.99 | judged alone: position on 0.60 and shape on 0.40 of the time steps, tests pass: distance 0.80, correlation 1.00
+   mixed, mirrored          gate: distance 0.00, correlation 1.00 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 0.00 and shape on 1.00 of the time steps, tests pass: distance 0.00, correlation 1.00
+   mixed, position_only     gate: distance 1.00, correlation 0.80 | with the gate 1.00 / 1.00 / 1.00 | judged alone: position on 1.00 and shape on 0.00 of the time steps, tests pass: distance 1.00, correlation 0.95
+   mixed, unrelated         gate: distance 0.05, correlation 0.10 | with the gate any direction 0.00 | judged alone: position on 0.03 and shape on 0.05 of the time steps, tests pass: distance 0.05, correlation 0.10
+   mixed, zero_delay        gate: distance 1.00, correlation 1.00 | with the gate any direction 0.08 | judged alone: position on 0.78 and shape on 0.03 of the time steps, tests pass: distance 1.00, correlation 1.00
+   with the gate, both tables as one score over time steps: 0.99 / 1.00 / 0.99

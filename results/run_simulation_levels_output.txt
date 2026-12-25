@@ -1,0 +1,19 @@
+F1 of PS-Follow (or the share of time steps with any direction) for k = 1, 2, 3, 5, 6, 10 | DTW relation and cross correlation at k = 1
+   delay 2              1.00  1.00  0.96  0.25  0.05  0.00 | 0.82 | 1.00
+   delay 5              1.00  1.00  1.00  1.00  1.00  0.68 | 0.99 | 1.00
+   delay 10             1.00  1.00  1.00  1.00  1.00  1.00 | 1.00 | 1.00
+   delay 30             1.00  1.00  1.00  1.00  1.00  1.00 | 0.94 | 1.00
+   fast-changing delay  1.00  1.00  1.00  1.00  1.00  0.99 | 0.99 | 1.00
+   unrelated            0.06  0.05  0.07  0.05  0.05  0.07 | 0.32 | 0.99
+The same with one gate per case (class known), and the pass rates of the gate at k = 1 (distance, correlation)
+   delay 2              1.00  1.00  0.96  0.25  0.05  0.00 | 1.00, 1.00
+   delay 5              1.00  1.00  1.00  1.00  1.00  0.68 | 1.00, 1.00
+   delay 10             1.00  1.00  1.00  1.00  1.00  1.00 | 1.00, 1.00
+   delay 30             1.00  1.00  1.00  1.00  1.00  1.00 | 1.00, 1.00
+   fast-changing delay  1.00  1.00  1.00  1.00  1.00  0.99 | 1.00, 1.00
+   unrelated            0.00  0.00  0.00  0.00  0.00  0.00 | 0.15, 0.00
+   time with the test (ms)   179.3  45.3  22.5  11.9  9.8  6.4
+   time, searches alone (ms) 13.3  3.6  2.3  1.5  1.5  1.3
+   DTW following relation at k = 1: 14.1 ms
+   windowed cross correlation at k = 1: 1.9 ms
+   unrelated pairs, tests pass: distance 0.08, 0.07, 0.05, 0.03, 0.03, 0.05 | correlation 0.03, 0.02, 0.07, 0.05, 0.07, 0.10

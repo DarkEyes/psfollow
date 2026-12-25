@@ -1,0 +1,15 @@
+== one pair as the dataset, 270 pairs
+   related, 90 pairs  PS-Follow                   precision 1.00  recall 0.46  F1 0.63
+   related, 90 pairs  DTW following relation      precision 0.97  recall 0.23  F1 0.37
+   related, 90 pairs  windowed cross correlation  precision 0.98  recall 0.37  F1 0.54
+   related: distance test passes in 0.14 of the pairs, correlation test in 1.00 | share of time steps: position 0.14, shape 0.77 | median delay 1.0 days | mirrored sign in 0.00 of the pairs
+   unrelated shift5, 90 pairs: share of time steps with any direction: PS-Follow 0.06, DTW 0.23, cross correlation 0.99 | pairs with any direction from PS-Follow 0.09 | distance test passes 0.02, correlation test 0.07
+   unrelated shift9, 90 pairs: share of time steps with any direction: PS-Follow 0.07, DTW 0.22, cross correlation 0.99 | pairs with any direction from PS-Follow 0.11 | distance test passes 0.01, correlation test 0.10
+   both classes, the unrelated pairs as the negative class (precision / recall / F1): over time steps | calls over pairs
+      PS-Follow                   0.79 / 0.46 / 0.58 | 0.91 / 0.46 / 0.61 (41 right and 0 wrong of 90 related pairs, 4 calls on 180 unrelated pairs)
+      DTW following relation      0.33 / 0.23 / 0.27 | 1.00 / 0.09 / 0.16 (8 right and 0 wrong of 90 related pairs, 0 calls on 180 unrelated pairs)
+      windowed cross correlation  0.16 / 0.37 / 0.22 | 0.17 / 0.38 / 0.23 (34 right and 0 wrong of 90 related pairs, 171 calls on 180 unrelated pairs)
+      PS-Follow, one gate per class 0.99 / 0.45 / 0.62 | 1.00 / 0.43 / 0.60 (39 right and 0 wrong of 90 related pairs, 0 calls on 180 unrelated pairs)
+== one gate per dataset
+   related, 90 pairs: gate distance 0.25 off, correlation 0.95 on | PS-Follow precision 0.99  recall 0.45  F1 0.62
+   unrelated, 180 pairs: gate distance 0.00 off, correlation 0.15 off | share of time steps with any direction 0.00

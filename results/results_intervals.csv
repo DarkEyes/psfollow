@@ -1,0 +1,29 @@
+data,quantity,method,value,low,high
+"Simulation, 840 pairs, over time steps",F1,PS-Follow,0.9862,0.9824,0.9897
+"Simulation, 840 pairs, over time steps",F1,DTW relation,0.6487,0.6449,0.6526
+"Simulation, 840 pairs, over time steps",F1,cross correlation,0.6755,0.6716,0.6791
+"Simulation, 840 pairs, over time steps",F1,TOPS,0.6429,0.6397,0.6461
+"Simulation, 840 pairs, over time steps",F1 difference to PS-Follow,DTW relation,0.3375,0.3326,0.3422
+"Simulation, 840 pairs, over time steps",F1 difference to PS-Follow,cross correlation,0.3107,0.3058,0.3157
+"Simulation, 840 pairs, over time steps",F1 difference to PS-Follow,TOPS,0.3433,0.3388,0.3476
+"Simulation, 840 pairs, calls over pairs",F1,PS-Follow,0.9992,0.9975,1.0
+"Simulation, 840 pairs, calls over pairs",F1,DTW relation,0.625,0.625,0.625
+"Simulation, 840 pairs, calls over pairs",F1,cross correlation,0.6843,0.6736,0.6946
+"Simulation, 840 pairs, calls over pairs",F1,TOPS,0.6761,0.6704,0.6818
+"Simulation, 840 pairs, calls over pairs",F1,PCMCI+,0.8863,0.8707,0.9009
+"Simulation, 840 pairs, calls over pairs",F1 difference to PS-Follow,DTW relation,0.3742,0.3725,0.375
+"Simulation, 840 pairs, calls over pairs",F1 difference to PS-Follow,cross correlation,0.3149,0.3046,0.3254
+"Simulation, 840 pairs, calls over pairs",F1 difference to PS-Follow,TOPS,0.3231,0.3173,0.3289
+"Simulation, 840 pairs, calls over pairs",F1 difference to PS-Follow,PCMCI+,0.1128,0.0979,0.129
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1,PS-Follow,0.5839,0.5055,0.6527
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1,DTW relation,0.2699,0.2336,0.3049
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1,cross correlation,0.2209,0.1771,0.2631
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1,TOPS,0.3235,0.2616,0.3873
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1 difference to PS-Follow,DTW relation,0.314,0.2442,0.3726
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1 difference to PS-Follow,cross correlation,0.363,0.3171,0.4036
+"CAMELS, 90 related and 180 unrelated pairs, over time steps",F1 difference to PS-Follow,TOPS,0.2605,0.1747,0.3409
+"Fish, median F1 over 24 trials",F1,PS-Follow,0.6962,0.6338,0.753
+"Fish, median F1 over 24 trials",F1,DTW relation,0.4942,0.4376,0.5722
+"Fish, median F1 over 24 trials",F1,cross correlation,0.5472,0.4998,0.5968
+"Fish, median F1 over 24 trials",F1 difference to PS-Follow,DTW relation,0.202,0.1272,0.2921
+"Fish, median F1 over 24 trials",F1 difference to PS-Follow,cross correlation,0.149,0.0524,0.2297

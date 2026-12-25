@@ -1,0 +1,26 @@
+== 2 dimensions. Over time steps: precision / recall / F1, or the share of time steps with any direction. Then the calls over 30 pairs.
+   position and shape   | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 1.00 / 1.00 / 1.00
+                        | PS-Follow 30 right | DTW relation 30 right | cross correlation 30 right | PCMCI+ 30 right | PS-Follow reports position on 1.00 and shape on 0.00 of the time steps; signs +1 +1
+   shape, one mirror    | PS-Follow 0.97 / 0.97 / 0.97 | DTW relation 0.79 / 0.31 / 0.44 | cross correlation 0.63 / 0.62 / 0.62
+                        | PS-Follow 30 right | DTW relation 0 right | cross correlation 29 right, 1 wrong | PCMCI+ 30 right | PS-Follow reports position on 0.06 and shape on 0.94 of the time steps; signs -1 +1
+   position only        | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 0.50 / 0.49 / 0.49
+                        | PS-Follow 30 right | DTW relation 30 right | cross correlation 10 right, 17 wrong | PCMCI+ 1 right, 5 wrong | PS-Follow reports position on 1.00 and shape on 0.00 of the time steps; signs +1 +1
+   unrelated            | PS-Follow 0.14 | DTW relation 0.30 | cross correlation 0.98
+                        | PS-Follow 2 calls | DTW relation 0 calls | cross correlation 28 calls | PCMCI+ 1 calls | PS-Follow reports position on 0.03 and shape on 0.11 of the time steps; signs -1 +1
+   over pairs, PS-Follow         0.98 / 1.00 / 0.99
+   over pairs, DTW relation      1.00 / 0.67 / 0.80
+   over pairs, cross correlation 0.60 / 0.77 / 0.67
+   over pairs, PCMCI+            0.91 / 0.68 / 0.78
+== 3 dimensions. Over time steps: precision / recall / F1, or the share of time steps with any direction. Then the calls over 30 pairs.
+   position and shape   | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 1.00 / 1.00 / 1.00
+                        | PS-Follow 30 right | DTW relation 30 right | cross correlation 30 right | PCMCI+ 30 right | PS-Follow reports position on 1.00 and shape on 0.00 of the time steps; signs +1 +1 +1
+   shape, one mirror    | PS-Follow 0.95 / 0.95 / 0.95 | DTW relation 0.92 / 0.23 / 0.37 | cross correlation 0.81 / 0.80 / 0.80
+                        | PS-Follow 30 right | DTW relation 0 right | cross correlation 30 right | PCMCI+ 30 right | PS-Follow reports position on 0.29 and shape on 0.71 of the time steps; signs -1 +1 +1
+   position only        | PS-Follow 1.00 / 1.00 / 1.00 | DTW relation 1.00 / 1.00 / 1.00 | cross correlation 0.49 / 0.48 / 0.49
+                        | PS-Follow 30 right | DTW relation 30 right | cross correlation 13 right, 15 wrong | PCMCI+ 0 right, 4 wrong | PS-Follow reports position on 1.00 and shape on 0.00 of the time steps; signs +1 +1 +1
+   unrelated            | PS-Follow 0.12 | DTW relation 0.37 | cross correlation 0.98
+                        | PS-Follow 0 calls | DTW relation 0 calls | cross correlation 29 calls | PCMCI+ 4 calls | PS-Follow reports position on 0.00 and shape on 0.12 of the time steps; signs +1 +1 +1
+   over pairs, PS-Follow         1.00 / 1.00 / 1.00
+   over pairs, DTW relation      1.00 / 0.67 / 0.80
+   over pairs, cross correlation 0.62 / 0.81 / 0.71
+   over pairs, PCMCI+            0.88 / 0.67 / 0.76

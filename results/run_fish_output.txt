@@ -1,0 +1,66 @@
+== results_fish_delta30_k1.csv: 24 trials, 9330 pairs | gate: distance 0.82 on, correlation 0.47 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.65 / 0.70 | 1.79 ms per pair | sample of 960 pairs 0.79 / 0.68 / 0.73
+   DTW relation      median over trials 0.71 / 0.40 / 0.49 | calls over pairs 0.72 / 0.46 / 0.56 | 0.88 ms per pair | sample of 960 pairs 0.74 / 0.46 / 0.57
+   cross correlation median over trials 0.55 / 0.55 / 0.55 | calls over pairs 0.55 / 0.55 / 0.55 | 0.28 ms per pair | sample of 960 pairs 0.56 / 0.56 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 24, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.73 / 0.63 / 0.68 | DTW relation 0.70 / 0.40 / 0.49 | cross correlation 0.50 / 0.50 / 0.50
+   trials 7 to 24: PS-Follow 0.78 / 0.64 / 0.71 | DTW relation 0.71 / 0.39 / 0.50 | cross correlation 0.58 / 0.57 / 0.57
+== results_fish_delta30_k2.csv: 24 trials, 9330 pairs | gate: distance 0.82 on, correlation 0.46 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.65 / 0.71 | 0.85 ms per pair | sample of 960 pairs 0.79 / 0.68 / 0.73
+   DTW relation      median over trials 0.71 / 0.39 / 0.49 | calls over pairs 0.72 / 0.45 / 0.56 | 0.32 ms per pair | sample of 960 pairs 0.74 / 0.46 / 0.57
+   cross correlation median over trials 0.55 / 0.54 / 0.55 | calls over pairs 0.55 / 0.55 / 0.55 | 0.11 ms per pair | sample of 960 pairs 0.57 / 0.56 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 24, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.74 / 0.63 / 0.68 | DTW relation 0.70 / 0.40 / 0.49 | cross correlation 0.50 / 0.50 / 0.50
+   trials 7 to 24: PS-Follow 0.78 / 0.64 / 0.71 | DTW relation 0.71 / 0.39 / 0.50 | cross correlation 0.58 / 0.57 / 0.57
+== results_fish_delta30_k3.csv: 24 trials, 9330 pairs | gate: distance 0.82 on, correlation 0.46 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.65 / 0.71 | 0.86 ms per pair | sample of 960 pairs 0.79 / 0.68 / 0.73
+   DTW relation      median over trials 0.71 / 0.39 / 0.49 | calls over pairs 0.72 / 0.45 / 0.56 | 0.26 ms per pair | sample of 960 pairs 0.74 / 0.46 / 0.57
+   cross correlation median over trials 0.55 / 0.54 / 0.55 | calls over pairs 0.55 / 0.55 / 0.55 | 0.10 ms per pair | sample of 960 pairs 0.57 / 0.56 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 24, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.73 / 0.63 / 0.68 | DTW relation 0.70 / 0.40 / 0.49 | cross correlation 0.50 / 0.50 / 0.50
+   trials 7 to 24: PS-Follow 0.78 / 0.64 / 0.71 | DTW relation 0.71 / 0.39 / 0.50 | cross correlation 0.58 / 0.57 / 0.57
+== results_fish_delta30_k5.csv: 24 trials, 9330 pairs | gate: distance 0.81 on, correlation 0.46 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.65 / 0.70 | 0.61 ms per pair | sample of 960 pairs 0.79 / 0.67 / 0.73
+   DTW relation      median over trials 0.71 / 0.39 / 0.49 | calls over pairs 0.72 / 0.45 / 0.55 | 0.14 ms per pair | sample of 960 pairs 0.74 / 0.46 / 0.57
+   cross correlation median over trials 0.55 / 0.54 / 0.54 | calls over pairs 0.55 / 0.54 / 0.55 | 0.06 ms per pair | sample of 960 pairs 0.57 / 0.56 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 23, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.73 / 0.63 / 0.68 | DTW relation 0.70 / 0.39 / 0.48 | cross correlation 0.50 / 0.50 / 0.50
+   trials 7 to 24: PS-Follow 0.78 / 0.64 / 0.72 | DTW relation 0.71 / 0.39 / 0.49 | cross correlation 0.58 / 0.57 / 0.57
+== results_fish_delta30_k6.csv: 24 trials, 9330 pairs | gate: distance 0.81 on, correlation 0.46 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.66 / 0.71 | 0.49 ms per pair | sample of 960 pairs 0.79 / 0.68 / 0.73
+   DTW relation      median over trials 0.71 / 0.39 / 0.49 | calls over pairs 0.72 / 0.45 / 0.55 | 0.10 ms per pair | sample of 960 pairs 0.74 / 0.46 / 0.57
+   cross correlation median over trials 0.55 / 0.54 / 0.54 | calls over pairs 0.56 / 0.54 / 0.55 | 0.05 ms per pair | sample of 960 pairs 0.57 / 0.56 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 23, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.73 / 0.63 / 0.68 | DTW relation 0.70 / 0.39 / 0.48 | cross correlation 0.50 / 0.49 / 0.50
+   trials 7 to 24: PS-Follow 0.78 / 0.64 / 0.72 | DTW relation 0.71 / 0.38 / 0.49 | cross correlation 0.58 / 0.57 / 0.57
+== results_fish_delta30_k10.csv: 24 trials, 9330 pairs | gate: distance 0.73 on, correlation 0.42 off
+   PS-Follow         median over trials 0.76 / 0.64 / 0.70 | calls over pairs 0.76 / 0.66 / 0.71 | 0.38 ms per pair | sample of 960 pairs 0.79 / 0.68 / 0.73
+   DTW relation      median over trials 0.71 / 0.38 / 0.48 | calls over pairs 0.72 / 0.44 / 0.55 | 0.07 ms per pair | sample of 960 pairs 0.74 / 0.45 / 0.56
+   cross correlation median over trials 0.54 / 0.53 / 0.54 | calls over pairs 0.56 / 0.53 / 0.54 | 0.04 ms per pair | sample of 960 pairs 0.57 / 0.55 / 0.56
+   PS-Follow above DTW relation: precision in 19, F1 in 24 of 24 trials
+   PS-Follow above cross correlation: precision in 23, F1 in 21 of 24 trials
+   trials 1 to 6: PS-Follow 0.74 / 0.63 / 0.68 | DTW relation 0.71 / 0.38 / 0.48 | cross correlation 0.50 / 0.48 / 0.49
+   trials 7 to 24: PS-Follow 0.77 / 0.65 / 0.72 | DTW relation 0.71 / 0.37 / 0.48 | cross correlation 0.58 / 0.56 / 0.57
+== results_fish_delta45_k1.csv: 24 trials, 9330 pairs | gate: distance 0.72 on, correlation 0.42 off
+   PS-Follow         median over trials 0.77 / 0.65 / 0.71 | calls over pairs 0.77 / 0.64 / 0.70 | 2.13 ms per pair | sample of 960 pairs 0.79 / 0.65 / 0.72
+   DTW relation      median over trials 0.75 / 0.53 / 0.62 | calls over pairs 0.75 / 0.58 / 0.66 | 0.76 ms per pair | sample of 960 pairs 0.78 / 0.59 / 0.67
+   cross correlation median over trials 0.61 / 0.61 / 0.61 | calls over pairs 0.60 / 0.60 / 0.60 | 0.25 ms per pair | sample of 960 pairs 0.62 / 0.61 / 0.61
+   PS-Follow above DTW relation: precision in 13, F1 in 14 of 24 trials
+   PS-Follow above cross correlation: precision in 23, F1 in 20 of 24 trials
+   trials 1 to 6: PS-Follow 0.76 / 0.60 / 0.67 | DTW relation 0.74 / 0.55 / 0.63 | cross correlation 0.50 / 0.49 / 0.49
+   trials 7 to 24: PS-Follow 0.79 / 0.68 / 0.74 | DTW relation 0.75 / 0.51 / 0.62 | cross correlation 0.62 / 0.62 / 0.62
+== results_fish_delta60_k1.csv: 24 trials, 9330 pairs | gate: distance 0.52 on, correlation 0.32 off
+   PS-Follow         median over trials 0.77 / 0.67 / 0.72 | calls over pairs 0.76 / 0.65 / 0.70 | 2.68 ms per pair | sample of 960 pairs 0.79 / 0.66 / 0.72
+   DTW relation      median over trials 0.76 / 0.56 / 0.66 | calls over pairs 0.76 / 0.59 / 0.66 | 0.87 ms per pair | sample of 960 pairs 0.78 / 0.61 / 0.68
+   cross correlation median over trials 0.63 / 0.63 / 0.63 | calls over pairs 0.59 / 0.59 / 0.59 | 0.30 ms per pair | sample of 960 pairs 0.61 / 0.60 / 0.61
+   PS-Follow above DTW relation: precision in 11, F1 in 16 of 24 trials
+   PS-Follow above cross correlation: precision in 23, F1 in 20 of 24 trials
+   trials 1 to 6: PS-Follow 0.76 / 0.63 / 0.69 | DTW relation 0.75 / 0.58 / 0.66 | cross correlation 0.51 / 0.51 / 0.51
+   trials 7 to 24: PS-Follow 0.78 / 0.69 / 0.75 | DTW relation 0.76 / 0.55 / 0.66 | cross correlation 0.63 / 0.63 / 0.63
+== baboons, others follow ID 3, steps 1-100: gate distance 1.00, correlation 1.00 | PS-Follow 1.00 / 1.00 / 1.00, calls 15 right 0 wrong of 15 | DTW relation 1.00 / 0.22 / 0.36, calls 3 right 0 wrong of 15 | cross correlation 0.46 / 0.46 / 0.46, calls 7 right 8 wrong of 15
+== baboons, others follow ID 1, steps 200-300: gate distance 1.00, correlation 1.00 | PS-Follow 1.00 / 1.00 / 1.00, calls 15 right 0 wrong of 15 | DTW relation 1.00 / 0.79 / 0.88, calls 13 right 0 wrong of 15 | cross correlation 0.59 / 0.57 / 0.58, calls 10 right 4 wrong of 15

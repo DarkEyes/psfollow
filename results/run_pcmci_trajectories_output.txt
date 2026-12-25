@@ -1,0 +1,5 @@
+== Fish, calls over pairs (precision / recall / F1): sample of 960 of the 9330 labeled pairs, 24 trials
+   pcmci      0.54 / 0.14 / 0.22   (135 right, 113 wrong)
+   pcmciplus  0.57 / 0.01 / 0.02   (12 right, 9 wrong)
+== Baboons, others follow ID 3, steps 1-100, 15 pairs: pcmci 0.80 / 0.27 / 0.40 (4 right, 1 wrong) | pcmciplus 1.00 / 0.07 / 0.12 (1 right, 0 wrong)
+== Baboons, others follow ID 1, steps 200-300, 15 pairs: pcmci 1.00 / 0.13 / 0.24 (2 right, 0 wrong) | pcmciplus 1.00 / 0.07 / 0.12 (1 right, 0 wrong)

@@ -1,0 +1,3 @@
+   600 steps, 2 dimensions, delta  30 | PS-Follow, searches and report      2.4 ms | PS-Follow with the test      28.7 ms | DTW relation      1.3 ms | cross correlation     0.2 ms | PS-Follow / DTW = 1.76
+  4000 steps, 1 dimensions, delta  20 | PS-Follow, searches and report      9.3 ms | PS-Follow with the test     122.9 ms | DTW relation      9.1 ms | cross correlation     1.3 ms | PS-Follow / DTW = 1.03
+100000 steps, 1 dimensions, delta 100 | PS-Follow, searches and report   2007.2 ms | PS-Follow with the test   27201.0 ms | DTW relation   1159.0 ms | cross correlation   325.4 ms | PS-Follow / DTW = 1.73

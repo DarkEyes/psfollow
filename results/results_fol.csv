@@ -1,0 +1,637 @@
+data,group,true_direction,level,version,pairs,right,wrong,cells,calls_right,calls_wrong
+simulation,"clear, both",y follows x,0.05,2,60,100563,17934,222000,0,0
+simulation,"clear, both",y follows x,0.05,1,60,102622,20044,222000,0,0
+simulation,"clear, both",y follows x,0.1,2,60,132076,12166,222000,60,0
+simulation,"clear, both",y follows x,0.1,1,60,129370,11685,222000,60,0
+simulation,"clear, both",y follows x,0.25,2,60,167946,2717,222000,60,0
+simulation,"clear, both",y follows x,0.25,1,60,153742,2030,222000,60,0
+simulation,"clear, both",y follows x,0.5,2,60,175745,0,222000,60,0
+simulation,"clear, both",y follows x,0.5,1,60,157823,0,222000,60,0
+simulation,"clear, both",y follows x,0.75,2,60,175745,0,222000,60,0
+simulation,"clear, both",y follows x,0.75,1,60,157823,0,222000,60,0
+simulation,"clear, both",y follows x,1.0,2,60,175745,0,222000,60,0
+simulation,"clear, both",y follows x,1.0,1,60,157823,0,222000,60,0
+simulation,"clear, shape_only",y follows x,0.05,2,60,3757,54051,222000,0,0
+simulation,"clear, shape_only",y follows x,0.05,1,60,4959,58025,222000,0,0
+simulation,"clear, shape_only",y follows x,0.1,2,60,6860,73799,222000,0,0
+simulation,"clear, shape_only",y follows x,0.1,1,60,10133,80123,222000,0,0
+simulation,"clear, shape_only",y follows x,0.25,2,60,13316,100682,222000,0,4
+simulation,"clear, shape_only",y follows x,0.25,1,60,20899,106034,222000,0,15
+simulation,"clear, shape_only",y follows x,0.5,2,60,20093,116104,222000,0,35
+simulation,"clear, shape_only",y follows x,0.5,1,60,26735,113489,222000,0,31
+simulation,"clear, shape_only",y follows x,0.75,2,60,26027,116398,222000,0,37
+simulation,"clear, shape_only",y follows x,0.75,1,60,35877,93279,222000,0,5
+simulation,"clear, shape_only",y follows x,1.0,2,60,27961,115896,222000,0,36
+simulation,"clear, shape_only",y follows x,1.0,1,60,49953,49276,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.05,2,60,28598,701,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.05,1,60,25298,6247,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.1,2,60,41754,1355,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.1,1,60,34410,12018,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.25,2,60,62754,3016,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.25,1,60,43624,22828,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.5,2,60,78606,5487,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.5,1,60,41743,31546,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,0.75,2,60,88508,7299,222000,1,0
+simulation,"clear, shape_mirrored",y follows x,0.75,1,60,35545,33589,222000,0,0
+simulation,"clear, shape_mirrored",y follows x,1.0,2,60,93405,8006,222000,4,0
+simulation,"clear, shape_mirrored",y follows x,1.0,1,60,27332,25587,222000,0,0
+simulation,"clear, position_only",y follows x,0.05,2,60,221951,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.05,1,60,221951,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.1,2,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.1,1,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.25,2,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.25,1,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.5,2,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.5,1,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.75,2,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,0.75,1,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,1.0,2,60,222000,0,222000,60,0
+simulation,"clear, position_only",y follows x,1.0,1,60,222000,0,222000,60,0
+simulation,"clear, neither",none,0.05,2,60,17717,19268,222000,0,0
+simulation,"clear, neither",none,0.05,1,60,20542,22762,222000,0,0
+simulation,"clear, neither",none,0.1,2,60,26352,28396,222000,0,0
+simulation,"clear, neither",none,0.1,1,60,30591,33471,222000,0,0
+simulation,"clear, neither",none,0.25,2,60,40216,42865,222000,0,0
+simulation,"clear, neither",none,0.25,1,60,45072,49201,222000,0,0
+simulation,"clear, neither",none,0.5,2,60,50771,53272,222000,0,0
+simulation,"clear, neither",none,0.5,1,60,52304,56770,222000,0,0
+simulation,"clear, neither",none,0.75,2,60,56466,58734,222000,0,0
+simulation,"clear, neither",none,0.75,1,60,51289,55576,222000,0,0
+simulation,"clear, neither",none,1.0,2,60,59467,60482,222000,0,0
+simulation,"clear, neither",none,1.0,1,60,45103,44439,222000,0,0
+simulation,"clear, equivalent",none,0.05,2,60,40508,42485,222000,0,0
+simulation,"clear, equivalent",none,0.05,1,60,41370,43406,222000,0,0
+simulation,"clear, equivalent",none,0.1,2,60,42611,46246,222000,0,0
+simulation,"clear, equivalent",none,0.1,1,60,41463,45586,222000,0,0
+simulation,"clear, equivalent",none,0.25,2,60,44072,47225,222000,0,0
+simulation,"clear, equivalent",none,0.25,1,60,43009,45760,222000,0,0
+simulation,"clear, equivalent",none,0.5,2,60,44387,47116,222000,0,0
+simulation,"clear, equivalent",none,0.5,1,60,43810,45097,222000,0,0
+simulation,"clear, equivalent",none,0.75,2,60,44387,47116,222000,0,0
+simulation,"clear, equivalent",none,0.75,1,60,43816,45087,222000,0,0
+simulation,"clear, equivalent",none,1.0,2,60,44387,47116,222000,0,0
+simulation,"clear, equivalent",none,1.0,1,60,43816,45087,222000,0,0
+simulation,"mixed, both_constant",y follows x,0.05,2,60,63598,39711,222000,0,0
+simulation,"mixed, both_constant",y follows x,0.05,1,60,65049,47445,222000,0,0
+simulation,"mixed, both_constant",y follows x,0.1,2,60,75753,42679,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.1,1,60,73779,51291,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.25,2,60,92399,38084,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.25,1,60,85727,45144,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.5,2,60,103320,32890,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.5,1,60,95367,35292,222000,20,0
+simulation,"mixed, both_constant",y follows x,0.75,2,60,115206,26667,222000,26,0
+simulation,"mixed, both_constant",y follows x,0.75,1,60,106119,23000,222000,21,0
+simulation,"mixed, both_constant",y follows x,1.0,2,60,134594,13878,222000,40,0
+simulation,"mixed, both_constant",y follows x,1.0,1,60,120516,139,222000,38,0
+simulation,"mixed, both_fast_change",y follows x,0.05,2,60,59252,42269,222000,0,0
+simulation,"mixed, both_fast_change",y follows x,0.05,1,60,60873,49552,222000,0,0
+simulation,"mixed, both_fast_change",y follows x,0.1,2,60,70547,45998,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.1,1,60,68693,54136,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.25,2,60,87253,41293,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.25,1,60,80449,48585,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.5,2,60,97476,35841,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.5,1,60,89317,38404,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.75,2,60,107521,30012,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,0.75,1,60,99317,26056,222000,20,0
+simulation,"mixed, both_fast_change",y follows x,1.0,2,60,124190,18593,222000,37,0
+simulation,"mixed, both_fast_change",y follows x,1.0,1,60,113959,351,222000,30,0
+simulation,"mixed, scale_offset",y follows x,0.05,2,60,14801,65363,222000,0,0
+simulation,"mixed, scale_offset",y follows x,0.05,1,60,15076,79200,222000,0,0
+simulation,"mixed, scale_offset",y follows x,0.1,2,60,16398,76223,222000,0,0
+simulation,"mixed, scale_offset",y follows x,0.1,1,60,17102,93959,222000,0,2
+simulation,"mixed, scale_offset",y follows x,0.25,2,60,21920,84060,222000,0,0
+simulation,"mixed, scale_offset",y follows x,0.25,1,60,24779,103356,222000,0,9
+simulation,"mixed, scale_offset",y follows x,0.5,2,60,30485,85422,222000,0,1
+simulation,"mixed, scale_offset",y follows x,0.5,1,60,35783,96376,222000,0,8
+simulation,"mixed, scale_offset",y follows x,0.75,2,60,38929,82721,222000,0,1
+simulation,"mixed, scale_offset",y follows x,0.75,1,60,48358,78196,222000,0,0
+simulation,"mixed, scale_offset",y follows x,1.0,2,60,50905,76772,222000,0,1
+simulation,"mixed, scale_offset",y follows x,1.0,1,60,76673,8551,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.05,2,60,24794,45027,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.05,1,60,25579,53880,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.1,2,60,27388,52104,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.1,1,60,27857,62687,222000,0,1
+simulation,"mixed, drift_level",y follows x,0.25,2,60,35307,57952,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.25,1,60,36962,66809,222000,0,1
+simulation,"mixed, drift_level",y follows x,0.5,2,60,48642,61760,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.5,1,60,51893,63367,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.75,2,60,59459,64196,222000,0,0
+simulation,"mixed, drift_level",y follows x,0.75,1,60,65678,50778,222000,0,0
+simulation,"mixed, drift_level",y follows x,1.0,2,60,67113,64753,222000,0,0
+simulation,"mixed, drift_level",y follows x,1.0,1,60,82308,13989,222000,0,0
+simulation,"mixed, mirrored",y follows x,0.05,2,60,26826,67233,222000,0,0
+simulation,"mixed, mirrored",y follows x,0.05,1,60,28199,75874,222000,0,0
+simulation,"mixed, mirrored",y follows x,0.1,2,60,24765,83261,222000,0,0
+simulation,"mixed, mirrored",y follows x,0.1,1,60,23356,94444,222000,0,14
+simulation,"mixed, mirrored",y follows x,0.25,2,60,23258,95547,222000,0,8
+simulation,"mixed, mirrored",y follows x,0.25,1,60,15393,112914,222000,0,35
+simulation,"mixed, mirrored",y follows x,0.5,2,60,22393,101942,222000,0,14
+simulation,"mixed, mirrored",y follows x,0.5,1,60,10427,114854,222000,0,36
+simulation,"mixed, mirrored",y follows x,0.75,2,60,20608,108566,222000,0,24
+simulation,"mixed, mirrored",y follows x,0.75,1,60,5103,115970,222000,0,46
+simulation,"mixed, mirrored",y follows x,1.0,2,60,17661,115923,222000,0,32
+simulation,"mixed, mirrored",y follows x,1.0,1,60,2606,114420,222000,0,40
+simulation,"mixed, position_only",y follows x,0.05,2,60,217661,126,222000,60,0
+simulation,"mixed, position_only",y follows x,0.05,1,60,217631,122,222000,60,0
+simulation,"mixed, position_only",y follows x,0.1,2,60,221558,25,222000,60,0
+simulation,"mixed, position_only",y follows x,0.1,1,60,221472,22,222000,60,0
+simulation,"mixed, position_only",y follows x,0.25,2,60,221654,0,222000,60,0
+simulation,"mixed, position_only",y follows x,0.25,1,60,221561,0,222000,60,0
+simulation,"mixed, position_only",y follows x,0.5,2,60,221659,0,222000,60,0
+simulation,"mixed, position_only",y follows x,0.5,1,60,221566,0,222000,60,0
+simulation,"mixed, position_only",y follows x,0.75,2,60,221659,0,222000,60,0
+simulation,"mixed, position_only",y follows x,0.75,1,60,221566,0,222000,60,0
+simulation,"mixed, position_only",y follows x,1.0,2,60,221659,0,222000,60,0
+simulation,"mixed, position_only",y follows x,1.0,1,60,221566,0,222000,60,0
+simulation,"mixed, unrelated",none,0.05,2,60,36852,58153,222000,0,0
+simulation,"mixed, unrelated",none,0.05,1,60,38789,66637,222000,0,0
+simulation,"mixed, unrelated",none,0.1,2,60,38231,69309,222000,0,0
+simulation,"mixed, unrelated",none,0.1,1,60,37504,80275,222000,0,1
+simulation,"mixed, unrelated",none,0.25,2,60,41071,73405,222000,0,0
+simulation,"mixed, unrelated",none,0.25,1,60,36087,86438,222000,0,5
+simulation,"mixed, unrelated",none,0.5,2,60,46218,71530,222000,0,0
+simulation,"mixed, unrelated",none,0.5,1,60,38694,78924,222000,0,1
+simulation,"mixed, unrelated",none,0.75,2,60,51406,68701,222000,0,0
+simulation,"mixed, unrelated",none,0.75,1,60,40460,69978,222000,0,0
+simulation,"mixed, unrelated",none,1.0,2,60,56416,65542,222000,0,0
+simulation,"mixed, unrelated",none,1.0,1,60,47434,46484,222000,0,0
+simulation,"mixed, zero_delay",none,0.05,2,60,35436,55975,222000,0,0
+simulation,"mixed, zero_delay",none,0.05,1,60,36291,63027,222000,0,0
+simulation,"mixed, zero_delay",none,0.1,2,60,35536,66606,222000,0,0
+simulation,"mixed, zero_delay",none,0.1,1,60,32785,76131,222000,0,2
+simulation,"mixed, zero_delay",none,0.25,2,60,37325,68625,222000,0,0
+simulation,"mixed, zero_delay",none,0.25,1,60,30644,81050,222000,0,5
+simulation,"mixed, zero_delay",none,0.5,2,60,40935,65819,222000,0,0
+simulation,"mixed, zero_delay",none,0.5,1,60,33972,72664,222000,0,0
+simulation,"mixed, zero_delay",none,0.75,2,60,44429,63124,222000,0,0
+simulation,"mixed, zero_delay",none,0.75,1,60,37908,63819,222000,0,0
+simulation,"mixed, zero_delay",none,1.0,2,60,47744,61124,222000,0,0
+simulation,"mixed, zero_delay",none,1.0,1,60,44516,49185,222000,0,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.05,2,30,47404,8385,111000,0,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.05,1,30,48657,9861,111000,0,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.1,2,30,59170,6946,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.1,1,30,59844,7796,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.25,2,30,78769,3422,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.25,1,30,76822,3212,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.5,2,30,91432,360,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.5,1,30,85838,254,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.75,2,30,92601,1,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,0.75,1,30,86530,2,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,1.0,2,30,92603,0,111000,30,0
+several dimensions,"2 dimensions, position and shape",y follows x,1.0,1,30,86530,0,111000,30,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.05,2,30,8368,15044,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.05,1,30,8489,19091,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.1,2,30,11916,18182,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.1,1,30,11734,24081,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.25,2,30,19513,21500,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.25,1,30,17594,29605,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.5,2,30,27582,22686,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.5,1,30,21866,29824,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.75,2,30,33404,22372,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,0.75,1,30,23933,25863,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,1.0,2,30,39725,21118,111000,0,0
+several dimensions,"2 dimensions, shape, one mirror",y follows x,1.0,1,30,37708,4142,111000,0,0
+several dimensions,"2 dimensions, position only",y follows x,0.05,2,30,84052,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.05,1,30,84052,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.1,2,30,103156,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.1,1,30,103156,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.25,2,30,110990,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.25,1,30,110990,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.5,2,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.5,1,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.75,2,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,0.75,1,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,1.0,2,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, position only",y follows x,1.0,1,30,111000,0,111000,30,0
+several dimensions,"2 dimensions, unrelated",none,0.05,2,30,17183,26492,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.05,1,30,18543,28578,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.1,2,30,19819,30762,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.1,1,30,21030,32405,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.25,2,30,23880,33511,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.25,1,30,24220,33746,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.5,2,30,27226,34488,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.5,1,30,25735,33407,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.75,2,30,30128,34224,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,0.75,1,30,25892,30799,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,1.0,2,30,31938,33735,111000,0,0
+several dimensions,"2 dimensions, unrelated",none,1.0,1,30,28591,21375,111000,0,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.05,2,30,55896,4251,111000,16,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.05,1,30,56718,5268,111000,23,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.1,2,30,72131,2992,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.1,1,30,72361,3543,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.25,2,30,93841,817,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.25,1,30,91498,843,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.5,2,30,100508,16,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.5,1,30,96663,19,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.75,2,30,100677,0,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,0.75,1,30,96800,0,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,1.0,2,30,100677,0,111000,30,0
+several dimensions,"3 dimensions, position and shape",y follows x,1.0,1,30,96800,0,111000,30,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.05,2,30,6986,18339,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.05,1,30,9943,20185,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.1,2,30,11149,23285,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.1,1,30,15215,25576,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.25,2,30,18085,28917,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.25,1,30,22211,30674,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.5,2,30,24097,32016,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.5,1,30,25301,31393,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.75,2,30,27772,32933,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,0.75,1,30,26002,28634,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,1.0,2,30,30470,32802,111000,0,0
+several dimensions,"3 dimensions, shape, one mirror",y follows x,1.0,1,30,36257,7863,111000,0,0
+several dimensions,"3 dimensions, position only",y follows x,0.05,2,30,75499,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.05,1,30,75499,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.1,2,30,98959,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.1,1,30,98959,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.25,2,30,110935,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.25,1,30,110935,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.5,2,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.5,1,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.75,2,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,0.75,1,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,1.0,2,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, position only",y follows x,1.0,1,30,111000,0,111000,30,0
+several dimensions,"3 dimensions, unrelated",none,0.05,2,30,15316,25304,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.05,1,30,16607,26936,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.1,2,30,18424,29698,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.1,1,30,19685,30869,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.25,2,30,23149,33460,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.25,1,30,23143,33230,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.5,2,30,26934,35247,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.5,1,30,24738,33302,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.75,2,30,29295,35666,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,0.75,1,30,23439,31804,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,1.0,2,30,30858,34906,111000,0,0
+several dimensions,"3 dimensions, unrelated",none,1.0,1,30,25735,23322,111000,0,0
+fish,trial 01,y follows x,0.05,2,430,20532,16838,256710,0,0
+fish,trial 01,y follows x,0.05,1,430,20749,16410,256710,0,0
+fish,trial 01,y follows x,0.1,2,430,28500,24002,256710,0,3
+fish,trial 01,y follows x,0.1,1,430,28876,22965,256710,0,3
+fish,trial 01,y follows x,0.25,2,430,46718,38780,256710,17,23
+fish,trial 01,y follows x,0.25,1,430,46882,36621,256710,17,23
+fish,trial 01,y follows x,0.5,2,430,75435,57138,256710,93,72
+fish,trial 01,y follows x,0.5,1,430,74156,53504,256710,87,64
+fish,trial 01,y follows x,0.75,2,430,120732,71004,256710,207,105
+fish,trial 01,y follows x,0.75,1,430,114183,66521,256710,186,89
+fish,trial 01,y follows x,1.0,2,430,137500,76410,256710,237,113
+fish,trial 01,y follows x,1.0,1,430,128916,71144,256710,215,98
+fish,trial 02,y follows x,0.05,2,376,19043,8126,224472,0,0
+fish,trial 02,y follows x,0.05,1,376,20162,7633,224472,0,0
+fish,trial 02,y follows x,0.1,2,376,27748,12018,224472,4,1
+fish,trial 02,y follows x,0.1,1,376,29061,11303,224472,4,1
+fish,trial 02,y follows x,0.25,2,376,51710,20955,224472,32,8
+fish,trial 02,y follows x,0.25,1,376,52131,19335,224472,32,8
+fish,trial 02,y follows x,0.5,2,376,90840,32259,224472,138,31
+fish,trial 02,y follows x,0.5,1,376,88924,29958,224472,136,25
+fish,trial 02,y follows x,0.75,2,376,127206,45744,224472,229,55
+fish,trial 02,y follows x,0.75,1,376,122418,40963,224472,230,40
+fish,trial 02,y follows x,1.0,2,376,141465,52964,224472,252,71
+fish,trial 02,y follows x,1.0,1,376,133266,46750,224472,257,63
+fish,trial 03,y follows x,0.05,2,460,23599,15585,274620,0,0
+fish,trial 03,y follows x,0.05,1,460,23824,15112,274620,0,0
+fish,trial 03,y follows x,0.1,2,460,34873,22491,274620,6,2
+fish,trial 03,y follows x,0.1,1,460,35265,21646,274620,6,2
+fish,trial 03,y follows x,0.25,2,460,62560,40214,274620,55,20
+fish,trial 03,y follows x,0.25,1,460,62301,38685,274620,52,19
+fish,trial 03,y follows x,0.5,2,460,104223,64329,274620,167,84
+fish,trial 03,y follows x,0.5,1,460,100708,61153,274620,160,75
+fish,trial 03,y follows x,0.75,2,460,139793,87295,274620,245,135
+fish,trial 03,y follows x,0.75,1,460,133322,81114,274620,240,118
+fish,trial 03,y follows x,1.0,2,460,146717,93053,274620,255,145
+fish,trial 03,y follows x,1.0,1,460,139556,86685,274620,250,136
+fish,trial 04,y follows x,0.05,2,252,11240,8482,150444,0,0
+fish,trial 04,y follows x,0.05,1,252,12004,8046,150444,0,0
+fish,trial 04,y follows x,0.1,2,252,15782,13117,150444,2,1
+fish,trial 04,y follows x,0.1,1,252,16688,12269,150444,2,1
+fish,trial 04,y follows x,0.25,2,252,26025,23192,150444,14,15
+fish,trial 04,y follows x,0.25,1,252,26557,21597,150444,13,15
+fish,trial 04,y follows x,0.5,2,252,42651,34190,150444,69,53
+fish,trial 04,y follows x,0.5,1,252,41253,32328,150444,59,51
+fish,trial 04,y follows x,0.75,2,252,62044,41469,150444,110,58
+fish,trial 04,y follows x,0.75,1,252,57322,39962,150444,92,57
+fish,trial 04,y follows x,1.0,2,252,81710,44468,150444,139,62
+fish,trial 04,y follows x,1.0,1,252,69257,43418,150444,118,62
+fish,trial 05,y follows x,0.05,2,322,19917,6822,192234,0,0
+fish,trial 05,y follows x,0.05,1,322,20516,6345,192234,0,0
+fish,trial 05,y follows x,0.1,2,322,27375,9254,192234,0,0
+fish,trial 05,y follows x,0.1,1,322,28098,8447,192234,0,0
+fish,trial 05,y follows x,0.25,2,322,50261,14399,192234,29,1
+fish,trial 05,y follows x,0.25,1,322,49278,13193,192234,26,2
+fish,trial 05,y follows x,0.5,2,322,77058,24466,192234,136,14
+fish,trial 05,y follows x,0.5,1,322,72748,22785,192234,115,11
+fish,trial 05,y follows x,0.75,2,322,109750,34420,192234,196,42
+fish,trial 05,y follows x,0.75,1,322,99425,31649,192234,174,42
+fish,trial 05,y follows x,1.0,2,322,124116,39291,192234,216,52
+fish,trial 05,y follows x,1.0,1,322,111263,35692,192234,203,48
+fish,trial 06,y follows x,0.05,2,282,19438,9757,168354,0,0
+fish,trial 06,y follows x,0.05,1,282,19621,9742,168354,0,0
+fish,trial 06,y follows x,0.1,2,282,27808,14240,168354,0,4
+fish,trial 06,y follows x,0.1,1,282,27978,14184,168354,0,4
+fish,trial 06,y follows x,0.25,2,282,48018,23327,168354,33,22
+fish,trial 06,y follows x,0.25,1,282,48009,22987,168354,33,22
+fish,trial 06,y follows x,0.5,2,282,73531,34456,168354,133,53
+fish,trial 06,y follows x,0.5,1,282,73293,34054,168354,134,52
+fish,trial 06,y follows x,0.75,2,282,94148,44288,168354,180,71
+fish,trial 06,y follows x,0.75,1,282,93277,43193,168354,180,67
+fish,trial 06,y follows x,1.0,2,282,106225,49933,168354,190,78
+fish,trial 06,y follows x,1.0,1,282,104127,47963,168354,189,75
+fish,trial 07,y follows x,0.05,2,322,16180,16580,288834,0,0
+fish,trial 07,y follows x,0.05,1,322,16130,16279,288834,0,0
+fish,trial 07,y follows x,0.1,2,322,23882,23218,288834,0,0
+fish,trial 07,y follows x,0.1,1,322,23729,22634,288834,0,0
+fish,trial 07,y follows x,0.25,2,322,42642,43318,288834,2,0
+fish,trial 07,y follows x,0.25,1,322,41547,42119,288834,2,0
+fish,trial 07,y follows x,0.5,2,322,71962,72858,288834,34,40
+fish,trial 07,y follows x,0.5,1,322,69280,69945,288834,32,34
+fish,trial 07,y follows x,0.75,2,322,95940,94045,288834,83,70
+fish,trial 07,y follows x,0.75,1,322,91117,88155,288834,77,65
+fish,trial 07,y follows x,1.0,2,322,112088,117611,288834,116,101
+fish,trial 07,y follows x,1.0,1,322,106198,104905,288834,99,91
+fish,trial 08,y follows x,0.05,2,392,21814,13194,234024,0,0
+fish,trial 08,y follows x,0.05,1,392,22120,13328,234024,0,0
+fish,trial 08,y follows x,0.1,2,392,30070,19202,234024,2,0
+fish,trial 08,y follows x,0.1,1,392,30449,19026,234024,2,0
+fish,trial 08,y follows x,0.25,2,392,50367,32802,234024,33,6
+fish,trial 08,y follows x,0.25,1,392,50553,31991,234024,29,6
+fish,trial 08,y follows x,0.5,2,392,80668,53061,234024,129,63
+fish,trial 08,y follows x,0.5,1,392,80675,51570,234024,122,41
+fish,trial 08,y follows x,0.75,2,392,114127,72592,234024,172,119
+fish,trial 08,y follows x,0.75,1,392,113856,69850,234024,177,97
+fish,trial 08,y follows x,1.0,2,392,126455,81867,234024,185,164
+fish,trial 08,y follows x,1.0,1,392,126333,79191,234024,189,145
+fish,trial 09,y follows x,0.05,2,486,27594,18587,290142,0,0
+fish,trial 09,y follows x,0.05,1,486,27981,17901,290142,0,0
+fish,trial 09,y follows x,0.1,2,486,38311,26804,290142,6,0
+fish,trial 09,y follows x,0.1,1,486,39045,25514,290142,6,0
+fish,trial 09,y follows x,0.25,2,486,63998,41471,290142,35,20
+fish,trial 09,y follows x,0.25,1,486,64901,39232,290142,36,20
+fish,trial 09,y follows x,0.5,2,486,103889,61462,290142,163,76
+fish,trial 09,y follows x,0.5,1,486,104344,57474,290142,163,73
+fish,trial 09,y follows x,0.75,2,486,139654,72496,290142,228,93
+fish,trial 09,y follows x,0.75,1,486,138696,67472,290142,227,83
+fish,trial 09,y follows x,1.0,2,486,167851,76815,290142,281,102
+fish,trial 09,y follows x,1.0,1,486,164375,70490,290142,273,90
+fish,trial 10,y follows x,0.05,2,301,11907,6932,179697,0,0
+fish,trial 10,y follows x,0.05,1,301,12376,6480,179697,0,0
+fish,trial 10,y follows x,0.1,2,301,16209,9552,179697,0,0
+fish,trial 10,y follows x,0.1,1,301,16714,8552,179697,0,0
+fish,trial 10,y follows x,0.25,2,301,27086,16405,179697,2,0
+fish,trial 10,y follows x,0.25,1,301,27210,14546,179697,2,0
+fish,trial 10,y follows x,0.5,2,301,46019,26383,179697,39,14
+fish,trial 10,y follows x,0.5,1,301,43063,23503,179697,23,6
+fish,trial 10,y follows x,0.75,2,301,69770,34908,179697,112,38
+fish,trial 10,y follows x,0.75,1,301,63184,30346,179697,87,31
+fish,trial 10,y follows x,1.0,2,301,93197,47924,179697,182,77
+fish,trial 10,y follows x,1.0,1,301,79391,35311,179697,147,50
+fish,trial 11,y follows x,0.05,2,432,22057,11603,257904,0,0
+fish,trial 11,y follows x,0.05,1,432,23454,10976,257904,0,0
+fish,trial 11,y follows x,0.1,2,432,33164,17006,257904,1,1
+fish,trial 11,y follows x,0.1,1,432,34589,16143,257904,1,1
+fish,trial 11,y follows x,0.25,2,432,57637,30656,257904,43,19
+fish,trial 11,y follows x,0.25,1,432,58058,28953,257904,44,19
+fish,trial 11,y follows x,0.5,2,432,95844,47586,257904,147,50
+fish,trial 11,y follows x,0.5,1,432,94302,45489,257904,145,46
+fish,trial 11,y follows x,0.75,2,432,135345,65430,257904,250,88
+fish,trial 11,y follows x,0.75,1,432,131090,61221,257904,232,75
+fish,trial 11,y follows x,1.0,2,432,147318,73662,257904,268,100
+fish,trial 11,y follows x,1.0,1,432,141772,68397,257904,256,90
+fish,trial 12,y follows x,0.05,2,477,26654,14396,284769,0,0
+fish,trial 12,y follows x,0.05,1,477,27653,13678,284769,0,0
+fish,trial 12,y follows x,0.1,2,477,37609,20630,284769,1,1
+fish,trial 12,y follows x,0.1,1,477,38589,19367,284769,1,1
+fish,trial 12,y follows x,0.25,2,477,64753,34933,284769,45,17
+fish,trial 12,y follows x,0.25,1,477,65609,32447,284769,46,17
+fish,trial 12,y follows x,0.5,2,477,113683,51395,284769,207,66
+fish,trial 12,y follows x,0.5,1,477,108165,47468,284769,193,64
+fish,trial 12,y follows x,0.75,2,477,172257,62665,284769,317,95
+fish,trial 12,y follows x,0.75,1,477,160938,55708,284769,282,85
+fish,trial 12,y follows x,1.0,2,477,186922,67900,284769,334,102
+fish,trial 12,y follows x,1.0,1,477,175293,58795,284769,319,88
+fish,trial 13,y follows x,0.05,2,440,25726,11200,262680,0,0
+fish,trial 13,y follows x,0.05,1,440,26272,11167,262680,0,0
+fish,trial 13,y follows x,0.1,2,440,38748,16260,262680,2,1
+fish,trial 13,y follows x,0.1,1,440,39252,16047,262680,2,1
+fish,trial 13,y follows x,0.25,2,440,71472,27167,262680,53,23
+fish,trial 13,y follows x,0.25,1,440,71356,26608,262680,56,23
+fish,trial 13,y follows x,0.5,2,440,121908,38875,262680,260,72
+fish,trial 13,y follows x,0.5,1,440,117817,38380,262680,241,70
+fish,trial 13,y follows x,0.75,2,440,170172,50710,262680,315,90
+fish,trial 13,y follows x,0.75,1,440,164793,50067,262680,310,90
+fish,trial 13,y follows x,1.0,2,440,185606,52484,262680,327,93
+fish,trial 13,y follows x,1.0,1,440,179052,51721,262680,319,94
+fish,trial 14,y follows x,0.05,2,456,18951,18319,272232,0,0
+fish,trial 14,y follows x,0.05,1,456,19933,17500,272232,0,0
+fish,trial 14,y follows x,0.1,2,456,25696,25857,272232,1,0
+fish,trial 14,y follows x,0.1,1,456,27412,24316,272232,1,0
+fish,trial 14,y follows x,0.25,2,456,43623,41744,272232,15,16
+fish,trial 14,y follows x,0.25,1,456,44678,39005,272232,15,16
+fish,trial 14,y follows x,0.5,2,456,71494,61946,272232,96,52
+fish,trial 14,y follows x,0.5,1,456,70397,58013,272232,75,50
+fish,trial 14,y follows x,0.75,2,456,113832,75453,272232,174,93
+fish,trial 14,y follows x,0.75,1,456,109837,70177,272232,163,79
+fish,trial 14,y follows x,1.0,2,456,140315,82992,272232,217,127
+fish,trial 14,y follows x,1.0,1,456,132460,77657,272232,210,110
+fish,trial 15,y follows x,0.05,2,300,9046,7663,179100,0,0
+fish,trial 15,y follows x,0.05,1,300,10257,7264,179100,0,0
+fish,trial 15,y follows x,0.1,2,300,12820,10375,179100,1,0
+fish,trial 15,y follows x,0.1,1,300,14516,9101,179100,1,0
+fish,trial 15,y follows x,0.25,2,300,23187,16576,179100,5,0
+fish,trial 15,y follows x,0.25,1,300,24894,13852,179100,5,0
+fish,trial 15,y follows x,0.5,2,300,46589,21083,179100,48,6
+fish,trial 15,y follows x,0.5,1,300,44143,17283,179100,42,9
+fish,trial 15,y follows x,0.75,2,300,76493,24501,179100,130,22
+fish,trial 15,y follows x,0.75,1,300,68474,20699,179100,111,19
+fish,trial 15,y follows x,1.0,2,300,101659,29642,179100,197,31
+fish,trial 15,y follows x,1.0,1,300,86313,24841,179100,153,29
+fish,trial 16,y follows x,0.05,2,392,20202,12901,234024,0,0
+fish,trial 16,y follows x,0.05,1,392,20771,12402,234024,0,0
+fish,trial 16,y follows x,0.1,2,392,28028,18772,234024,1,0
+fish,trial 16,y follows x,0.1,1,392,28817,17828,234024,1,0
+fish,trial 16,y follows x,0.25,2,392,48487,31217,234024,29,6
+fish,trial 16,y follows x,0.25,1,392,48806,29437,234024,30,6
+fish,trial 16,y follows x,0.5,2,392,77106,49901,234024,105,24
+fish,trial 16,y follows x,0.5,1,392,75114,46430,234024,107,20
+fish,trial 16,y follows x,0.75,2,392,109032,71008,234024,182,83
+fish,trial 16,y follows x,0.75,1,392,104128,64284,234024,174,84
+fish,trial 16,y follows x,1.0,2,392,117566,76725,234024,195,110
+fish,trial 16,y follows x,1.0,1,392,112319,69813,234024,199,110
+fish,trial 17,y follows x,0.05,2,408,19750,8663,243576,0,0
+fish,trial 17,y follows x,0.05,1,408,21015,7813,243576,0,0
+fish,trial 17,y follows x,0.1,2,408,27104,11622,243576,0,0
+fish,trial 17,y follows x,0.1,1,408,28804,10130,243576,0,0
+fish,trial 17,y follows x,0.25,2,408,51580,19788,243576,18,0
+fish,trial 17,y follows x,0.25,1,408,52270,17090,243576,18,0
+fish,trial 17,y follows x,0.5,2,408,94769,28466,243576,147,18
+fish,trial 17,y follows x,0.5,1,408,90991,24252,243576,121,18
+fish,trial 17,y follows x,0.75,2,408,143918,32309,243576,246,23
+fish,trial 17,y follows x,0.75,1,408,137138,28059,243576,232,23
+fish,trial 17,y follows x,1.0,2,408,169182,34043,243576,331,28
+fish,trial 17,y follows x,1.0,1,408,161658,29942,243576,322,28
+fish,trial 18,y follows x,0.05,2,385,24317,8607,229845,0,0
+fish,trial 18,y follows x,0.05,1,385,25064,8587,229845,0,0
+fish,trial 18,y follows x,0.1,2,385,33967,12481,229845,0,0
+fish,trial 18,y follows x,0.1,1,385,34634,12334,229845,0,0
+fish,trial 18,y follows x,0.25,2,385,54208,22102,229845,22,13
+fish,trial 18,y follows x,0.25,1,385,53663,21521,229845,21,13
+fish,trial 18,y follows x,0.5,2,385,93688,33071,229845,149,21
+fish,trial 18,y follows x,0.5,1,385,91376,31522,229845,146,19
+fish,trial 18,y follows x,0.75,2,385,134523,44580,229845,250,44
+fish,trial 18,y follows x,0.75,1,385,131203,41632,229845,249,39
+fish,trial 18,y follows x,1.0,2,385,141079,48387,229845,260,52
+fish,trial 18,y follows x,1.0,1,385,137943,44986,229845,263,43
+fish,trial 19,y follows x,0.05,2,288,11800,9204,171936,0,0
+fish,trial 19,y follows x,0.05,1,288,12280,8680,171936,0,0
+fish,trial 19,y follows x,0.1,2,288,15913,12791,171936,1,1
+fish,trial 19,y follows x,0.1,1,288,16494,11899,171936,1,1
+fish,trial 19,y follows x,0.25,2,288,26710,20731,171936,3,2
+fish,trial 19,y follows x,0.25,1,288,26992,17497,171936,3,2
+fish,trial 19,y follows x,0.5,2,288,47634,29329,171936,64,18
+fish,trial 19,y follows x,0.5,1,288,44260,23424,171936,47,8
+fish,trial 19,y follows x,0.75,2,288,70021,36852,171936,113,31
+fish,trial 19,y follows x,0.75,1,288,63253,29703,171936,92,15
+fish,trial 19,y follows x,1.0,2,288,83620,48480,171936,146,62
+fish,trial 19,y follows x,1.0,1,288,73368,33344,171936,121,22
+fish,trial 20,y follows x,0.05,2,400,19644,11604,310400,0,0
+fish,trial 20,y follows x,0.05,1,400,21035,10107,310400,0,0
+fish,trial 20,y follows x,0.1,2,400,28978,16933,310400,0,0
+fish,trial 20,y follows x,0.1,1,400,30625,14503,310400,0,0
+fish,trial 20,y follows x,0.25,2,400,54108,30005,310400,1,3
+fish,trial 20,y follows x,0.25,1,400,54243,26950,310400,1,3
+fish,trial 20,y follows x,0.5,2,400,91221,44605,310400,66,14
+fish,trial 20,y follows x,0.5,1,400,88418,40477,310400,47,10
+fish,trial 20,y follows x,0.75,2,400,129622,62684,310400,162,54
+fish,trial 20,y follows x,0.75,1,400,125135,53535,310400,149,36
+fish,trial 20,y follows x,1.0,2,400,174435,76476,310400,233,83
+fish,trial 20,y follows x,1.0,1,400,157941,60720,310400,219,52
+fish,trial 21,y follows x,0.05,2,486,29641,9142,290142,0,0
+fish,trial 21,y follows x,0.05,1,486,30423,8343,290142,0,0
+fish,trial 21,y follows x,0.1,2,486,42327,12776,290142,9,0
+fish,trial 21,y follows x,0.1,1,486,43314,11422,290142,9,0
+fish,trial 21,y follows x,0.25,2,486,70178,21919,290142,51,1
+fish,trial 21,y follows x,0.25,1,486,70468,19746,290142,51,1
+fish,trial 21,y follows x,0.5,2,486,114378,42896,290142,201,54
+fish,trial 21,y follows x,0.5,1,486,111660,35706,290142,195,41
+fish,trial 21,y follows x,0.75,2,486,170898,61021,290142,312,101
+fish,trial 21,y follows x,0.75,1,486,162379,48993,290142,292,73
+fish,trial 21,y follows x,1.0,2,486,187956,69971,290142,326,118
+fish,trial 21,y follows x,1.0,1,486,178314,54781,290142,314,77
+fish,trial 22,y follows x,0.05,2,416,25336,11232,248352,0,0
+fish,trial 22,y follows x,0.05,1,416,25572,11118,248352,0,0
+fish,trial 22,y follows x,0.1,2,416,34657,16360,248352,1,0
+fish,trial 22,y follows x,0.1,1,416,34827,16135,248352,1,0
+fish,trial 22,y follows x,0.25,2,416,57786,27929,248352,21,9
+fish,trial 22,y follows x,0.25,1,416,57698,27186,248352,21,8
+fish,trial 22,y follows x,0.5,2,416,101649,45322,248352,169,57
+fish,trial 22,y follows x,0.5,1,416,100980,43968,248352,169,58
+fish,trial 22,y follows x,0.75,2,416,136477,58925,248352,238,88
+fish,trial 22,y follows x,0.75,1,416,135234,57114,248352,238,85
+fish,trial 22,y follows x,1.0,2,416,151784,64942,248352,266,100
+fish,trial 22,y follows x,1.0,1,416,150585,61908,248352,263,96
+fish,trial 23,y follows x,0.05,2,459,22432,13708,274023,0,0
+fish,trial 23,y follows x,0.05,1,459,23253,12948,274023,0,0
+fish,trial 23,y follows x,0.1,2,459,32045,18863,274023,1,1
+fish,trial 23,y follows x,0.1,1,459,32941,17358,274023,1,1
+fish,trial 23,y follows x,0.25,2,459,56856,29902,274023,14,11
+fish,trial 23,y follows x,0.25,1,459,57008,26730,274023,15,10
+fish,trial 23,y follows x,0.5,2,459,95086,41425,274023,146,44
+fish,trial 23,y follows x,0.5,1,459,93694,36046,274023,129,35
+fish,trial 23,y follows x,0.75,2,459,140628,49413,274023,264,61
+fish,trial 23,y follows x,0.75,1,459,135989,42273,274023,257,51
+fish,trial 23,y follows x,1.0,2,459,161788,53710,274023,302,64
+fish,trial 23,y follows x,1.0,1,459,152746,46764,274023,283,52
+fish,trial 24,y follows x,0.05,2,368,11927,5938,219696,0,0
+fish,trial 24,y follows x,0.05,1,368,13808,5497,219696,0,0
+fish,trial 24,y follows x,0.1,2,368,17185,8259,219696,0,0
+fish,trial 24,y follows x,0.1,1,368,19032,7428,219696,0,0
+fish,trial 24,y follows x,0.25,2,368,30737,14026,219696,2,1
+fish,trial 24,y follows x,0.25,1,368,32259,10680,219696,2,1
+fish,trial 24,y follows x,0.5,2,368,61599,17153,219696,67,8
+fish,trial 24,y follows x,0.5,1,368,56630,13456,219696,41,9
+fish,trial 24,y follows x,0.75,2,368,103842,20540,219696,193,13
+fish,trial 24,y follows x,0.75,1,368,87341,15414,219696,159,12
+fish,trial 24,y follows x,1.0,2,368,136483,24573,219696,253,19
+fish,trial 24,y follows x,1.0,1,368,109445,17230,219696,206,13
+camels,related,y follows x,0.05,2,90,30826,145082,591750,0,0
+camels,related,y follows x,0.05,1,90,27526,233721,591750,0,9
+camels,related,y follows x,0.1,2,90,41033,159059,591750,0,0
+camels,related,y follows x,0.1,1,90,34242,265507,591750,0,29
+camels,related,y follows x,0.25,2,90,65920,170027,591750,0,0
+camels,related,y follows x,0.25,1,90,50108,284598,591750,0,42
+camels,related,y follows x,0.5,2,90,103438,172658,591750,0,0
+camels,related,y follows x,0.5,1,90,71698,274516,591750,0,34
+camels,related,y follows x,0.75,2,90,141989,170187,591750,1,1
+camels,related,y follows x,0.75,1,90,85812,244588,591750,0,12
+camels,related,y follows x,1.0,2,90,207625,142259,591750,9,1
+camels,related,y follows x,1.0,1,90,125108,74817,591750,2,2
+camels,unrelated,none,0.05,2,180,55300,299101,1183500,0,0
+camels,unrelated,none,0.05,1,180,50161,470132,1183500,0,21
+camels,unrelated,none,0.1,2,180,72985,332435,1183500,0,0
+camels,unrelated,none,0.1,1,180,62839,533431,1183500,0,60
+camels,unrelated,none,0.25,2,180,118530,355762,1183500,0,0
+camels,unrelated,none,0.25,1,180,93307,573445,1183500,0,92
+camels,unrelated,none,0.5,2,180,190703,363601,1183500,0,0
+camels,unrelated,none,0.5,1,180,135448,558674,1183500,0,75
+camels,unrelated,none,0.75,2,180,264809,359013,1183500,2,2
+camels,unrelated,none,0.75,1,180,164120,501905,1183500,2,30
+camels,unrelated,none,1.0,2,180,379277,317823,1183500,11,2
+camels,unrelated,none,1.0,1,180,225910,196877,1183500,4,5
+baboons,"others follow ID 3, steps 1-100",y follows x,0.05,2,15,74,41,1500,0,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.05,1,15,101,37,1500,0,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.1,2,15,101,69,1500,0,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.1,1,15,135,69,1500,0,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.25,2,15,270,74,1500,1,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.25,1,15,226,69,1500,1,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.5,2,15,529,122,1500,5,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.5,1,15,414,107,1500,2,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.75,2,15,1148,115,1500,14,0
+baboons,"others follow ID 3, steps 1-100",y follows x,0.75,1,15,700,98,1500,6,0
+baboons,"others follow ID 3, steps 1-100",y follows x,1.0,2,15,1164,115,1500,14,0
+baboons,"others follow ID 3, steps 1-100",y follows x,1.0,1,15,689,98,1500,7,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.05,2,15,20,0,1515,0,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.05,1,15,19,0,1515,0,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.1,2,15,32,0,1515,0,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.1,1,15,31,0,1515,0,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.25,2,15,98,0,1515,1,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.25,1,15,86,0,1515,1,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.5,2,15,364,0,1515,4,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.5,1,15,345,0,1515,4,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.75,2,15,898,0,1515,9,0
+baboons,"others follow ID 1, steps 200-300",y follows x,0.75,1,15,879,0,1515,9,0
+baboons,"others follow ID 1, steps 200-300",y follows x,1.0,2,15,1515,0,1515,15,0
+baboons,"others follow ID 1, steps 200-300",y follows x,1.0,1,15,1489,0,1515,15,0
+real pairs,yellowstone,y follows x,0.05,2,1,1671,1872,20544,0,0
+real pairs,yellowstone,y follows x,0.05,1,1,1612,2055,20544,0,0
+real pairs,yellowstone,y follows x,0.1,2,1,2010,2123,20544,0,0
+real pairs,yellowstone,y follows x,0.1,1,1,1971,2220,20544,0,0
+real pairs,yellowstone,y follows x,0.25,2,1,3683,3757,20544,0,0
+real pairs,yellowstone,y follows x,0.25,1,1,4357,3150,20544,0,0
+real pairs,yellowstone,y follows x,0.5,2,1,5307,4666,20544,0,0
+real pairs,yellowstone,y follows x,0.5,1,1,7058,2996,20544,0,0
+real pairs,yellowstone,y follows x,0.75,2,1,8572,5416,20544,0,0
+real pairs,yellowstone,y follows x,0.75,1,1,9572,3875,20544,0,0
+real pairs,yellowstone,y follows x,1.0,2,1,10791,5518,20544,1,0
+real pairs,yellowstone,y follows x,1.0,1,1,11826,2931,20544,1,0
+real pairs,potomac,y follows x,0.05,2,1,2382,1484,8759,0,0
+real pairs,potomac,y follows x,0.05,1,1,2451,1587,8759,0,0
+real pairs,potomac,y follows x,0.1,2,1,2758,1603,8759,0,0
+real pairs,potomac,y follows x,0.1,1,1,2737,1698,8759,0,0
+real pairs,potomac,y follows x,0.25,2,1,3344,1541,8759,0,0
+real pairs,potomac,y follows x,0.25,1,1,3158,1523,8759,0,0
+real pairs,potomac,y follows x,0.5,2,1,3626,1402,8759,0,0
+real pairs,potomac,y follows x,0.5,1,1,3320,1422,8759,0,0
+real pairs,potomac,y follows x,0.75,2,1,3731,1333,8759,0,0
+real pairs,potomac,y follows x,0.75,1,1,3426,1253,8759,0,0
+real pairs,potomac,y follows x,1.0,2,1,4066,1176,8759,0,0
+real pairs,potomac,y follows x,1.0,1,1,3852,370,8759,0,0
+real pairs,furnace,y follows x,0.05,2,1,18,28,296,0,0
+real pairs,furnace,y follows x,0.05,1,1,25,34,296,0,0
+real pairs,furnace,y follows x,0.1,2,1,31,33,296,0,0
+real pairs,furnace,y follows x,0.1,1,1,37,41,296,0,0
+real pairs,furnace,y follows x,0.25,2,1,34,40,296,0,0
+real pairs,furnace,y follows x,0.25,1,1,38,65,296,0,0
+real pairs,furnace,y follows x,0.5,2,1,50,48,296,0,0
+real pairs,furnace,y follows x,0.5,1,1,54,86,296,0,0
+real pairs,furnace,y follows x,0.75,2,1,65,50,296,0,0
+real pairs,furnace,y follows x,0.75,1,1,47,104,296,0,0
+real pairs,furnace,y follows x,1.0,2,1,67,55,296,0,0
+real pairs,furnace,y follows x,1.0,1,1,15,145,296,0,0

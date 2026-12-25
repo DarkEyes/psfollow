@@ -1,0 +1,4 @@
+case,true_direction,pair,tops_right,tops_wrong,tops_cells,tops_call,tops_mixed_right,tops_mixed_wrong,tops_mixed_cells,tops_mixed_call
+yellowstone,y follows x,yellowstone,15936,3648,20544,1,15936,3648,20544,1
+potomac,y follows x,potomac,5472,0,8759,1,5040,96,8759,1
+furnace,y follows x,furnace,0,54,296,0,228,0,296,1

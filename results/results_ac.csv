@@ -1,0 +1,20 @@
+data,group,true_direction,pairs,right,wrong,cells,calls_right,calls_wrong,median_lag,windows
+simulation,"clear, both",y follows x,60,222000,0,222000,60,0,10.0,5:48 12:12
+simulation,"clear, shape_only",y follows x,60,222000,0,222000,60,0,10.0,5:1 12:59
+simulation,"clear, shape_mirrored",y follows x,60,69090,144430,222000,15,42,-5.0,5:60
+simulation,"clear, position_only",y follows x,60,114290,91640,222000,30,24,7.0,5:60
+simulation,"clear, neither",none,60,87560,121810,222000,23,34,-11.0,5:60
+simulation,"clear, equivalent",none,60,0,0,222000,0,0,0.0,5:60
+simulation,"mixed, both_constant",y follows x,60,199820,12850,222000,57,1,10.0,5:57 12:3
+simulation,"mixed, both_fast_change",y follows x,60,180500,31040,222000,52,7,10.0,5:60
+simulation,"mixed, scale_offset",y follows x,60,220130,660,222000,60,0,10.0,5:40 12:20
+simulation,"mixed, drift_level",y follows x,60,190250,21140,222000,53,4,10.0,5:60
+simulation,"mixed, mirrored",y follows x,60,80540,126130,222000,19,35,-5.0,5:60
+simulation,"mixed, position_only",y follows x,60,146660,51870,222000,40,12,10.0,5:53 12:6 25:1
+simulation,"mixed, unrelated",none,60,110580,98080,222000,31,25,3.0,5:60
+simulation,"mixed, zero_delay",none,60,38430,34440,222000,9,4,0.0,5:60
+camels,related,y follows x,90,223590,3195,591750,32,0,0.0,5:67 12:16 25:4 50:3
+camels,unrelated,none,180,500265,553290,1183500,71,85,-2.0,5:35 12:49 25:71 50:25
+real pairs,potomac,y follows x,1,5927,912,8759,1,0,8.0,12:1
+real pairs,furnace,y follows x,1,0,180,296,0,1,-4.0,5:1
+real pairs,yellowstone,y follows x,1,19488,0,20544,1,0,38.0,5:1

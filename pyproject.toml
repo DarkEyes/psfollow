@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psfollow"
+dynamic = ["version"]
+description = "PS-Follow (Position and Shape Following): who follows whom in a pair of time series, with what delay, and in which sense"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Anonymous authors" }]
+keywords = ["time series", "following relation", "lead-lag", "time delay", "leadership", "dynamic time warping"]
+dependencies = ["numpy>=1.22"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Topic :: Scientific/Engineering",
+]
+
+[tool.setuptools]
+packages = ["psfollow"]
+
+[tool.setuptools.package-data]
+psfollow = ["data/*.npz"]
+
+[tool.setuptools.dynamic]
+version = { attr = "psfollow.__version__" }
