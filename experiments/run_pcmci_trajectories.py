@@ -1,15 +1,18 @@
 """The baselines PCMCI and PCMCI+ on the fish and the baboons (trajectories, two dimensions).
 Usage, from this folder. No path needs editing. Needs numpy, scipy, and tigramite.
   python3 run_pcmci_trajectories.py            fish and baboons (about 10 minutes on two cores)
+  python3 run_pcmci_trajectories.py all        PCMCI+ on all 9,330 labeled fish pairs (about 30 minutes on two cores)
   python3 run_pcmci_trajectories.py summary    the tables from the result files that are there
 
 PCMCI and PCMCI+ (baselines/pcmci_base.py) give one direction per pair. Each series is one variable with two dimensions.
 Fish: lags up to 30 on the whole trial, on 40 labeled pairs per trial chosen at random (seed 9000 + trial). run_fish.py
 scores PS-Follow, the DTW following relation, and cross correlation on the same sample (its columns sample_right_* and
 sample_wrong_*). The methods take about 0.5 s per pair, so the sample has 960 of the 9,330 pairs.
+With the word all, PCMCI+ alone runs on every labeled fish pair, with the same settings.
 Baboons: lags up to 9 on the scored interval, all 15 pairs of each known answer.
 A right call is "the other follows the leader". A wrong call is the reverse direction.
-Writes ../results/results_pcmci_fish.csv (one row per trial) and ../results/results_pcmci_baboons.csv."""
+Writes ../results/results_pcmci_fish.csv (one row per trial) and ../results/results_pcmci_baboons.csv.
+With the word all, writes ../results/results_pcmciplus_fish_all_pairs.csv (one row per trial)."""
 import csv
 import glob
 import os
@@ -42,6 +45,14 @@ def fish_trial(path, delta=30):
         c = np.array([fn(S[pairs[n][0]], S[pairs[n][1]], delta)["direction"] for n in pick])
         row[f"{name}_right"], row[f"{name}_wrong"] = int(np.sum(c == 1)), int(np.sum(c == -1))
     return row
+
+
+def fish_trial_all(path, delta=30):
+    """PCMCI+ on every labeled pair of one trial."""
+    from baselines import pcmci_base
+    S, pairs = F.load_trial(path, 1)
+    c = np.array([pcmci_base.analyze_plus(S[p[0]], S[p[1]], delta)["direction"] for p in pairs])
+    return dict(trial=F.trial_id(path), pairs=len(pairs), pcmciplus_right=int(np.sum(c == 1)), pcmciplus_wrong=int(np.sum(c == -1)))
 
 
 def baboons(delta=9):
@@ -86,6 +97,12 @@ def summary():
         for m in METHODS:
             right, wrong = sum(int(r[m + "_right"]) for r in R), sum(int(r[m + "_wrong"]) for r in R)
             print(f"   {m:10s} {prf(right, wrong, n)}   ({right} right, {wrong} wrong)")
+    path = os.path.join(OUT, "results_pcmciplus_fish_all_pairs.csv")
+    if os.path.exists(path):
+        R = list(csv.DictReader(open(path)))
+        n, right, wrong = sum(int(r["pairs"]) for r in R), sum(int(r["pcmciplus_right"]) for r in R), sum(int(r["pcmciplus_wrong"]) for r in R)
+        print(f"== Fish, calls over pairs (precision / recall / F1): all {n} labeled pairs, {len(R)} trials")
+        print(f"   {'pcmciplus':10s} {prf(right, wrong, n)}   ({right} right, {wrong} wrong)")
     path = os.path.join(OUT, "results_pcmci_baboons.csv")
     if os.path.exists(path):
         for r in csv.DictReader(open(path)):
@@ -98,6 +115,12 @@ if __name__ == "__main__":
         summary()
         sys.exit(0)
     files = sorted(glob.glob(os.path.join(DATA, "fish", "TrajectoryXY*.mat")), key=F.trial_id)
+    if len(sys.argv) > 1 and sys.argv[1] == "all":
+        with Pool(min(4, os.cpu_count() or 1)) as pool:
+            rows = pool.map(fish_trial_all, files, chunksize=1)
+        save("results_pcmciplus_fish_all_pairs.csv", sorted(rows, key=lambda r: r["trial"]))
+        summary()
+        sys.exit(0)
     with Pool(min(4, os.cpu_count() or 1)) as pool:
         rows = pool.map(fish_trial, files, chunksize=1)
     save("results_pcmci_fish.csv", rows)

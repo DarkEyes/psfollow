@@ -27,6 +27,7 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | Simulation: PS-Follow, DTW relation, cross correlation, TOPS, PCMCI+ | `python3 run_simulation.py` | simulation | 5 minutes on two cores |
 | Fish and baboons | `python3 run_fish.py` | fish, baboon | 30 seconds |
 | PCMCI and PCMCI+ on the fish and the baboons | `python3 run_pcmci_trajectories.py` | fish, baboon | 10 minutes on two cores |
+| PCMCI+ on all 9,330 labeled fish pairs | `python3 run_pcmci_trajectories.py all` | fish | 30 minutes on two cores |
 | Fish with another maximum delay | `python3 run_fish.py 45`, `python3 run_fish.py 60` | fish | 30 seconds each |
 | Fish at a level k of rough resolution | `python3 run_fish.py 30 5` | fish | 20 seconds |
 | Three real pairs | `python3 run_real_shape.py` | single pairs | 10 seconds |
@@ -51,12 +52,14 @@ Every script runs from any folder, for example `python3 experiments/run_fish.py`
 | Figures of the paper | `python3 plot_paper_figures.py` | baboon, single pairs, camels | one minute, after the two runs above |
 | VLTE | in R: `source("experiments/run_vlte_all.R")` | simulation, single pairs, camels | hours |
 | Moirai | `python3 run_moirai.py`, `python3 run_moirai_real.py`, or the notebook | simulation, single pairs, camels | minutes per 100 pairs on a GPU |
+| Moirai on the baboons and on 960 fish pairs | `python3 run_moirai_trajectories.py --model moirai-1.0-R-large`, or the second notebook | fish, baboon | 3.2 hours on a T4 GPU |
 | The example dataset of the package | `python3 export_baboons.py` | baboon | seconds |
 
 - **Fixed values.** The segment length is h = delta and the penalty is lambda = 1, for both searches and for every dataset. No calibration runs.
 - **Seeds.** Every script uses fixed seeds.
 - **Where the results were produced.** In Linux.
 - **The notebook.** `notebooks/PS_Follow_Moirai_Colab.ipynb` clones this repository on Colab and runs the Moirai baseline on a GPU.
+- **The second notebook.** `notebooks/PS_Follow_Moirai_Trajectories_Colab.ipynb` runs the Moirai baseline on the baboons and on a sample of the fish, in the same way. It runs with Run all.
 
 Baselines
 ----------------------------------------------------------------------------------
