@@ -303,9 +303,20 @@ This repository also holds everything behind the results of PS-Follow: the basel
 
 Citation
 ----------------------------------------------------------------------------------
-The paper on PS-Follow is in preparation. Until then, please cite this repository.
+If you use PS-Follow, then please cite the paper.
 
-Chainarong Amornbunchornvej (2026). psfollow: Position and Shape Following (PS-Follow) for Time Series. https://github.com/DarkEyes/psfollow
+Chainarong Amornbunchornvej (2026). PS-Follow: Inferring Who Follows Whom in Time Series from Position and Shape. alphaXiv. doi:10.83249/bxen-ba81. https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape
+
+```bibtex
+@misc{2612.ps-follow-time-series-position-shape,
+      title={PS-Follow: Inferring Who Follows Whom in Time Series from Position and Shape},
+      author={Chainarong Amornbunchornvej},
+      year={2026},
+      publisher={alphaXiv},
+      doi={10.83249/bxen-ba81},
+      url={https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape},
+}
+```
 
 Related work by the author:
 
