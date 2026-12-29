@@ -319,7 +319,9 @@ float(np.nanmedian(res["delay"]))
 res["shape"]["p_value"], res["position"]["p_value"]
 <span class="out">(0.05, 0.75)</span></pre>
 <p>PS-Follow finds the mirror and the lag of 10 time steps. The argument <code>delta</code> is the maximum lag, and the package calls the lag <code>delay</code>.</p>
-<p>The <a href="https://github.com/DarkEyes/psfollow#readme">README</a> has more examples: a pair of baboons, many pairs of one dataset, long series at a rough resolution, and a table of every output.</p>
+<h3>How to choose <code>delta</code></h3>
+<p><code>delta</code> = the longest plausible lag, divided by the time between two readings. Example. Two gauges lie on one river. Each gauge gives one reading every 15 minutes. A flood wave needs about 6 to 18 hours from the upper gauge to the lower gauge. Hence, the longest plausible lag is 24 hours. 24 hours has 1,440 minutes, or 96 time steps in this setting (one time step is 15 minutes). Hence, <code>delta = 96</code>.</p>
+<p>The <a href="https://github.com/DarkEyes/psfollow#readme">README</a> says more on how to choose <code>delta</code>, and it lists the other settings with their defaults. It also has more examples: a pair of baboons, many pairs of one dataset, long series at a rough resolution, and a table of every output.</p>
 </div>
 </section>
 
