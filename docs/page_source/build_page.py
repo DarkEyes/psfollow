@@ -78,6 +78,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--follow);outline-off
 main{max-width:66rem;margin:0 auto;padding:0 1.4rem}
 .col{max-width:41rem}
 header.top{padding:3.6rem 0 1.4rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 18.5rem;gap:2.6rem;align-items:center}
+.film{margin:0}
+.film video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:12px;background:#0f2038}
+.film figcaption{font-family:var(--ui);font-size:.86rem;margin-top:.5rem}
 h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.02;margin:0 0 1.1rem;letter-spacing:-.015em;font-weight:700}
 .lead{font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.32;margin:0 0 1rem;max-width:34rem}
 .sub{color:var(--soft);margin:0 0 1.6rem;max-width:36rem}
@@ -164,7 +168,7 @@ footer p{max-width:41rem}
 .strip .v{margin:.35rem 0 0;font-size:.93rem;line-height:1.5;font-variant-numeric:tabular-nums}
 .strip .tag{display:inline-block;border-radius:999px;padding:.1rem .65rem;font-weight:600;font-size:.86rem;color:#fff;background:var(--k);white-space:nowrap}
 .strip .tag.off{background:var(--k-none)}
-@media (max-width:900px){.demo-test-main{grid-template-columns:1fr}.demo-main{grid-template-columns:1fr}.demo-card{order:-1}.demo-row .gap{display:none}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:1.8rem}.film{max-width:21rem}.demo-test-main{grid-template-columns:1fr}.demo-main{grid-template-columns:1fr}.demo-card{order:-1}.demo-row .gap{display:none}}
 @media (max-width:760px){body{font-size:1.05rem}.kinds{grid-template-columns:1fr;max-width:26rem}header.top{padding-top:2.4rem}}
 </style>
 </head>
@@ -176,6 +180,8 @@ footer p{max-width:41rem}
 </nav></div>
 <main id="top">
 <header class="top">
+<div class="hero">
+<div class="intro">
 <h1>PS-Follow</h1>
 <p class="lead">Who follows whom in a pair of time series, with what lag, and in which sense.</p>
 <p class="sub">PS-Follow, short for Position and Shape Following, is a Python package. You set one value, the maximum lag.</p>
@@ -184,6 +190,15 @@ footer p{max-width:41rem}
 <a class="btn" href="https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape">Paper on alphaXiv</a>
 <a class="btn" href="https://github.com/DarkEyes/psfollow">Code on GitHub</a>
 <a class="btn" href="https://pypi.org/project/psfollow/">Package on PyPI</a>
+</div>
+</div>
+<figure class="film">
+<video controls playsinline preload="metadata" poster="media/ps-follow-cover.jpg" width="1080" height="1350" aria-label="Video: the three kinds of following on real data">
+<source src="media/ps-follow.mp4" type="video/mp4">
+<a href="media/ps-follow.mp4">Watch the video (MP4, 34 seconds)</a>
+</video>
+<figcaption>The three kinds of following on real data. 34 seconds, with sound.</figcaption>
+</figure>
 </div>
 <ul class="kinds">
 <li>__SVG_POSITION__<h3>Following in position</h3><p>The follower takes the same values, later.<br><span class="formula">W(t) = U(t − d)</span></p></li>

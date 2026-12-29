@@ -24,6 +24,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--follow);outline-off
 main{max-width:66rem;margin:0 auto;padding:0 1.4rem}
 .col{max-width:41rem}
 header.top{padding:3.6rem 0 1.4rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 18.5rem;gap:2.6rem;align-items:center}
+.film{margin:0}
+.film video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:12px;background:#0f2038}
+.film figcaption{font-family:var(--ui);font-size:.86rem;margin-top:.5rem}
 h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.02;margin:0 0 1.1rem;letter-spacing:-.015em;font-weight:700}
 .lead{font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.32;margin:0 0 1rem;max-width:34rem}
 .sub{color:var(--soft);margin:0 0 1.6rem;max-width:36rem}
@@ -110,7 +114,7 @@ footer p{max-width:41rem}
 .strip .v{margin:.35rem 0 0;font-size:.93rem;line-height:1.5;font-variant-numeric:tabular-nums}
 .strip .tag{display:inline-block;border-radius:999px;padding:.1rem .65rem;font-weight:600;font-size:.86rem;color:#fff;background:var(--k);white-space:nowrap}
 .strip .tag.off{background:var(--k-none)}
-@media (max-width:900px){.demo-test-main{grid-template-columns:1fr}.demo-main{grid-template-columns:1fr}.demo-card{order:-1}.demo-row .gap{display:none}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:1.8rem}.film{max-width:21rem}.demo-test-main{grid-template-columns:1fr}.demo-main{grid-template-columns:1fr}.demo-card{order:-1}.demo-row .gap{display:none}}
 @media (max-width:760px){body{font-size:1.05rem}.kinds{grid-template-columns:1fr;max-width:26rem}header.top{padding-top:2.4rem}}
 </style>
 </head>
@@ -122,6 +126,8 @@ footer p{max-width:41rem}
 </nav></div>
 <main id="top">
 <header class="top">
+<div class="hero">
+<div class="intro">
 <h1>PS-Follow</h1>
 <p class="lead">Who follows whom in a pair of time series, with what lag, and in which sense.</p>
 <p class="sub">PS-Follow, short for Position and Shape Following, is a Python package. You set one value, the maximum lag.</p>
@@ -130,6 +136,15 @@ footer p{max-width:41rem}
 <a class="btn" href="https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape">Paper on alphaXiv</a>
 <a class="btn" href="https://github.com/DarkEyes/psfollow">Code on GitHub</a>
 <a class="btn" href="https://pypi.org/project/psfollow/">Package on PyPI</a>
+</div>
+</div>
+<figure class="film">
+<video controls playsinline preload="metadata" poster="media/ps-follow-cover.jpg" width="1080" height="1350" aria-label="Video: the three kinds of following on real data">
+<source src="media/ps-follow.mp4" type="video/mp4">
+<a href="media/ps-follow.mp4">Watch the video (MP4, 34 seconds)</a>
+</video>
+<figcaption>The three kinds of following on real data. 34 seconds, with sound.</figcaption>
+</figure>
 </div>
 <ul class="kinds">
 <li><svg viewBox="0 0 320 196" role="img" aria-label="position: a leader and its follower over time"><path d="M8.0,84.3 L10.0,85.3 L12.1,85.7 L14.1,85.5 L16.2,84.5 L18.2,83.0 L20.2,80.8 L22.3,78.2 L24.3,75.2 L26.4,71.9 L28.4,68.6 L30.4,65.3 L32.5,62.3 L34.5,59.8 L36.6,57.7 L38.6,56.3 L40.6,55.7 L42.7,55.9 L44.7,56.9 L46.8,58.7 L48.8,61.2 L50.8,64.3 L52.9,68.1 L54.9,72.2 L57.0,76.6 L59.0,81.1 L61.0,85.6 L63.1,90.1 L65.1,94.3 L67.2,98.2 L69.2,101.7 L71.2,104.9 L73.3,107.8 L75.3,110.4 L77.4,112.7 L79.4,114.8 L81.4,116.9 L83.5,118.9 L85.5,121.1 L87.6,123.4 L89.6,125.9 L91.7,128.7 L93.7,131.7 L95.7,135.0 L97.8,138.4 L99.8,142.0 L101.9,145.6 L103.9,149.0 L105.9,152.2 L108.0,155.0 L110.0,157.3 L112.1,159.0 L114.1,159.9 L116.1,160.0 L118.2,159.2 L120.2,157.6 L122.3,155.1 L124.3,151.9 L126.3,147.9 L128.4,143.4 L130.4,138.5 L132.5,133.3 L134.5,128.1 L136.5,123.0 L138.6,118.1 L140.6,113.6 L142.7,109.6 L144.7,106.3 L146.7,103.6 L148.8,101.5 L150.8,100.2 L152.9,99.5 L154.9,99.3 L156.9,99.5 L159.0,100.1 L161.0,100.9 L163.1,101.7 L165.1,102.4 L167.1,103.0 L169.2,103.4 L171.2,103.4 L173.3,103.1 L175.3,102.4 L177.3,101.4 L179.4,100.0 L181.4,98.5 L183.5,96.8 L185.5,95.1 L187.5,93.5 L189.6,92.0 L191.6,90.8 L193.7,89.9 L195.7,89.4 L197.7,89.2 L199.8,89.3 L201.8,89.8 L203.9,90.5 L205.9,91.3 L207.9,92.2 L210.0,93.0 L212.0,93.5 L214.1,93.6 L216.1,93.3 L218.1,92.4 L220.2,90.9 L222.2,88.7 L224.3,85.8 L226.3,82.3 L228.3,78.2 L230.4,73.6 L232.4,68.7 L234.5,63.6 L236.5,58.4 L238.6,53.4 L240.6,48.6 L242.6,44.4 L244.7,40.7 L246.7,37.8 L248.8,35.7 L250.8,34.4 L252.8,34.0 L254.9,34.4 L256.9,35.7 L259.0,37.6 L261.0,40.2 L263.0,43.2 L265.1,46.6 L267.1,50.1 L269.2,53.8 L271.2,57.4 L273.2,60.8 L275.3,64.1 L277.3,67.1 L279.4,69.8 L281.4,72.3 L283.4,74.6 L285.5,76.7 L287.5,78.8 L289.6,80.9 L291.6,83.1 L293.6,85.5 L295.7,88.2 L297.7,91.2 L299.8,94.5 L301.8,98.2 L303.8,102.3 L305.9,106.6 L307.9,111.0 L310.0,115.6 L312.0,120.1" fill="none" stroke="#1b5cab" stroke-width="2.4" stroke-linejoin="round"/><path d="M8.0,63.1 L10.0,63.0 L12.1,63.3 L14.1,64.0 L16.2,65.2 L18.2,66.8 L20.2,68.7 L22.3,70.9 L24.3,73.4 L26.4,75.9 L28.4,78.4 L30.4,80.7 L32.5,82.7 L34.5,84.3 L36.6,85.3 L38.6,85.7 L40.6,85.5 L42.7,84.5 L44.7,83.0 L46.8,80.8 L48.8,78.2 L50.8,75.2 L52.9,71.9 L54.9,68.6 L57.0,65.3 L59.0,62.3 L61.0,59.8 L63.1,57.7 L65.1,56.3 L67.2,55.7 L69.2,55.9 L71.2,56.9 L73.3,58.7 L75.3,61.2 L77.4,64.3 L79.4,68.1 L81.4,72.2 L83.5,76.6 L85.5,81.1 L87.6,85.6 L89.6,90.1 L91.7,94.3 L93.7,98.2 L95.7,101.7 L97.8,104.9 L99.8,107.8 L101.9,110.4 L103.9,112.7 L105.9,114.8 L108.0,116.9 L110.0,118.9 L112.1,121.1 L114.1,123.4 L116.1,125.9 L118.2,128.7 L120.2,131.7 L122.3,135.0 L124.3,138.4 L126.3,142.0 L128.4,145.6 L130.4,149.0 L132.5,152.2 L134.5,155.0 L136.5,157.3 L138.6,159.0 L140.6,159.9 L142.7,160.0 L144.7,159.2 L146.7,157.6 L148.8,155.1 L150.8,151.9 L152.9,147.9 L154.9,143.4 L156.9,138.5 L159.0,133.3 L161.0,128.1 L163.1,123.0 L165.1,118.1 L167.1,113.6 L169.2,109.6 L171.2,106.3 L173.3,103.6 L175.3,101.5 L177.3,100.2 L179.4,99.5 L181.4,99.3 L183.5,99.5 L185.5,100.1 L187.5,100.9 L189.6,101.7 L191.6,102.4 L193.7,103.0 L195.7,103.4 L197.7,103.4 L199.8,103.1 L201.8,102.4 L203.9,101.4 L205.9,100.0 L207.9,98.5 L210.0,96.8 L212.0,95.1 L214.1,93.5 L216.1,92.0 L218.1,90.8 L220.2,89.9 L222.2,89.4 L224.3,89.2 L226.3,89.3 L228.3,89.8 L230.4,90.5 L232.4,91.3 L234.5,92.2 L236.5,93.0 L238.6,93.5 L240.6,93.6 L242.6,93.3 L244.7,92.4 L246.7,90.9 L248.8,88.7 L250.8,85.8 L252.8,82.3 L254.9,78.2 L256.9,73.6 L259.0,68.7 L261.0,63.6 L263.0,58.4 L265.1,53.4 L267.1,48.6 L269.2,44.4 L271.2,40.7 L273.2,37.8 L275.3,35.7 L277.3,34.4 L279.4,34.0 L281.4,34.4 L283.4,35.7 L285.5,37.6 L287.5,40.2 L289.6,43.2 L291.6,46.6 L293.6,50.1 L295.7,53.8 L297.7,57.4 L299.8,60.8 L301.8,64.1 L303.8,67.1 L305.9,69.8 L307.9,72.3 L310.0,74.6 L312.0,76.7" fill="none" stroke="#b0470f" stroke-width="2.4" stroke-linejoin="round"/><line x1="250.8" y1="32.4" x2="250.8" y2="22.4" class="tick"/><line x1="277.3" y1="32.4" x2="277.3" y2="22.4" class="tick"/><line x1="250.8" y1="22.4" x2="277.3" y2="22.4" class="lagbar"/><text x="264.1" y="16.4" text-anchor="middle" class="lagtxt">lag d</text><text x="8" y="188" fill="#1b5cab" class="lbl">leader U</text><text x="82" y="188" fill="#b0470f" class="lbl">follower W</text></svg><h3>Following in position</h3><p>The follower takes the same values, later.<br><span class="formula">W(t) = U(t − d)</span></p></li>
