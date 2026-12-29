@@ -287,13 +287,46 @@ How to read the output
 | `res["signs"]` | One sign per dimension. A negative sign is a mirrored dimension |
 | `res["resolution"]` | The resolution of the run. `1` is the exact resolution |
 
-How to choose delta, and other notes
+How to choose delta
 ----------------------------------------------------------------------------------
-- **The maximum delay.** `delta` is the largest delay that you consider possible, in time steps. If the reported delay sits at `delta` or at `-delta`, then the true delay may be larger. The direction is still reported. For example, with `delta=9`, the baboon pair above has the same direction, with a delay of 9.
-- **Length of the series.** The series should be much longer than `delta`. The report uses windows of 10 times `delta`. For a short interval, we run the whole series and read the interval from the output, as in the baboon example.
+`delta` is the maximum delay in time steps. It has no default, since the right value depends on the data, and not on the length of the series.
+
+- **The rule.** `delta` = the longest plausible delay, divided by the time between two readings.
+- **Example.** Two gauges lie on one river. Each gauge gives one reading every 15 minutes. A flood wave needs about 6 to 18 hours from the upper gauge to the lower gauge. Hence, the longest plausible delay is 24 hours. 24 hours has 1,440 minutes, or 96 time steps in this setting (one time step is 15 minutes). Hence, `delta = 96`.
+- **Keep it small against the length.** In the paper, `delta` is between 0.5% and 5% of the number of time steps.
+- **Above 10% of the length.** The report uses windows of 10 times `delta`. If this window is longer than the series, then one window covers the whole series, and the report cannot change over time. PS-Follow warns.
+- **Above about one sixth of the length.** No window can vote. PS-Follow stops with an error, and the error names the largest `delta` for your series.
+- **If most delays sit at `delta` or at `-delta`.** Then `delta` may be too small. The direction is still reported, but the size of the delay is not informative. For example, with `delta=9`, the baboon pair above has the same direction, with a delay of 9. Run again with a larger `delta`, and check that the direction stays the same. These lines give the share of such time steps: `d = res["delay"]` and `np.mean(np.abs(d[np.isfinite(d)]) == delta)`.
+- **Cost.** The run time grows in proportion to `delta`.
+- **A short interval.** We run the whole series and read the interval from the output, as in the baboon example.
+
+Settings and their defaults
+----------------------------------------------------------------------------------
+Only `delta` has no default. The results of the paper use the defaults of all other settings.
+
+| Argument | Default | What it does |
+|---|---|---|
+| `delta` | none | The maximum delay in time steps (see "How to choose delta") |
+| `h` | `delta` | The block length in time steps, from 4 to a quarter of the length. A longer block gives steadier scores, and it leaves fewer time steps with a delay |
+| `lam` | `1` | The penalty for each change of the delay by one time step. A larger value gives a delay that changes less over time |
+| `K` | `19` | The number of shifted copies of W in the test. The smallest p-value is 1 / (K + 1) |
+| `sigma` | `0.5` | The threshold of the vote of a window |
+| `win`, `shift` | `10 * delta`, `delta` | The length of a window, and the step from one window to the next |
+| `resolution` | `1` | The resolution level (see "Long series at a rough resolution") |
+
+```python
+res = psfollow.analyze(U, W, delta=20, rng=rng, distance_test=True, h=40, lam=3)
+```
+
+- **The same values for a dataset.** `population_gate` takes `h` and `lam` too. Give the same values to `population_gate` and to `analyze`.
+- **Different values in the two searches.** Give `params` in place of `h` and `lam`. `psfollow.default_params(delta, T)` returns the form.
+- **Wrong inputs.** PS-Follow stops with an error in plain words if a setting is not valid, if the two series differ in length or in the number of dimensions, or if a series has a missing value.
+
+Other notes
+----------------------------------------------------------------------------------
 - **Rough resolution.** For long series, use the argument `resolution` (see "Long series at a rough resolution").
 - **Units.** Following in position compares raw values. Hence, the two series and their dimensions need the same units.
-- **Missing values.** Fill them before the call.
+- **Missing values.** Fill them before the call. PS-Follow stops with an error if a series has a missing value.
 - **Random numbers.** The test shifts W in time at random, so `analyze` takes a random number generator `rng`.
 - **Meaning.** PS-Follow reports a time-lagged match of two series. It does not prove causation.
 

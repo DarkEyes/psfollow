@@ -40,6 +40,7 @@ Population gate (Chai, 2026-12-23): the pairs of one dataset come from one gener
 and not single pairs. The test of each search runs on a sample of pairs chosen without labels. If the majority
 passes, then this search is on for every pair of the dataset, and the direction comes from sigma alone. If not,
 then this search is off for every pair. With a gate, the report uses no test per pair (see population_gate)."""
+import warnings
 import numpy as np
 from . import ffr
 from . import calibrate as cal
@@ -210,6 +211,94 @@ def coarsen(X, k):
     return np.ascontiguousarray(X[:n * k].reshape(n, k, X.shape[1]).mean(axis=1))
 
 
+def _whole(x, name, low):
+    """x as an int, or an error in plain words."""
+    try:
+        ok = float(x) == int(x)
+    except (TypeError, ValueError, OverflowError):
+        ok = False
+    if not ok or int(x) < low:
+        raise ValueError(f"{name} = {x!r} is not valid: {name} must be a whole number of at least {low}")
+    return int(x)
+
+
+def _check_series(U, W):
+    """Stops with a plain message if the two series cannot be compared."""
+    try:
+        U2, W2 = np.asarray(U, dtype=float), np.asarray(W, dtype=float)
+    except (TypeError, ValueError):
+        raise ValueError("U and W must be arrays of numbers, with one row per time step") from None
+    if U2.ndim not in (1, 2) or W2.ndim not in (1, 2):
+        raise ValueError("U and W must have the shape (T,) or (T, D): one row per time step and one column per dimension")
+    if len(U2) != len(W2):
+        raise ValueError(f"U has {len(U2)} time steps and W has {len(W2)}: the two series need the same number of time steps")
+    du, dw = (U2.shape[1] if U2.ndim == 2 else 1), (W2.shape[1] if W2.ndim == 2 else 1)
+    if du != dw:
+        raise ValueError(f"U has {du} dimensions and W has {dw}: the two series need the same number of dimensions")
+    if not (np.isfinite(U2).all() and np.isfinite(W2).all()):
+        raise ValueError("U or W has a missing or an infinite value: fill or remove these time steps before the call")
+
+
+def _settings(delta, T, h, lam, params):
+    """h and lambda of the two searches: the fixed values, unless the user gives h, lam, or params."""
+    if params is not None:
+        if h is not None or lam is not None:
+            raise ValueError("give h and lam, or give params, but not both")
+        return params
+    p = default_params(delta, T)
+    if h is not None:
+        h = _whole(h, "h", 4)
+        if h > max(4, T // 4):
+            raise ValueError(f"h = {h} is too long for a series of {T} time steps: h can be at most a quarter of the length, which is {max(4, T // 4)}")
+        for r in RELATIONS:
+            p[r]["h"] = h
+    if lam is not None:
+        try:
+            ok = float(lam) >= 0 and np.isfinite(float(lam))
+        except (TypeError, ValueError):
+            ok = False
+        if not ok:
+            raise ValueError(f"lam = {lam!r} is not valid: lam must be a number of at least 0")
+        for r in RELATIONS:
+            p[r]["lam"] = float(lam)
+    return p
+
+
+def _can_report(T, delta, p, win, shift, with_signs=True):
+    """True if every score table has a time step with a delay and a window of each search can vote.
+    A table with the block length h gives a delay on the time steps from delta + h // 2 to T - delta - (h - h // 2),
+    and a window votes only if at least half of its time steps have a delay (see window_rule)."""
+    hs = [p[r]["h"] for r in RELATIONS] + ([max(4, int(delta))] if with_signs else [])
+    if min(T - 2 * delta - h + 1 for h in hs) < 1:
+        return False
+    starts = np.arange(0, max(1, T - win + 1), shift)
+    for r in RELATIONS:
+        h = p[r]["h"]
+        t0, t1 = delta + h // 2, T - delta - (h - h // 2) + 1
+        have = np.minimum(starts + win, t1) - np.maximum(starts, t0)
+        if have.max() < max(1, min(win, T) // 2):
+            return False
+    return True
+
+
+def _largest_delta(T, delta, h, lam, params, win, shift, with_signs):
+    """The largest maximum delay below delta with which the series can give a report, or 0."""
+    def ok(d):
+        try:
+            p = _settings(d, T, h, lam, params)
+        except ValueError:
+            return False
+        return _can_report(T, d, p, 10 * d if win is None else win, d if shift is None else shift, with_signs)
+    lo, hi = 0, min(int(delta), T) - 1                  # ok(d) can only turn from True to False as d grows
+    while lo < hi:
+        mid = (lo + hi + 1) // 2
+        if ok(mid):
+            lo = mid
+        else:
+            hi = mid - 1
+    return lo
+
+
 def _check_resolution(resolution, delta, params):
     if int(resolution) != resolution or resolution < 1:
         raise ValueError("resolution must be a whole number of at least 1")
@@ -228,20 +317,22 @@ def _to_time_steps(x, T, resolution, fill):
     return out
 
 
-def population_gate(pairs, delta, params=None, rng=None, signs_list=None, K=19, resolution=1):
+def population_gate(pairs, delta, params=None, rng=None, signs_list=None, K=19, resolution=1, h=None, lam=None):
     """The test of each search on a sample of pairs of one dataset (chosen without labels).
     Returns, per relation, the share of pairs that pass (p <= 0.05) and on = True if the majority passes.
-    resolution: the resolution level, as in analyze. Use the same value for the gate and for the pairs."""
+    resolution: the resolution level, as in analyze. Use the same value for the gate and for the pairs.
+    h, lam: the block length and the penalty, as in analyze. Use the same values for the gate and for the pairs."""
     resolution = _check_resolution(resolution, delta, params)
     passed = {r: 0 for r in RELATIONS}
     for n, (U, W) in enumerate(pairs):
-        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n], resolution=resolution)
+        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n], resolution=resolution, h=h, lam=lam)
         for r in RELATIONS:
             passed[r] += a[r]["p_value"] <= 0.05
     return {r: dict(pass_rate=passed[r] / len(pairs), on=bool(passed[r] / len(pairs) > 0.5)) for r in RELATIONS}
 
 
-def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None, resolution=1):
+def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None, resolution=1,
+            h=None, lam=None, _unit=1):
     """Both searches, their tests, and the nested report per window (see the top of this file).
     With a gate (see population_gate), no surrogate runs for this pair, so the cost is the two searches only.
     The keys "relation", "outcome", and "detail" summarize the windows of one pair for tables. They are not part of
@@ -250,13 +341,26 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
     resolution: the resolution level k. With resolution = k > 1, every k time steps are averaged into one, the method runs with
     the maximum delay delta // k, and the result comes back on the original time steps, with delays in original time
     steps. This is faster. A delay below about k / 2 time steps then looks like zero. win and shift stay in original
-    time steps."""
+    time steps.
+    h, lam: the block length in time steps and the penalty for a change of the delay. The defaults are h = delta and
+    lam = 1, for both searches. For different values in the two searches, give params (see default_params).
+    The call stops with a ValueError if delta, h, or lam is not valid, if the two series do not fit together or have a
+    missing value, or if delta is too large for the series, so that no window could vote."""
+    if _unit == 1:
+        delta = _whole(delta, "delta", 1)
+        _check_series(U, W)
     resolution = _check_resolution(resolution, delta, params)
     if resolution > 1:
         T = len(U)
+        hk = None
+        if h is not None:
+            h = _whole(h, "h", 4)
+            if h // resolution < 4:
+                raise ValueError(f"h = {h} is too short at resolution {resolution}: a block needs at least 4 averaged time steps, so h must be at least {4 * resolution}")
+            hk = h // resolution
         low = analyze(coarsen(U, resolution), coarsen(W, resolution), delta // resolution, rng, K, None, signs, sigma,
                       None if win is None else max(1, int(win) // resolution), None if shift is None else max(1, int(shift) // resolution),
-                      distance_test, gate, 1)
+                      distance_test, gate, 1, h=hk, lam=lam, _unit=resolution)
         low["delay"] = _to_time_steps(low["delay"] * resolution, T, resolution, np.nan)
         for r in RELATIONS:
             low[r]["delay"] = _to_time_steps(low[r]["delay"] * resolution, T, resolution, np.nan)
@@ -267,12 +371,26 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
         return low
     U, W = np.ascontiguousarray(U), np.ascontiguousarray(W)
     T = len(U)
+    p = _settings(delta, T, h, lam, params)
+    need_signs = signs is None and not (gate is not None and not gate["shape"]["on"])
+    if not _can_report(T, delta, p, 10 * delta if win is None else win, delta if shift is None else shift, need_signs):
+        best = _largest_delta(T, delta, h, lam, params, win, shift, need_signs)
+        size = f"delta = {delta * _unit} is too large for a series of {T * _unit} time steps"
+        if best < 1:
+            raise ValueError(f"{size}: the series is too short for these settings")
+        raise ValueError(f"{size}: fewer than half of the time steps of a window would get a delay, so no window could vote. "
+                         f"With these settings, delta can be at most {best * _unit}{' (about)' if _unit > 1 else ''}. "
+                         "See 'How to choose delta' in the README")
     win = 10 * delta if win is None else win
     shift = delta if shift is None else shift
+    if win > T:
+        t0, t1 = delta + p["position"]["h"] // 2, T - delta - (p["position"]["h"] - p["position"]["h"] // 2) + 1
+        warnings.warn(f"The window of {win * _unit} time steps is longer than the series of {T * _unit} time steps. Hence, one window covers the "
+                      f"whole series, and the report cannot change over time. {100 * (t1 - t0) / T:.0f}% of the time steps get a delay. "
+                      "A smaller delta gives a shorter window", UserWarning, stacklevel=2 if _unit == 1 else 3)
     if signs is None:                                              # the signs serve the correlation search only
         skip = gate is not None and not gate["shape"]["on"]
         signs = np.ones(1 if np.ndim(U) == 1 else np.shape(U)[1]) if skip else coordinate_signs(U, W, delta)
-    p = default_params(delta, T) if params is None else params
     obs = fit(U, W, delta, p, signs)
     cnt = {r: 0 for r in RELATIONS}
     used = {r: 0 for r in RELATIONS}
