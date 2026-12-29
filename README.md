@@ -289,14 +289,14 @@ How to read the output
 
 How to choose delta
 ----------------------------------------------------------------------------------
-`delta` is the maximum delay in time steps. It has no default, since the right value depends on the data, and not on the length of the series.
+`delta` is the largest delay that you consider possible, in time steps. It has no default, since the right value depends on the data, and not on the length of the series.
 
 - **The rule.** `delta` = the longest plausible delay, divided by the time between two readings.
 - **Example.** Two gauges lie on one river. Each gauge gives one reading every 15 minutes. A flood wave needs about 6 to 18 hours from the upper gauge to the lower gauge. Hence, the longest plausible delay is 24 hours. 24 hours has 1,440 minutes, or 96 time steps in this setting (one time step is 15 minutes). Hence, `delta = 96`.
-- **Keep it small against the length.** In the paper, `delta` is between 0.5% and 5% of the number of time steps.
+- **Keep it small against the length.** The series should be much longer than `delta`. In the paper, `delta` is between 0.5% and 5% of the number of time steps.
 - **Above 10% of the length.** The report uses windows of 10 times `delta`. If this window is longer than the series, then one window covers the whole series, and the report cannot change over time. PS-Follow warns.
 - **Above about one sixth of the length.** No window can vote. PS-Follow stops with an error, and the error names the largest `delta` for your series.
-- **If most delays sit at `delta` or at `-delta`.** Then `delta` may be too small. The direction is still reported, but the size of the delay is not informative. For example, with `delta=9`, the baboon pair above has the same direction, with a delay of 9. Run again with a larger `delta`, and check that the direction stays the same. These lines give the share of such time steps: `d = res["delay"]` and `np.mean(np.abs(d[np.isfinite(d)]) == delta)`.
+- **If most delays sit at `delta` or at `-delta`.** Then the true delay may be larger, and `delta` may be too small. The direction is still reported, but the size of the delay is not informative. For example, with `delta=9`, the baboon pair above has the same direction, with a delay of 9. Run again with a larger `delta`, and check that the direction stays the same. These lines give the share of such time steps: `d = res["delay"]` and `np.mean(np.abs(d[np.isfinite(d)]) == delta)`.
 - **Cost.** The run time grows in proportion to `delta`.
 - **A short interval.** We run the whole series and read the interval from the output, as in the baboon example.
 
