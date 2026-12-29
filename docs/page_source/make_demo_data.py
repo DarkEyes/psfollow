@@ -2,7 +2,7 @@
 
 Run:    python3 docs/page_source/make_demo_data.py      (from any folder; it writes demo_data.json next to this file and prints one line per setting)
 Then:   python3 docs/page_source/build_page.py          (it writes docs/index.html with these data inside)
-Needs:  pip install psfollow==0.2.1 numpy
+Needs:  pip install psfollow==0.2.2 numpy
 
 The page shows these outputs as they are. Nothing on the page computes a report.
 The seed is the first of the seeds 1 to 40 for which the report is the same on every time step in all 16 settings (demo_seed_scan.py).
