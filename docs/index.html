@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PS-Follow: who follows whom in time series</title>
-<meta name="description" content="PS-Follow (Position and Shape Following) infers who follows whom in a pair of time series, with what lag, and in which sense. A Python package with one parameter.">
+<meta name="description" content="PS-Follow (Position and Shape Following) infers who follows whom in a pair of time series, with what lag, and in which sense. A package for Python and for R, with one parameter.">
 <style>
 :root{--ink:#16202b;--soft:#4a5665;--rule:#d5dbe2;--wash:#f2f5f8;--lead:#1b5cab;--follow:#b0470f;--page:#ffffff;
   --text:Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Georgia,serif;
@@ -122,7 +122,7 @@ footer p{max-width:41rem}
 <div class="bar"><nav aria-label="Sections">
 <a class="name" href="#top">PS-Follow</a>
 <a href="#try">Try it</a><a href="#why">Why</a><a href="#report">What it reports</a><a href="#how">How it works</a><a href="#install">Install</a><a href="#results">Results</a><a href="#limits">Limits</a><a href="#data">Data</a>
-<a href="https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape">Paper</a><a href="https://github.com/DarkEyes/psfollow">GitHub</a><a href="https://pypi.org/project/psfollow/">PyPI</a>
+<a href="https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape">Paper</a><a href="https://github.com/DarkEyes/psfollow">GitHub</a><a href="https://pypi.org/project/psfollow/">PyPI</a><a href="r.html">R package</a>
 </nav></div>
 <main id="top">
 <header class="top">
@@ -130,12 +130,13 @@ footer p{max-width:41rem}
 <div class="intro">
 <h1>PS-Follow</h1>
 <p class="lead">Who follows whom in a pair of time series, with what lag, and in which sense.</p>
-<p class="sub">PS-Follow, short for Position and Shape Following, is a Python package. You set one value, the maximum lag.</p>
+<p class="sub">PS-Follow, short for Position and Shape Following, is a package for Python and for <a href="r.html">R</a>. You set one value, the maximum lag.</p>
 <div class="get">
 <div class="pip"><code id="pipcmd">pip install psfollow</code><button type="button" id="copy" aria-label="Copy the install command">Copy</button></div>
 <a class="btn" href="https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape">Paper on alphaXiv</a>
 <a class="btn" href="https://github.com/DarkEyes/psfollow">Code on GitHub</a>
 <a class="btn" href="https://pypi.org/project/psfollow/">Package on PyPI</a>
+<a class="btn" href="r.html">R package</a>
 </div>
 </div>
 <figure class="film">
@@ -258,6 +259,7 @@ footer p{max-width:41rem}
 <div class="col">
 <pre>pip install psfollow</pre>
 <p>The package needs numpy only. A part of the package is written in C and is built at install time, so pip needs a C compiler. Linux and macOS are supported. Windows is not supported yet.</p>
+<p>If you prefer R, then we have an R package here: <a href="r.html">PS-Follow in R</a>. The example below is in Python.</p>
 <h3>Example: a mirrored follower</h3>
 <p>Here, W does the opposite of U after 10 time steps, with another scale and another level.</p>
 <pre>import numpy as np

@@ -81,7 +81,8 @@ Manual
 
 - `?analyze` explains every argument and every element of the result, with the level `alpha` of the test.
 - `?population_gate` is for many pairs of one dataset.
-- `vignette("psfollow")` has the examples with plots, the p-value, and how to choose `delta`.
+- The vignette has the examples with plots, the p-value, and how to choose `delta`. An installation from GitHub leaves the vignette out by default. To get it, install with `remotes::install_github("DarkEyes/psfollow", subdir = "r-package", build_vignettes = TRUE)`, which needs the packages `knitr` and `rmarkdown`. Then, call `vignette("psfollow")`.
+- The page <https://darkeyes.github.io/psfollow/r.html> shows the examples with their output.
 
 Citation
 --------
