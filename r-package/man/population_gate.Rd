@@ -9,10 +9,11 @@ population_gate(
   delta,
   params = NULL,
   signs_list = NULL,
-  K = 19,
+  K = NULL,
   resolution = 1,
   h = NULL,
-  lam = NULL
+  lam = NULL,
+  alpha = NULL
 )
 }
 \arguments{
@@ -38,9 +39,11 @@ that \code{\link[=default_params]{default_params()}} returns. The default is \co
 \item{signs_list}{is an optional list with one vector of signs per pair, in the form of the argument \code{signs}
 of \code{\link[=analyze]{analyze()}}. The default is \code{NULL}. Then, the signs are inferred for each pair.}
 
-\item{K}{is the number of shifted copies of \code{W} in the test of each search. A whole number of at least 1.
-The default is 19. The smallest possible p-value is \code{1 / (K + 1)}, which is 0.05 for the default. A larger
-\code{K} gives a finer p-value, and the run time grows in proportion to \code{K + 1}. \code{K} is not used with a \code{gate}.}
+\item{K}{is the number of shifted copies of \code{W} in the test of each search. A whole number of at least 19.
+The default is \code{NULL}, which stands for 19, or for the value that follows from \code{alpha} if you give \code{alpha}.
+The smallest possible p-value is \code{1 / (K + 1)}, which is 0.05 for \code{K = 19}. A larger \code{K} gives a finer
+p-value at the level 0.05: with \code{K = 99}, the p-value moves in steps of 0.01. The run time grows in
+proportion to \code{K + 1}. Give \code{K} or \code{alpha}, but not both. \code{K} is not used with a \code{gate}.}
 
 \item{resolution}{is the resolution level. A whole number from 1 to \code{delta}. The default is 1, the exact
 resolution. With \code{resolution = k} above 1, every \code{k} time steps are averaged into one, the method runs with
@@ -57,11 +60,20 @@ block gives steadier scores, and it leaves fewer time steps with a delay: about 
 \item{lam}{is the penalty for each change of the delay by one time step. A number of at least 0. The default
 is \code{NULL}, which stands for 1. A larger value gives a delay that changes less over time. With 0, each time
 step takes its best delay among the delays next to the delay of the time step before.}
+
+\item{alpha}{is the level of the test of each search. A number above 0 and below 1. The default is \code{NULL},
+which stands for 0.05. A search is used if its p-value is at most \code{alpha}. If you give \code{alpha}, then the
+number of shifted copies follows from \code{alpha}: \code{K} is the smallest whole number with \code{1 / (K + 1)} at most
+\code{alpha}. For example, \code{alpha = 0.01} gives \code{K = 99}, and \code{alpha = 0.001} gives \code{K = 999}. Hence, at every
+level, a search passes only if the pair matches better than all \code{K} shifted copies. A smaller \code{alpha} asks
+for stronger evidence, and the run time grows in proportion to \code{1 / alpha}. Our checks of the p-value on
+unrelated pairs were made at the level 0.05 only. With a \code{gate}, \code{alpha} has no effect in \code{analyze()},
+since the gate has already decided.}
 }
 \value{
 A list with the two elements \code{position} and \code{shape}. Each one is a list with two elements.
 \item{pass_rate}{The share of the sampled pairs on which the search passes its test, with a p-value of at
-most 0.05. A number from 0 to 1.}
+most \code{alpha}. A number from 0 to 1.}
 \item{on}{\code{TRUE} if \code{pass_rate} is above 0.5. Then, the search is used for every pair of the dataset.}
 }
 \description{
@@ -73,7 +85,8 @@ Then, \code{\link[=analyze]{analyze()}} runs no test for a pair, so it is faster
 \details{
 The gate rests on one assumption: the pairs of one dataset come from the same process. Choose the sampled
 pairs at random and without labels, so that the gate does not use the answer. Give the same \code{delta}, \code{h},
-\code{lam}, \code{params}, and \code{resolution} to \code{population_gate()} and to \code{\link[=analyze]{analyze()}}.
+\code{lam}, \code{params}, and \code{resolution} to \code{population_gate()} and to \code{\link[=analyze]{analyze()}}. The level \code{alpha} and the number \code{K}
+of shifted copies are used by \code{population_gate()} only, since \code{\link[=analyze]{analyze()}} runs no test with a gate.
 
 The test shifts one series in time at random. Call \code{\link[=set.seed]{set.seed()}} before \code{population_gate()} to get the same
 gate again.

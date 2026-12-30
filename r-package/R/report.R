@@ -28,15 +28,16 @@
 
 # The report per time step: relation (0 none, 1 position, 2 shape), direction, and equivalent.
 # With a gate, a search is on or off for the whole dataset, and no test of the pair is used.
-.report_windows <- function(res, win, shift, sigma, distance_test, gate) {
+# Without a gate, a search is used if its p-value is at most the level alpha.
+.report_windows <- function(res, win, shift, sigma, distance_test, gate, alpha) {
   p <- .window_rule(res$position$delay, win, shift, sigma)
   s <- .window_rule(res$shape$delay, win, shift, sigma)
   if (!is.null(gate)) {
     off_p <- !gate$position$on
     off_s <- !gate$shape$on
   } else {
-    off_p <- distance_test && res$position$p_value > 0.05
-    off_s <- res$shape$p_value > 0.05
+    off_p <- distance_test && res$position$p_value > alpha + 1e-12
+    off_s <- res$shape$p_value > alpha + 1e-12
   }
   if (off_p) {
     p$direction[] <- 0

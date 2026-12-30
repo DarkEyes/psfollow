@@ -34,6 +34,7 @@ Each time step takes the last window that starts at or before it, as in mFLICA.
 Test of the correlation search: the mean raw score along the best delay against surrogates (W shifted in time with
 wrap-around, K = 19), without the segments that contain the wrap-around point. The same test is computed for the
 distance search and reported, but the report does not use it unless distance_test = True.
+A search passes its test if its p-value is at most the level alpha (default 0.05).
 Also reported, with no rule on it: the share of mismatch that the chosen delay removes.
 
 Population gate (Chai, 2026-12-23): the pairs of one dataset come from one generator, so the test judges the dataset
@@ -178,16 +179,17 @@ def window_rule(d, win, shift, sigma=SIGMA):
     return direction[w], equivalent[w]
 
 
-def report_windows(res, win, shift, sigma=SIGMA, distance_test=False, gate=None):
+def report_windows(res, win, shift, sigma=SIGMA, distance_test=False, gate=None, alpha=0.05):
     """Nested report per time step: relation (0 none, 1 position, 2 shape), direction, and equivalent.
     gate: the result of population_gate. With a gate, a search is on or off for the whole dataset, and no test per
-    pair is used."""
+    pair is used.
+    alpha: the level of the test. A search is used if its p-value is at most alpha."""
     dp, ep = window_rule(res["position"]["delay"], win, shift, sigma)
     ds, es = window_rule(res["shape"]["delay"], win, shift, sigma)
     if gate is not None:
         off_p, off_s = not gate["position"]["on"], not gate["shape"]["on"]
     else:
-        off_p, off_s = distance_test and res["position"]["p_value"] > 0.05, res["shape"]["p_value"] > 0.05
+        off_p, off_s = distance_test and res["position"]["p_value"] > alpha + 1e-12, res["shape"]["p_value"] > alpha + 1e-12
     if off_p:
         dp, ep = np.zeros_like(dp), np.zeros_like(ep)
     if off_s:
@@ -299,6 +301,30 @@ def _largest_delta(T, delta, h, lam, params, win, shift, with_signs):
     return lo
 
 
+def _level(alpha, K):
+    """The level alpha of the test and the number K of shifted copies of W.
+    The defaults are alpha = 0.05 and K = 19. If the user gives alpha, then K is the smallest number of shifted copies
+    with 1 / (K + 1) <= alpha, so that a search passes only if the pair matches better than all K copies."""
+    if alpha is not None and K is not None:
+        raise ValueError("give alpha or K, but not both: with alpha, the number of shifted copies follows from alpha")
+    if alpha is None:
+        if K is None:
+            return 0.05, 19
+        K = _whole(K, "K", 1)
+        if 1.0 / (K + 1) > 0.05 + 1e-12:
+            raise ValueError(f"K = {K} is too small for the level 0.05: the smallest p-value would be {1.0 / (K + 1):.3g}, so no search "
+                             "could pass its test. K must be at least 19. For another level, give alpha in place of K")
+        return 0.05, K
+    try:
+        ok = 0 < float(alpha) < 1
+    except (TypeError, ValueError):
+        ok = False
+    if not ok:
+        raise ValueError(f"alpha = {alpha!r} is not valid: alpha must be a number above 0 and below 1")
+    alpha = float(alpha)
+    return alpha, max(1, int(np.ceil(1.0 / alpha - 1e-9)) - 1)
+
+
 def _check_resolution(resolution, delta, params):
     if int(resolution) != resolution or resolution < 1:
         raise ValueError("resolution must be a whole number of at least 1")
@@ -317,22 +343,25 @@ def _to_time_steps(x, T, resolution, fill):
     return out
 
 
-def population_gate(pairs, delta, params=None, rng=None, signs_list=None, K=19, resolution=1, h=None, lam=None):
+def population_gate(pairs, delta, params=None, rng=None, signs_list=None, K=None, resolution=1, h=None, lam=None, alpha=None):
     """The test of each search on a sample of pairs of one dataset (chosen without labels).
-    Returns, per relation, the share of pairs that pass (p <= 0.05) and on = True if the majority passes.
+    Returns, per relation, the share of pairs that pass (p <= alpha) and on = True if the majority passes.
+    alpha, K: the level of the test and the number of shifted copies, as in analyze. The defaults are 0.05 and 19.
     resolution: the resolution level, as in analyze. Use the same value for the gate and for the pairs.
     h, lam: the block length and the penalty, as in analyze. Use the same values for the gate and for the pairs."""
     resolution = _check_resolution(resolution, delta, params)
+    level = _level(alpha, K)[0]
     passed = {r: 0 for r in RELATIONS}
     for n, (U, W) in enumerate(pairs):
-        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n], resolution=resolution, h=h, lam=lam)
+        a = analyze(U, W, delta, rng, K, params=params, signs=None if signs_list is None else signs_list[n], resolution=resolution, h=h, lam=lam,
+                    alpha=alpha)
         for r in RELATIONS:
-            passed[r] += a[r]["p_value"] <= 0.05
+            passed[r] += a[r]["p_value"] <= level + 1e-12
     return {r: dict(pass_rate=passed[r] / len(pairs), on=bool(passed[r] / len(pairs) > 0.5)) for r in RELATIONS}
 
 
-def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None, resolution=1,
-            h=None, lam=None, _unit=1):
+def analyze(U, W, delta, rng, K=None, params=None, signs=None, sigma=SIGMA, win=None, shift=None, distance_test=False, gate=None, resolution=1,
+            h=None, lam=None, alpha=None, _unit=1):
     """Both searches, their tests, and the nested report per window (see the top of this file).
     With a gate (see population_gate), no surrogate runs for this pair, so the cost is the two searches only.
     The keys "relation", "outcome", and "detail" summarize the windows of one pair for tables. They are not part of
@@ -344,11 +373,16 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
     time steps.
     h, lam: the block length in time steps and the penalty for a change of the delay. The defaults are h = delta and
     lam = 1, for both searches. For different values in the two searches, give params (see default_params).
-    The call stops with a ValueError if delta, h, or lam is not valid, if the two series do not fit together or have a
+    alpha: the level of the test. A search is used if its p-value is at most alpha. The default is 0.05.
+    K: the number of shifted copies of W in the test. The default is 19, so the smallest p-value is 1 / (K + 1) = 0.05.
+    If you give alpha, then K follows from alpha: K is the smallest number with 1 / (K + 1) <= alpha, for example 99 for
+    alpha = 0.01. Give alpha or K, but not both. K alone gives a finer p-value at the level 0.05.
+    The call stops with a ValueError if delta, h, lam, alpha, or K is not valid, if the two series do not fit together or have a
     missing value, or if delta is too large for the series, so that no window could vote."""
     if _unit == 1:
         delta = _whole(delta, "delta", 1)
         _check_series(U, W)
+        alpha, K = _level(alpha, K)                                # the inner call of a rough resolution gets both values
     resolution = _check_resolution(resolution, delta, params)
     if resolution > 1:
         T = len(U)
@@ -360,7 +394,7 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
             hk = h // resolution
         low = analyze(coarsen(U, resolution), coarsen(W, resolution), delta // resolution, rng, K, None, signs, sigma,
                       None if win is None else max(1, int(win) // resolution), None if shift is None else max(1, int(shift) // resolution),
-                      distance_test, gate, 1, h=hk, lam=lam, _unit=resolution)
+                      distance_test, gate, 1, h=hk, lam=lam, alpha=alpha, _unit=resolution)
         low["delay"] = _to_time_steps(low["delay"] * resolution, T, resolution, np.nan)
         for r in RELATIONS:
             low[r]["delay"] = _to_time_steps(low[r]["delay"] * resolution, T, resolution, np.nan)
@@ -409,11 +443,11 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
         pv = (1 + cnt[r]) / (used[r] + 1) if used[r] else 1.0
         if gate is not None:
             pv = 0.0 if gate[r]["on"] else 1.0                     # the dataset decides, not this pair
-        out, s_, z = report.outcome(obs[r]["delay"], pv)
+        out, s_, z = report.outcome(obs[r]["delay"], pv, alpha + 1e-12)
         res[r] = dict(outcome=out, p_value=pv, s=s_, z=z, delay=obs[r]["delay"], score=obs[r]["score"], removed=obs[r]["removed"])
     a, c = scale_and_level(U, W, res["shape"]["delay"])
     res["shape"]["scale"], res["shape"]["level"] = a, c
-    w = report_windows(res, win, shift, sigma, distance_test, gate)
+    w = report_windows(res, win, shift, sigma, distance_test, gate, alpha)
     res["windows"] = w
     # summary of one pair for tables
     valid = np.isfinite(res["position"]["delay"])
@@ -441,4 +475,5 @@ def analyze(U, W, delta, rng, K=19, params=None, signs=None, sigma=SIGMA, win=No
         elif np.any(np.asarray(signs) < 0):
             res["detail"] = "mirrored"
     res["resolution"] = 1
+    res["alpha"] = alpha
     return res

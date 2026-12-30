@@ -1,11 +1,11 @@
-# The R package gives the same output as the Python package 0.2.2, for the same pairs and the same shifts.
+# The R package gives the same output as the Python package 0.2.3, for the same pairs and the same shifts.
 
 ref <- reference()
 cases <- setdiff(names(ref), c(grep("^pair:", names(ref), value = TRUE), "gate_baboons", "coarsen"))
 
 test_that("the reference file has the expected cases", {
-  expect_length(cases, 15)
-  expect_match(attr(ref, "made_with"), "psfollow 0.2.2")
+  expect_length(cases, 20)
+  expect_match(attr(ref, "made_with"), "psfollow 0.2.3")
 })
 
 for (case in cases) {
@@ -28,7 +28,7 @@ test_that("population_gate agrees with Python on six pairs of baboons", {
   S <- baboons$positions
   pairs <- lapply(seq_len(nrow(g$pairs)), function(i) list(S[g$pairs[i, 1], , ], S[g$pairs[i, 2], , ]))
   shifts <- split(g$shifts, rep(seq_along(pairs), each = 19))
-  gate <- .gate(pairs, 45, NULL, NULL, 19, 1, NULL, NULL, shifts = shifts)
+  gate <- .gate(pairs, 45, NULL, NULL, NULL, 1, NULL, NULL, NULL, shifts = shifts)
   expect_equal(gate$position$pass_rate, g[["out.position.pass_rate"]])
   expect_equal(gate$shape$pass_rate, g[["out.shape.pass_rate"]])
   expect_identical(gate$position$on, g[["out.position.on"]] == 1)

@@ -1,7 +1,7 @@
 Package: psfollow
 Type: Package
 Title: Inferring Who Follows Whom in Time Series from Position and Shape
-Version: 0.2.2
+Version: 0.2.3
 Authors@R: 
     person(given = "Chainarong",
            family = "Amornbunchornvej",

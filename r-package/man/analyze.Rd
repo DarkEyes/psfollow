@@ -9,7 +9,7 @@ analyze(
   U,
   W,
   delta,
-  K = 19,
+  K = NULL,
   params = NULL,
   signs = NULL,
   sigma = 0.5,
@@ -19,7 +19,8 @@ analyze(
   gate = NULL,
   resolution = 1,
   h = NULL,
-  lam = NULL
+  lam = NULL,
+  alpha = NULL
 )
 
 \method{print}{psfollow}(x, ...)
@@ -43,9 +44,11 @@ and the function gives a warning. If \code{delta} is above about one sixth of th
 window can vote, and the function stops with an error that names the largest \code{delta} for the series.
 If most delays in the result equal \code{delta} or \code{-delta}, then the true delay may be larger than \code{delta}.}
 
-\item{K}{is the number of shifted copies of \code{W} in the test of each search. A whole number of at least 1.
-The default is 19. The smallest possible p-value is \code{1 / (K + 1)}, which is 0.05 for the default. A larger
-\code{K} gives a finer p-value, and the run time grows in proportion to \code{K + 1}. \code{K} is not used with a \code{gate}.}
+\item{K}{is the number of shifted copies of \code{W} in the test of each search. A whole number of at least 19.
+The default is \code{NULL}, which stands for 19, or for the value that follows from \code{alpha} if you give \code{alpha}.
+The smallest possible p-value is \code{1 / (K + 1)}, which is 0.05 for \code{K = 19}. A larger \code{K} gives a finer
+p-value at the level 0.05: with \code{K = 99}, the p-value moves in steps of 0.01. The run time grows in
+proportion to \code{K + 1}. Give \code{K} or \code{alpha}, but not both. \code{K} is not used with a \code{gate}.}
 
 \item{params}{is an optional list with different values of \code{h} and \code{lam} for the two searches, in the form
 that \code{\link[=default_params]{default_params()}} returns. The default is \code{NULL}. Then, \code{h} and \code{lam} hold for both searches. Give
@@ -95,6 +98,15 @@ block gives steadier scores, and it leaves fewer time steps with a delay: about 
 is \code{NULL}, which stands for 1. A larger value gives a delay that changes less over time. With 0, each time
 step takes its best delay among the delays next to the delay of the time step before.}
 
+\item{alpha}{is the level of the test of each search. A number above 0 and below 1. The default is \code{NULL},
+which stands for 0.05. A search is used if its p-value is at most \code{alpha}. If you give \code{alpha}, then the
+number of shifted copies follows from \code{alpha}: \code{K} is the smallest whole number with \code{1 / (K + 1)} at most
+\code{alpha}. For example, \code{alpha = 0.01} gives \code{K = 99}, and \code{alpha = 0.001} gives \code{K = 999}. Hence, at every
+level, a search passes only if the pair matches better than all \code{K} shifted copies. A smaller \code{alpha} asks
+for stronger evidence, and the run time grows in proportion to \code{1 / alpha}. Our checks of the p-value on
+unrelated pairs were made at the level 0.05 only. With a \code{gate}, \code{alpha} has no effect in \code{analyze()},
+since the gate has already decided.}
+
 \item{x}{is a result of \code{analyze()}.}
 
 \item{...}{is not used.}
@@ -128,6 +140,7 @@ dimension.}
 \item{params}{The block length \code{h} and the penalty \code{lam} of each search, in the form of \code{\link[=default_params]{default_params()}}.
 With \code{resolution} above 1, \code{h} is in averaged time steps.}
 \item{resolution}{The resolution level of the run.}
+\item{alpha}{The level of the test.}
 }
 \description{
 \code{analyze()} is the main function of PS-Follow (Position and Shape Following). For two time series \code{U} and \code{W},
@@ -153,7 +166,7 @@ the position search and the shape search.
 \item \emph{Test.} Each search is repeated on \code{K} copies of \code{W} that are shifted in time, with wrap-around. A shifted
 copy keeps the values of \code{W}, but its time alignment with \code{U} is broken. The p-value of a search is
 \verb{(1 + the number of shifted copies that match at least as well as the pair) / (K + 1)}. A search passes
-if its p-value is at most 0.05.
+if its p-value is at most the level \code{alpha}.
 \item \emph{Report.} In each window of \code{win} time steps, a search votes for a direction with the threshold \code{sigma}.
 The report of a time step is "position" if the position search gives a direction or a zero delay there.
 Otherwise, it is "shape" if the shape search does. Otherwise, it is "none". Position comes first, since
@@ -174,7 +187,7 @@ random numbers.
 \section{Functions}{
 \itemize{
 \item \code{print(psfollow)}: prints a short summary of the result: the outcome, the relation, the median delay, and
-the p-values of the two searches.
+the p-values of the two searches with the level of the test.
 
 }}
 \examples{
@@ -202,9 +215,14 @@ stats::median(res$delay, na.rm = TRUE)
 res$shape$scale
 res$shape$level
 
-# The p-values of the two searches
+# The p-values of the two searches, at the default level 0.05
 res$shape$p_value
 res$position$p_value
+
+# A stricter level: with alpha = 0.01, the test uses 99 shifted copies
+strict <- analyze(U, W, delta = 20, distance_test = TRUE, alpha = 0.01)
+strict$shape$p_value
+strict$outcome
 
 }
 \references{

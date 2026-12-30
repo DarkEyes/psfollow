@@ -121,6 +121,28 @@
   lo
 }
 
+# The level alpha of the test and the number K of shifted copies of W.
+# The defaults are alpha = 0.05 and K = 19. If the user gives alpha, then K is the smallest number of shifted copies
+# with 1 / (K + 1) <= alpha, so that a search passes only if the pair matches better than all K copies.
+.level <- function(alpha, K) {
+  if (!is.null(alpha) && !is.null(K)) {
+    stop("give alpha or K, but not both: with alpha, the number of shifted copies follows from alpha", call. = FALSE)
+  }
+  if (is.null(alpha)) {
+    if (is.null(K)) return(list(alpha = 0.05, K = 19L))
+    K <- .whole(K, "K", 1L)
+    if (1 / (K + 1) > 0.05 + 1e-12) {
+      stop(sprintf("K = %d is too small for the level 0.05: the smallest p-value would be %.3g, so no search could pass its test. K must be at least 19. For another level, give alpha in place of K",
+                   K, 1 / (K + 1)), call. = FALSE)
+    }
+    return(list(alpha = 0.05, K = K))
+  }
+  if (!(is.numeric(alpha) && length(alpha) == 1L && is.finite(alpha) && alpha > 0 && alpha < 1)) {
+    stop(sprintf("alpha = %s is not valid: alpha must be a number above 0 and below 1", .show(alpha)), call. = FALSE)
+  }
+  list(alpha = as.numeric(alpha), K = max(1L, as.integer(ceiling(1 / alpha - 1e-9)) - 1L))
+}
+
 .check_resolution <- function(resolution, delta, params) {
   ok <- is.numeric(resolution) && length(resolution) == 1L && is.finite(resolution) &&
     resolution == round(resolution) && resolution >= 1

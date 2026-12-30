@@ -21,8 +21,9 @@ test_that("analyze finds a mirrored follower", {
   expect_gt(res$position$p_value, 0.05)
   expect_identical(res$signs, -1)
   expect_length(res$delay, 600)
+  expect_identical(res$alpha, 0.05)
   expect_named(res, c("outcome", "relation", "detail", "delay", "windows", "position", "shape", "signs", "params",
-                      "resolution"))
+                      "resolution", "alpha"))
 })
 
 test_that("the direction turns around when the two series change places", {
@@ -60,11 +61,48 @@ test_that("a matrix, a vector, and a data frame give the same result", {
   expect_identical(a, c)
 })
 
-test_that("K sets the smallest p-value", {
+test_that("K sets the smallest p-value at the level 0.05", {
   set.seed(6)
   p <- mirrored_pair(400)
   res <- analyze(p$U, p$W, delta = 20, K = 99)
   expect_equal(res$shape$p_value, 0.01)
+  expect_identical(res$alpha, 0.05)
+})
+
+test_that("alpha sets the level and the number of shifted copies", {
+  expect_identical(.level(NULL, NULL), list(alpha = 0.05, K = 19L))
+  expect_identical(.level(0.05, NULL)$K, 19L)
+  expect_identical(.level(0.01, NULL)$K, 99L)
+  expect_identical(.level(0.001, NULL)$K, 999L)
+  expect_identical(.level(0.03, NULL)$K, 33L)
+  expect_identical(.level(0.1, NULL)$K, 9L)
+  expect_identical(.level(0.5, NULL)$K, 1L)
+  expect_identical(.level(0.9, NULL)$K, 1L)
+  expect_identical(.level(NULL, 99)$K, 99L)
+  set.seed(8)
+  p <- mirrored_pair(400)
+  res <- analyze(p$U, p$W, delta = 20, distance_test = TRUE, alpha = 0.01)
+  expect_identical(res$alpha, 0.01)
+  expect_equal(res$shape$p_value, 0.01)
+  expect_identical(res$outcome, "W_follows_U")
+  expect_identical(res$relation, "shape")
+  loose <- analyze(p$U, p$W, delta = 20, distance_test = TRUE, alpha = 0.1)
+  expect_equal(loose$shape$p_value, 0.1)
+  expect_identical(loose$outcome, "W_follows_U")
+})
+
+test_that("a search that passes at the level 0.05 can fail at a stricter level", {
+  ref <- reference()
+  r <- ref[["position_2d_K_99"]]
+  pair <- .check_series(ref[["pair:position_2d"]]$U, ref[["pair:position_2d"]]$W)
+  run <- function(alpha, shifts) {
+    .analyze(pair$U, pair$W, 12L, length(shifts), NULL, NULL, 0.5, NULL, NULL, TRUE, NULL, 1L, NULL, NULL, alpha,
+             shifts = shifts)
+  }
+  # with 19 shifted copies, the smallest p-value is 0.05: the search passes at 0.05 and fails at 0.01
+  expect_identical(run(0.05, r[["shifts"]][1:19])$relation, "position")
+  expect_identical(run(0.01, r[["shifts"]][1:19])$relation, "none")
+  expect_identical(run(0.01, r[["shifts"]])$relation, "position")
 })
 
 test_that("population_gate and analyze work together on the baboons", {
@@ -92,6 +130,7 @@ test_that("print shows the summary", {
   expect_output(print(res), "outcome   : W_follows_U")
   expect_output(print(res), "relation  : shape \\(mirrored\\)")
   expect_output(print(res), "median 10 time steps")
+  expect_output(print(res), "level 0.05")
 })
 
 test_that("default_params gives the fixed values", {

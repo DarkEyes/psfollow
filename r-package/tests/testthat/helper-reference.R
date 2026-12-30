@@ -1,4 +1,4 @@
-# The reference values come from the Python package psfollow 0.2.2 (see data-raw/make_reference.py).
+# The reference values come from the Python package psfollow 0.2.3 (see data-raw/make_reference.py).
 # Each case holds a pair, the arguments, the circular shifts that the test of Python drew, and every output.
 
 reference <- function() readRDS(test_path("reference.rds"))
@@ -26,10 +26,12 @@ run_case <- function(ref, case) {
   }
   s <- series_of(ref, r[["pair"]])
   pair <- .check_series(s$U, s$W)
-  .analyze(pair$U, pair$W, as.integer(r[["delta"]]), 19L, params, NULL,
+  level <- .level(arg("alpha"), arg("K"))
+  if (is.null(gate)) expect_identical(level$K, length(r[["shifts"]]))      # R derives the same K as Python
+  .analyze(pair$U, pair$W, as.integer(r[["delta"]]), level$K, params, NULL,
            if (is.null(arg("sigma"))) 0.5 else arg("sigma"), whole("win"), whole("shift"),
            isTRUE(arg("distance_test") == 1), gate, if (is.null(arg("resolution"))) 1L else as.integer(arg("resolution")),
-           whole("h"), arg("lam"), shifts = r[["shifts"]])
+           whole("h"), arg("lam"), level$alpha, shifts = r[["shifts"]])
 }
 
 # Compares one result of R with the stored output of Python.
@@ -41,6 +43,7 @@ expect_same_as_python <- function(res, r) {
   expect_identical(is.na(res$delay), is.nan(out("delay")))
   expect_equal(res$delay, out("delay"))
   expect_equal(as.numeric(res$resolution), out("resolution"))
+  expect_equal(res$alpha, out("alpha"))
   expect_equal(res$signs, out("signs"))
   expect_equal(as.numeric(res$windows$relation), out("windows.relation"))
   expect_equal(res$windows$direction, out("windows.direction"))

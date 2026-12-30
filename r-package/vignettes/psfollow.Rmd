@@ -112,7 +112,17 @@ The shape search passes at the level 0.05, and the position search does not. Hen
 - **Null hypothesis.** The time alignment between U and W adds nothing to the match. The pair matches no better than a pair where W is shifted in time.
 - **Alternative hypothesis.** The pair matches better than a pair where W is shifted in time.
 
-PS-Follow shifts W in time by a random number of time steps, with wrap-around, and runs the same search on `K` shifted copies. The p-value is (1 + the number of shifted copies that match at least as well as the pair) / (K + 1). The default is `K = 19`. Hence, the smallest p-value is 0.05. For a finer p-value, set a larger `K`.
+PS-Follow shifts W in time by a random number of time steps, with wrap-around, and runs the same search on `K` shifted copies. The p-value is (1 + the number of shifted copies that match at least as well as the pair) / (K + 1). The default is `K = 19`. Hence, the smallest p-value is 0.05.
+
+**The level of the test.** A search is used if its p-value is at most the level `alpha`. The default is `alpha = 0.05`. If you give `alpha`, then the number of shifted copies follows from it: `alpha = 0.01` runs 99 shifted copies, so the smallest p-value is 0.01.
+
+```{r}
+strict <- analyze(U, W, delta = 20, distance_test = TRUE, alpha = 0.01)
+strict$shape$p_value
+strict$outcome
+```
+
+The shape search also passes at the level 0.01. For a finer p-value at the level 0.05, give `K` in place of `alpha`, for example `K = 99`. `alpha` and `K` cannot be given together.
 
 ## Many pairs of one dataset
 

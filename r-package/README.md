@@ -44,7 +44,7 @@ res
 #>   outcome   : W_follows_U 
 #>   relation  : shape (mirrored) 
 #>   delay     : median 10 time steps, 97% of the time steps have a delay
-#>   p-values  : position 0.95 | shape 0.05 
+#>   p-values  : position 0.95 | shape 0.05 | level 0.05 
 
 res$shape$scale
 #> [1] -1.98714
@@ -71,7 +71,7 @@ res
 #>   outcome   : W_follows_U 
 #>   relation  : position (shape does not identify the delay) 
 #>   delay     : median 31 time steps, 78% of the time steps have a delay
-#>   p-values  : position 0.05 | shape 0.05 
+#>   p-values  : position 0.05 | shape 0.05 | level 0.05 
 ```
 
 The baboon ID 6 follows the baboon ID 1 in position, with a delay of 31 seconds.
@@ -79,7 +79,7 @@ The baboon ID 6 follows the baboon ID 1 in position, with a delay of 31 seconds.
 Manual
 ------
 
-- `?analyze` explains every argument and every element of the result.
+- `?analyze` explains every argument and every element of the result, with the level `alpha` of the test.
 - `?population_gate` is for many pairs of one dataset.
 - `vignette("psfollow")` has the examples with plots, the p-value, and how to choose `delta`.
 

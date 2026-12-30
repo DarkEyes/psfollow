@@ -23,7 +23,7 @@
 #' 3. *Test.* Each search is repeated on `K` copies of `W` that are shifted in time, with wrap-around. A shifted
 #'    copy keeps the values of `W`, but its time alignment with `U` is broken. The p-value of a search is
 #'    `(1 + the number of shifted copies that match at least as well as the pair) / (K + 1)`. A search passes
-#'    if its p-value is at most 0.05.
+#'    if its p-value is at most the level `alpha`.
 #' 4. *Report.* In each window of `win` time steps, a search votes for a direction with the threshold `sigma`.
 #'    The report of a time step is "position" if the position search gives a direction or a zero delay there.
 #'    Otherwise, it is "shape" if the shape search does. Otherwise, it is "none". Position comes first, since
@@ -56,9 +56,11 @@
 #'   and the function gives a warning. If `delta` is above about one sixth of the number of time steps, then no
 #'   window can vote, and the function stops with an error that names the largest `delta` for the series.
 #'   If most delays in the result equal `delta` or `-delta`, then the true delay may be larger than `delta`.
-#' @param K is the number of shifted copies of `W` in the test of each search. A whole number of at least 1.
-#'   The default is 19. The smallest possible p-value is `1 / (K + 1)`, which is 0.05 for the default. A larger
-#'   `K` gives a finer p-value, and the run time grows in proportion to `K + 1`. `K` is not used with a `gate`.
+#' @param K is the number of shifted copies of `W` in the test of each search. A whole number of at least 19.
+#'   The default is `NULL`, which stands for 19, or for the value that follows from `alpha` if you give `alpha`.
+#'   The smallest possible p-value is `1 / (K + 1)`, which is 0.05 for `K = 19`. A larger `K` gives a finer
+#'   p-value at the level 0.05: with `K = 99`, the p-value moves in steps of 0.01. The run time grows in
+#'   proportion to `K + 1`. Give `K` or `alpha`, but not both. `K` is not used with a `gate`.
 #' @param params is an optional list with different values of `h` and `lam` for the two searches, in the form
 #'   that [default_params()] returns. The default is `NULL`. Then, `h` and `lam` hold for both searches. Give
 #'   `params`, or give `h` and `lam`, but not both. `params` is not allowed with `resolution` above 1.
@@ -98,6 +100,14 @@
 #' @param lam is the penalty for each change of the delay by one time step. A number of at least 0. The default
 #'   is `NULL`, which stands for 1. A larger value gives a delay that changes less over time. With 0, each time
 #'   step takes its best delay among the delays next to the delay of the time step before.
+#' @param alpha is the level of the test of each search. A number above 0 and below 1. The default is `NULL`,
+#'   which stands for 0.05. A search is used if its p-value is at most `alpha`. If you give `alpha`, then the
+#'   number of shifted copies follows from `alpha`: `K` is the smallest whole number with `1 / (K + 1)` at most
+#'   `alpha`. For example, `alpha = 0.01` gives `K = 99`, and `alpha = 0.001` gives `K = 999`. Hence, at every
+#'   level, a search passes only if the pair matches better than all `K` shifted copies. A smaller `alpha` asks
+#'   for stronger evidence, and the run time grows in proportion to `1 / alpha`. Our checks of the p-value on
+#'   unrelated pairs were made at the level 0.05 only. With a `gate`, `alpha` has no effect in `analyze()`,
+#'   since the gate has already decided.
 #'
 #' @return A list of class `"psfollow"` with the following elements. A vector "per time step" has one value for
 #'   each row of `U`.
@@ -127,6 +137,7 @@
 #'   \item{params}{The block length `h` and the penalty `lam` of each search, in the form of [default_params()].
 #'     With `resolution` above 1, `h` is in averaged time steps.}
 #'   \item{resolution}{The resolution level of the run.}
+#'   \item{alpha}{The level of the test.}
 #'
 #' @references
 #' Chainarong Amornbunchornvej (2026). PS-Follow: Inferring Who Follows Whom in Time Series from Position and
@@ -160,16 +171,21 @@
 #' res$shape$scale
 #' res$shape$level
 #'
-#' # The p-values of the two searches
+#' # The p-values of the two searches, at the default level 0.05
 #' res$shape$p_value
 #' res$position$p_value
 #'
+#' # A stricter level: with alpha = 0.01, the test uses 99 shifted copies
+#' strict <- analyze(U, W, delta = 20, distance_test = TRUE, alpha = 0.01)
+#' strict$shape$p_value
+#' strict$outcome
+#'
 #' @export
-analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.5, win = NULL, shift = NULL,
-                    distance_test = FALSE, gate = NULL, resolution = 1, h = NULL, lam = NULL) {
+analyze <- function(U, W, delta, K = NULL, params = NULL, signs = NULL, sigma = 0.5, win = NULL, shift = NULL,
+                    distance_test = FALSE, gate = NULL, resolution = 1, h = NULL, lam = NULL, alpha = NULL) {
   delta <- .whole(delta, "delta", 1L)
   pair <- .check_series(U, W)
-  K <- .whole(K, "K", 1L)
+  level <- .level(alpha, K)
   if (!(is.numeric(sigma) && length(sigma) == 1L && is.finite(sigma) && sigma > 0 && sigma <= 1)) {
     stop(sprintf("sigma = %s is not valid: sigma must be a number above 0 and at most 1", .show(sigma)), call. = FALSE)
   }
@@ -180,7 +196,8 @@ analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.
   }
   gate <- .check_gate(gate)
   signs <- .check_signs(signs, ncol(pair$U))
-  res <- .analyze(pair$U, pair$W, delta, K, params, signs, sigma, win, shift, distance_test, gate, resolution, h, lam)
+  res <- .analyze(pair$U, pair$W, delta, level$K, params, signs, sigma, win, shift, distance_test, gate, resolution, h, lam,
+                  level$alpha)
   class(res) <- "psfollow"
   res
 }
@@ -189,7 +206,7 @@ analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.
 # time step of this call, and it is above 1 only in the inner call of a run at a rough resolution. `shifts` fixes
 # the circular shifts of the test, and it is used by the tests of the package only.
 .analyze <- function(U, W, delta, K, params, signs, sigma, win, shift, distance_test, gate, resolution, h, lam,
-                     unit = 1L, shifts = NULL) {
+                     alpha = 0.05, unit = 1L, shifts = NULL) {
   resolution <- .check_resolution(resolution, delta, params)
   n <- nrow(U)
   if (resolution > 1L) {
@@ -205,7 +222,7 @@ analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.
     low <- .analyze(coarsen(U, resolution), coarsen(W, resolution), delta %/% resolution, K, NULL, signs, sigma,
                     if (is.null(win)) NULL else max(1L, win %/% resolution),
                     if (is.null(shift)) NULL else max(1L, shift %/% resolution),
-                    distance_test, gate, 1L, hk, lam, unit = resolution, shifts = shifts)
+                    distance_test, gate, 1L, hk, lam, alpha, unit = resolution, shifts = shifts)
     low$delay <- .to_time_steps(low$delay * resolution, n, resolution, NA_real_)
     for (r in .RELATIONS) low[[r]]$delay <- .to_time_steps(low[[r]]$delay * resolution, n, resolution, NA_real_)
     fill <- list(relation = 0L, direction = 0, equivalent = FALSE, shape_direction = 0, shape_equivalent = FALSE)
@@ -261,14 +278,14 @@ analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.
   for (r in .RELATIONS) {
     pv <- if (used[r] > 0) (1 + cnt[[r]]) / (used[[r]] + 1) else 1
     if (!is.null(gate)) pv <- if (gate[[r]]$on) 0 else 1    # the dataset decides, not this pair
-    o <- .search_outcome(obs[[r]]$delay, pv)
+    o <- .search_outcome(obs[[r]]$delay, pv, alpha = alpha + 1e-12)
     res[[r]] <- list(outcome = o$outcome, p_value = pv, s = o$s, z = o$z, delay = obs[[r]]$delay,
                      score = obs[[r]]$score, removed = obs[[r]]$removed)
   }
   fitted <- .scale_and_level(U, W, res$shape$delay)
   res$shape$scale <- fitted$scale
   res$shape$level <- fitted$level
-  w <- .report_windows(res, win, shift, sigma, distance_test, gate)
+  w <- .report_windows(res, win, shift, sigma, distance_test, gate, alpha)
   res$windows <- w
   # the summary of the pair
   valid <- is.finite(res$position$delay)
@@ -309,11 +326,13 @@ analyze <- function(U, W, delta, K = 19, params = NULL, signs = NULL, sigma = 0.
     }
   }
   res$resolution <- 1L
-  res[c("outcome", "relation", "detail", "delay", "windows", "position", "shape", "signs", "params", "resolution")]
+  res$alpha <- alpha
+  res[c("outcome", "relation", "detail", "delay", "windows", "position", "shape", "signs", "params", "resolution",
+        "alpha")]
 }
 
 #' @describeIn analyze prints a short summary of the result: the outcome, the relation, the median delay, and
-#'   the p-values of the two searches.
+#'   the p-values of the two searches with the level of the test.
 #' @param x is a result of `analyze()`.
 #' @param ... is not used.
 #' @export
@@ -327,7 +346,7 @@ print.psfollow <- function(x, ...) {
         sprintf("%.0f%%", 100 * mean(is.finite(x$delay))), "of the time steps have a delay\n")
   }
   cat("  p-values  : position", format(x$position$p_value, digits = 3), "| shape",
-      format(x$shape$p_value, digits = 3), "\n")
+      format(x$shape$p_value, digits = 3), "| level", format(x$alpha), "\n")
   if (x$resolution > 1L) cat("  resolution:", x$resolution, "\n")
   invisible(x)
 }

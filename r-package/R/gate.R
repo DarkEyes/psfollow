@@ -9,7 +9,8 @@
 #' @details
 #' The gate rests on one assumption: the pairs of one dataset come from the same process. Choose the sampled
 #' pairs at random and without labels, so that the gate does not use the answer. Give the same `delta`, `h`,
-#' `lam`, `params`, and `resolution` to `population_gate()` and to [analyze()].
+#' `lam`, `params`, and `resolution` to `population_gate()` and to [analyze()]. The level `alpha` and the number `K`
+#' of shifted copies are used by `population_gate()` only, since [analyze()] runs no test with a gate.
 #'
 #' The test shifts one series in time at random. Call [set.seed()] before `population_gate()` to get the same
 #' gate again.
@@ -23,7 +24,7 @@
 #'
 #' @return A list with the two elements `position` and `shape`. Each one is a list with two elements.
 #'   \item{pass_rate}{The share of the sampled pairs on which the search passes its test, with a p-value of at
-#'     most 0.05. A number from 0 to 1.}
+#'     most `alpha`. A number from 0 to 1.}
 #'   \item{on}{`TRUE` if `pass_rate` is above 0.5. Then, the search is used for every pair of the dataset.}
 #'
 #' @references
@@ -54,14 +55,14 @@
 #' sum(follows)
 #'
 #' @export
-population_gate <- function(pairs, delta, params = NULL, signs_list = NULL, K = 19, resolution = 1,
-                            h = NULL, lam = NULL) {
-  .gate(pairs, delta, params, signs_list, K, resolution, h, lam)
+population_gate <- function(pairs, delta, params = NULL, signs_list = NULL, K = NULL, resolution = 1,
+                            h = NULL, lam = NULL, alpha = NULL) {
+  .gate(pairs, delta, params, signs_list, K, resolution, h, lam, alpha)
 }
 
 # The work of population_gate(). `shifts` is a list with the circular shifts of the test for each pair, and it
 # is used by the tests of the package only.
-.gate <- function(pairs, delta, params, signs_list, K, resolution, h, lam, shifts = NULL) {
+.gate <- function(pairs, delta, params, signs_list, K, resolution, h, lam, alpha = NULL, shifts = NULL) {
   if (!is.list(pairs) || length(pairs) < 1L ||
       !all(vapply(pairs, function(p) is.list(p) && length(p) == 2L, logical(1)))) {
     stop("pairs must be a list of pairs, and each pair must be a list with two series, U and W", call. = FALSE)
@@ -70,15 +71,15 @@ population_gate <- function(pairs, delta, params = NULL, signs_list = NULL, K = 
     stop("signs_list must be a list with one vector of signs per pair", call. = FALSE)
   }
   delta <- .whole(delta, "delta", 1L)
-  K <- .whole(K, "K", 1L)
+  level <- .level(alpha, K)
   resolution <- .check_resolution(resolution, delta, params)
   passed <- c(position = 0, shape = 0)
   for (i in seq_along(pairs)) {
     pair <- .check_series(pairs[[i]][[1L]], pairs[[i]][[2L]])
     signs <- .check_signs(if (is.null(signs_list)) NULL else signs_list[[i]], ncol(pair$U))
-    res <- .analyze(pair$U, pair$W, delta, K, params, signs, 0.5, NULL, NULL, FALSE, NULL, resolution, h, lam,
-                    shifts = if (is.null(shifts)) NULL else shifts[[i]])
-    for (r in .RELATIONS) passed[r] <- passed[r] + (res[[r]]$p_value <= 0.05)
+    res <- .analyze(pair$U, pair$W, delta, level$K, params, signs, 0.5, NULL, NULL, FALSE, NULL, resolution, h, lam,
+                    level$alpha, shifts = if (is.null(shifts)) NULL else shifts[[i]])
+    for (r in .RELATIONS) passed[r] <- passed[r] + (res[[r]]$p_value <= level$alpha + 1e-12)
   }
   out <- lapply(.RELATIONS, function(r) {
     rate <- passed[[r]] / length(pairs)

@@ -4,9 +4,9 @@ Runs the Python package psfollow on a set of small pairs and writes the inputs, 
 and every output as plain binary files. make_reference.R turns these files into tests/testthat/reference.rds.
 The tests of the R package then check that R gives the same output for the same pairs and the same shifts.
 
-Run from the folder r-package, with the released Python package:
-    pip install psfollow==0.2.2 numpy
-    python3 data-raw/make_reference.py
+Run from the folder r-package, with the Python package of this repository:
+    PYTHONPATH=.. python3 data-raw/make_reference.py
+The cases without alpha and K give the same values with the released version 0.2.2.
 """
 import os
 import warnings
@@ -79,6 +79,12 @@ CASES = [  # name, pair, delta, arguments
     ("position_2d_gate_on", "position_2d", 12, dict(gate={"position": {"on": True}, "shape": {"on": True}})),
     ("position_2d_gate_shape_off", "position_2d", 12, dict(gate={"position": {"on": True}, "shape": {"on": False}})),
     ("shape_2d_gate_position_off", "shape_2d", 14, dict(gate={"position": {"on": False}, "shape": {"on": True}})),
+    # the level alpha of the test and the number K of shifted copies (since version 0.2.3)
+    ("mirror_1d_alpha_001", "mirror_1d", 15, dict(distance_test=True, alpha=0.01)),
+    ("mirror_1d_alpha_003", "mirror_1d", 15, dict(distance_test=True, alpha=0.03)),
+    ("unrelated_1d_alpha_025", "unrelated_1d", 12, dict(distance_test=True, alpha=0.25)),
+    ("position_2d_K_99", "position_2d", 12, dict(distance_test=True, K=99)),
+    ("long_1d_resolution_3_alpha_01", "long_1d", 18, dict(distance_test=True, resolution=3, alpha=0.1)),
 ]
 
 blob, manifest = bytearray(), []
@@ -122,6 +128,7 @@ for case, pair, delta, args in CASES:
         put(case, "out." + k, res[k])
     put(case, "out.delay", res["delay"])
     put(case, "out.resolution", res["resolution"])
+    put(case, "out.alpha", res.get("alpha", 0.05))
     put(case, "out.signs", res["signs"])
     for k in ("relation", "direction", "equivalent", "shape_direction", "shape_equivalent"):
         put(case, "out.windows." + k, res["windows"][k])

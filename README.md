@@ -34,6 +34,15 @@ pip install .
 
 The package needs numpy only. A part of the package is written in C and is built at install time, so pip needs a C compiler. Linux and macOS are supported. Windows is not supported yet.
 
+**If you prefer R, then we have an R package here.** It is in the folder [`r-package`](https://github.com/DarkEyes/psfollow/tree/main/r-package) of this repository. You can install it from GitHub in R with the following commands.
+
+```r
+install.packages("remotes")
+remotes::install_github("DarkEyes/psfollow", subdir = "r-package")
+```
+
+The R package has the same functions as the Python package, and both packages use the same C code. For the same pair and the same shifts of the test, both packages give the same output. The file [r-package/README.md](https://github.com/DarkEyes/psfollow/blob/main/r-package/README.md) has the examples in R, and `?analyze` in R explains every argument. The examples below are in Python.
+
 Example: who follows whom in a pair of baboons
 ----------------------------------------------------------------------------------
 The package comes with a small dataset: one event of group movement of 16 wild baboons, with one position per second for 600 seconds (Strandburg-Peshkin et al., 2015). In steps 200 to 300 of this event, the group follows the baboon ID 1 (Amornbunchornvej et al., 2018).
@@ -176,7 +185,7 @@ The shape search passes at the level 0.05, and the position search does not. Hen
 - **Null hypothesis.** The time alignment between U and W adds nothing to the match. The pair matches no better than a pair where W is shifted in time.
 - **Alternative hypothesis.** The pair matches better than a pair where W is shifted in time. W then matches U at some delay within `delta`, in values for the position search and in pattern for the shape search.
 
-The test is one-sided, and a search rejects the null hypothesis if its p-value is at most 0.05. The alternative hypothesis does not say who follows whom. A pair that matches at zero delay also has a small p-value. The direction comes from `res["outcome"]`.
+The test is one-sided, and a search rejects the null hypothesis if its p-value is at most the level `alpha`, which is 0.05 by default. The alternative hypothesis does not say who follows whom. A pair that matches at zero delay also has a small p-value. The direction comes from `res["outcome"]`.
 
 **How the p-value is computed.** PS-Follow shifts W in time by a random number of time steps, with wrap-around. A shifted copy of W keeps the values of W, but its time alignment with U is broken. PS-Follow runs the same search on K shifted copies. The scores of these copies are the null distribution. The p-value is
 
@@ -190,6 +199,17 @@ res = psfollow.analyze(U, W, delta=20, rng=np.random.default_rng(2), distance_te
 res["shape"]["p_value"], res["position"]["p_value"]
 (0.001, 0.746)
 ```
+
+**The level of the test.** A search is used if its p-value is at most the level `alpha`. The default is `alpha=0.05`. If you give `alpha`, then the number of shifted copies follows from it: `K` is the smallest number with 1 / (K + 1) at most `alpha`. For example, `alpha=0.01` runs 99 shifted copies. Hence, at every level, a search passes only if the pair matches better than all K copies.
+
+```python
+res = psfollow.analyze(U, W, delta=20, rng=np.random.default_rng(2), distance_test=True, alpha=0.01)
+
+res["outcome"], res["relation"], res["shape"]["p_value"], res["position"]["p_value"]
+('W_follows_U', 'shape', 0.01, 0.77)
+```
+
+The shape search also passes at the level 0.01. Give `alpha` or `K`, but not both. `K` alone, as in `K=999` above, gives a finer p-value at the level 0.05.
 
 For two unrelated series, both p-values are large, and the outcome is `'none'`.
 
@@ -207,11 +227,11 @@ The figure below shows the four null distributions in gray. The line is the scor
 
 Notes on the p-value:
 
-- **Level.** A search is used if its p-value is at most 0.05. This level is fixed.
-- **Cost.** The test runs each search K more times. With K = 999, the mirrored example takes a few seconds.
+- **Level.** A search is used if its p-value is at most `alpha`. The default is 0.05. `res["alpha"]` holds the level of the run.
+- **Cost.** The test runs each search K more times. With K = 999, the mirrored example takes a few seconds. With `alpha`, the run time grows in proportion to 1 / `alpha`.
 - **With a gate.** `analyze` runs no test for the pair. The p-value is then 0.0 for a search that the gate switched on and 1.0 for a search that the gate switched off.
 - **What the p-value is not.** It is the p-value of one search against shifted copies. It is not an error rate of the final report, which combines the two searches.
-- **How exact it is.** In our tests on unrelated pairs at the level 0.05, the position search passed on about 2% to 3% of the pairs, and the shape search passed on about 8% to 10%. Hence, read the p-value of the shape search with some caution.
+- **How exact it is.** In our tests on unrelated pairs at the level 0.05, the position search passed on about 2% to 3% of the pairs, and the shape search passed on about 8% to 10%. Hence, read the p-value of the shape search with some caution. We did not check other levels.
 
 Many pairs of one dataset
 ----------------------------------------------------------------------------------
@@ -286,6 +306,7 @@ How to read the output
 | `res["shape"]["scale"]`, `res["shape"]["level"]` | The fitted a and c of W(t) = a U(t - d) + c, per dimension |
 | `res["signs"]` | One sign per dimension. A negative sign is a mirrored dimension |
 | `res["resolution"]` | The resolution of the run. `1` is the exact resolution |
+| `res["alpha"]` | The level of the test |
 
 How to choose delta
 ----------------------------------------------------------------------------------
@@ -309,7 +330,8 @@ Only `delta` has no default. The results of the paper use the defaults of all ot
 | `delta` | none | The maximum delay in time steps (see "How to choose delta") |
 | `h` | `delta` | The block length in time steps, from 4 to a quarter of the length. A longer block gives steadier scores, and it leaves fewer time steps with a delay |
 | `lam` | `1` | The penalty for each change of the delay by one time step. A larger value gives a delay that changes less over time |
-| `K` | `19` | The number of shifted copies of W in the test. The smallest p-value is 1 / (K + 1) |
+| `K` | `19` | The number of shifted copies of W in the test, at least 19. The smallest p-value is 1 / (K + 1) |
+| `alpha` | `0.05` | The level of the test. A search is used if its p-value is at most `alpha`. If you give `alpha`, then `K` follows from it (see "The p-value of a pair") |
 | `sigma` | `0.5` | The threshold of the vote of a window |
 | `win`, `shift` | `10 * delta`, `delta` | The length of a window, and the step from one window to the next |
 | `resolution` | `1` | The resolution level (see "Long series at a rough resolution") |
