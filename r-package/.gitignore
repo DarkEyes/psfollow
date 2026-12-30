@@ -1,0 +1,8 @@
+src/*.o
+src/*.so
+src/*.dll
+data-raw/reference_tmp/
+data-raw/*.bin
+*.Rcheck/
+*.tar.gz
+.Rhistory

@@ -1,0 +1,6 @@
+^data-raw$
+^cran-comments\.md$
+^update_core\.sh$
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$

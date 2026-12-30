@@ -1,0 +1,30 @@
+Package: psfollow
+Type: Package
+Title: Inferring Who Follows Whom in Time Series from Position and Shape
+Version: 0.2.2
+Authors@R: 
+    person(given = "Chainarong",
+           family = "Amornbunchornvej",
+           role = c("aut", "cre"),
+           email = "grandca@gmail.com",
+           comment = c(ORCID = "0000-0003-3131-0370"))
+Description: A framework to infer who follows whom in a pair of time series, with what delay, and in which sense. In following in position, the follower takes the same values as the leader after a delay. In following in shape, the follower repeats the pattern of the leader after a delay, with another scale or another level, and a negative scale is a mirrored follower. The user sets one parameter, the maximum delay. The framework reports the direction, the delay at each time step, and the kind of following, or it reports no relation. It supports time series with several dimensions. Please see Chainarong Amornbunchornvej (2026) <doi:10.83249/bxen-ba81> when referring to this package in publications.
+License: MIT + file LICENSE
+URL: https://github.com/DarkEyes/psfollow, https://darkeyes.github.io/psfollow/
+BugReports: https://github.com/DarkEyes/psfollow/issues
+Language: en-US
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5.0)
+Imports:
+    stats,
+    utils
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

@@ -1,0 +1,11 @@
+bibentry(
+  bibtype = "Misc",
+  title = "PS-Follow: Inferring Who Follows Whom in Time Series from Position and Shape",
+  author = person("Chainarong", "Amornbunchornvej"),
+  year = "2026",
+  publisher = "alphaXiv",
+  doi = "10.83249/bxen-ba81",
+  url = "https://www.alphaxiv.org/abs/2612.ps-follow-time-series-position-shape",
+  header = "To cite psfollow in publications, please use:",
+  textVersion = "Chainarong Amornbunchornvej (2026). PS-Follow: Inferring Who Follows Whom in Time Series from Position and Shape. alphaXiv. doi:10.83249/bxen-ba81"
+)
